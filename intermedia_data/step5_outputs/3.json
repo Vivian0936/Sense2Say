@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: Life is too stressful these days and today's events underscored that.\nS2: I'm sorry to hear that you're not doing so well. How have you been handling this?\nS1: I went to the bar, got drunk and ended up crying over my beer.",
+  "central_words": [
+    "life",
+    "stressful_life",
+    "apology",
+    "bar",
+    "drunken_state",
+    "beer"
+  ],
+  "selected_inference_edges": [
+    "stressful_life ─[/r/HasReaction]→ stressed",
+    "stressful_life ─[/r/HasReaction]→ frustrated",
+    "stressful_life ─[/r/HasReaction]→ anxious"
+  ]
+}

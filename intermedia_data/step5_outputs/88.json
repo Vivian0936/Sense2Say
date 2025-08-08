@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: Hey man, I moved out of my parents place. It was finally time.\nS2: That's good. Might be good for a little change of scenery.\nS1: We never got along, we were fighting a lot.",
+  "central_words": [
+    "adult_male",
+    "parent",
+    "change",
+    "scenery"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ pleased"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "Do you want to go the beach tomorrow?": [
+    {
+      "score": 0.5080041885375977,
+      "head": "PersonX and PersonY decide to go to the beach",
+      "relation": "xIntent",
+      "tail": "to relax and PersonY wants to swim"
+    },
+    {
+      "score": 0.49651557207107544,
+      "head": "PersonX thinks about going to the beach",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.492695152759552,
+      "head": "PersonX prefers going to beach",
+      "relation": "xIntent",
+      "tail": "to be in the sun"
+    },
+    {
+      "score": 0.4806547164916992,
+      "head": "PersonX plans to go the beach",
+      "relation": "xEffect",
+      "tail": "has a good time at the beach"
+    },
+    {
+      "score": 0.4806547164916992,
+      "head": "PersonX plans to go the beach",
+      "relation": "xNeed",
+      "tail": "to be in the mood for the beach"
+    },
+    {
+      "score": 0.4806547164916992,
+      "head": "PersonX plans to go the beach",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.47252804040908813,
+      "head": "PersonX wishes he hadn't gone to the beach",
+      "relation": "xReact",
+      "tail": "regretful"
+    },
+    {
+      "score": 0.47047698497772217,
+      "head": "PersonX wants to leave the beach",
+      "relation": "xIntent",
+      "tail": "to be in a new environment"
+    },
+    {
+      "score": 0.4702068567276001,
+      "head": "PersonX is going to the beach",
+      "relation": "xAttr",
+      "tail": "a beach person"
+    },
+    {
+      "score": 0.46716219186782837,
+      "head": "PersonX goes to beach",
+      "relation": "xReact",
+      "tail": "peaceful"
+    },
+    {
+      "score": 0.46716219186782837,
+      "head": "PersonX goes to beach",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4660484194755554,
+      "head": "PersonX decides to go to the beach",
+      "relation": "xIntent",
+      "tail": "to spend time with his friends"
+    },
+    {
+      "score": 0.4591445326805115,
+      "head": "PersonX wants to stay on the beach",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4582796096801758,
+      "head": "PersonX goes on a beach vacation",
+      "relation": "xAttr",
+      "tail": "a fun-loving person"
+    },
+    {
+      "score": 0.44154906272888184,
+      "head": "PersonX chooses to go to the beach",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.44154906272888184,
+      "head": "PersonX chooses to go to the beach",
+      "relation": "xEffect",
+      "tail": "gets sunburned"
+    },
+    {
+      "score": 0.4322199821472168,
+      "head": "PersonX enjoys a day at the beach",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.4313928484916687,
+      "head": "PersonX goes to the beach with PersonY",
+      "relation": "xNeed",
+      "tail": "to be interested in PersonY"
+    },
+    {
+      "score": 0.43125057220458984,
+      "head": "PersonX spends the day on the beach",
+      "relation": "xAttr",
+      "tail": "laid-back"
+    },
+    {
+      "score": 0.43125057220458984,
+      "head": "PersonX spends the day on the beach",
+      "relation": "xAttr",
+      "tail": "romantic"
+    }
+  ],
+  "Sure, but don't you have work tomorrow?": [
+    {
+      "score": 0.41504889726638794,
+      "head": "PersonX must work tomorrow",
+      "relation": "xNeed",
+      "tail": "to be scheduled to work tomorrow"
+    },
+    {
+      "score": 0.41504889726638794,
+      "head": "PersonX must work tomorrow",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.41504883766174316,
+      "head": "PersonX must work tomorrow",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.3897305727005005,
+      "head": "PersonX thinks it should be tomorrow",
+      "relation": "xIntent",
+      "tail": "to be prepared for the next day"
+    },
+    {
+      "score": 0.3758503198623657,
+      "head": "PersonX is not late to work today",
+      "relation": "xAttr",
+      "tail": "punctual"
+    },
+    {
+      "score": 0.36739838123321533,
+      "head": "PersonX has to work on Saturday",
+      "relation": "xIntent",
+      "tail": "to earn money"
+    },
+    {
+      "score": 0.36393529176712036,
+      "head": "PersonX has a day off from work",
+      "relation": "xEffect",
+      "tail": "has a nice day off"
+    },
+    {
+      "score": 0.35738641023635864,
+      "head": "PersonX asks PersonY to work on a Saturday",
+      "relation": "xIntent",
+      "tail": "to be able to work on a Saturday"
+    },
+    {
+      "score": 0.3549901247024536,
+      "head": "PersonX has to stay at work late",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.35308998823165894,
+      "head": "PersonX finished work late at night",
+      "relation": "xWant",
+      "tail": "to go to bed early"
+    },
+    {
+      "score": 0.3502752184867859,
+      "head": "PersonX left work early",
+      "relation": "xIntent",
+      "tail": "to have time to spend with his family"
+    },
+    {
+      "score": 0.3502751588821411,
+      "head": "PersonX left work early",
+      "relation": "xIntent",
+      "tail": "to be at home"
+    },
+    {
+      "score": 0.3502751588821411,
+      "head": "PersonX left work early",
+      "relation": "xReact",
+      "tail": "relaxed"
+    }
+  ],
+  "Not anymore. I got let go yesterday.": [
+    {
+      "score": 0.4158163070678711,
+      "head": "PersonX has finally decided to let go",
+      "relation": "xIntent",
+      "tail": "to let go of the past"
+    },
+    {
+      "score": 0.4158163070678711,
+      "head": "PersonX has finally decided to let go",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4158163070678711,
+      "head": "PersonX has finally decided to let go",
+      "relation": "xIntent",
+      "tail": "to be free"
+    },
+    {
+      "score": 0.38872987031936646,
+      "head": "PersonX can't let go",
+      "relation": "xIntent",
+      "tail": "to control things"
+    },
+    {
+      "score": 0.373449444770813,
+      "head": "PersonX doesn’t let it go",
+      "relation": "xIntent",
+      "tail": "to know the truth"
+    },
+    {
+      "score": 0.3688253164291382,
+      "head": "PersonX doesn't let go",
+      "relation": "xReact",
+      "tail": "stuck"
+    },
+    {
+      "score": 0.3688253164291382,
+      "head": "PersonX doesn't let go",
+      "relation": "xIntent",
+      "tail": "to keep his family together"
+    },
+    {
+      "score": 0.3683873414993286,
+      "head": "PersonX won’t let it go",
+      "relation": "xIntent",
+      "tail": "to make sure the truth is known"
+    },
+    {
+      "score": 0.3683873414993286,
+      "head": "PersonX won’t let it go",
+      "relation": "xIntent",
+      "tail": "to know the truth"
+    },
+    {
+      "score": 0.3683210015296936,
+      "head": "PersonX finally decided to leave",
+      "relation": "xEffect",
+      "tail": "is single"
+    },
+    {
+      "score": 0.3683210015296936,
+      "head": "PersonX finally decided to leave",
+      "relation": "xIntent",
+      "tail": "to start a new life"
+    },
+    {
+      "score": 0.3679050803184509,
+      "head": "PersonX will not let go",
+      "relation": "xIntent",
+      "tail": "to hold on to his friend"
+    },
+    {
+      "score": 0.36025601625442505,
+      "head": "PersonX just won't let it go",
+      "relation": "xWant",
+      "tail": "to keep talking about it"
+    },
+    {
+      "score": 0.36025601625442505,
+      "head": "PersonX just won't let it go",
+      "relation": "xWant",
+      "tail": "to argue"
+    },
+    {
+      "score": 0.36025601625442505,
+      "head": "PersonX just won't let it go",
+      "relation": "xIntent",
+      "tail": "to solve the problem"
+    },
+    {
+      "score": 0.35273271799087524,
+      "head": "PersonX is sorry for leaving",
+      "relation": "xWant",
+      "tail": "to stay"
+    }
+  ],
+  "Seriously, why?": [],
+  "They said I was always leaving early and stealing company time.": []
+}

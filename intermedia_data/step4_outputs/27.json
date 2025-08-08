@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: I hope my ball ends up being okay.\nS2: Why wouldn't it be okay?\nS1: Well my brothers had asked if they could play with it.",
+  "central_words": [
+    "ball",
+    "brother"
+  ],
+  "final_edges": [
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/Desires]→ to_be_fair",
+    "ball ─[/r/HasReaction]→ pleased",
+    "ball ─[/r/HasReaction]→ good",
+    "ball ─[/r/HasPrerequisite]→ to_be_in_a_position_to_reach_for_a_ball.",
+    "ball ─[/r/HasProperty]→ careless",
+    "ball ─[/r/Desires]→ to_go_to_the_doctor",
+    "ball ─[/r/HasReaction]→ angry"
+  ]
+}

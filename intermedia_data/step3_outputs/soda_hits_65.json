@@ -1,0 +1,600 @@
+{
+  "I've really been trying to eat eggs lately for breakfast.": [
+    {
+      "score": 0.6770848631858826,
+      "head": "PersonX eats eggs for breakfast",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.5350338816642761,
+      "head": "PersonX enjoys a good breakfast",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.5350338816642761,
+      "head": "PersonX enjoys a good breakfast",
+      "relation": "xWant",
+      "tail": "to eat a lot of food"
+    },
+    {
+      "score": 0.5277795791625977,
+      "head": "PersonX has an epiphany while eating eggs",
+      "relation": "xWant",
+      "tail": "to learn how to cook"
+    },
+    {
+      "score": 0.5249581933021545,
+      "head": "PersonX wonders what PersonY eats for breakfast",
+      "relation": "xReact",
+      "tail": "interested"
+    },
+    {
+      "score": 0.5154757499694824,
+      "head": "PersonX eats egg",
+      "relation": "xIntent",
+      "tail": "to get enough protein"
+    },
+    {
+      "score": 0.5149589776992798,
+      "head": "PersonX eats eggs again",
+      "relation": "xWant",
+      "tail": "to eat more eggs"
+    },
+    {
+      "score": 0.5135104656219482,
+      "head": "PersonX has a very healthy breakfast",
+      "relation": "xEffect",
+      "tail": "is very energetic"
+    },
+    {
+      "score": 0.5033910274505615,
+      "head": "PersonX eats good breakfast",
+      "relation": "xEffect",
+      "tail": "feels good"
+    },
+    {
+      "score": 0.5012733340263367,
+      "head": "PersonX eats an egg",
+      "relation": "xIntent",
+      "tail": "to have an energy boost"
+    },
+    {
+      "score": 0.49162232875823975,
+      "head": "PersonX starts eating breakfast",
+      "relation": "xEffect",
+      "tail": "is full"
+    },
+    {
+      "score": 0.47704994678497314,
+      "head": "PersonX learns new ways to cook eggs",
+      "relation": "xWant",
+      "tail": "to cook eggs all the time"
+    },
+    {
+      "score": 0.47704994678497314,
+      "head": "PersonX learns new ways to cook eggs",
+      "relation": "xEffect",
+      "tail": "gets better at cooking"
+    },
+    {
+      "score": 0.4654008150100708,
+      "head": "PersonX eats the breakfast",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.46359604597091675,
+      "head": "PersonX doesn't enjoy their breakfast",
+      "relation": "xIntent",
+      "tail": "to have a better breakfast"
+    },
+    {
+      "score": 0.46359604597091675,
+      "head": "PersonX doesn't enjoy their breakfast",
+      "relation": "xEffect",
+      "tail": "eats less"
+    },
+    {
+      "score": 0.46010398864746094,
+      "head": "PersonX cooks breakfast",
+      "relation": "xIntent",
+      "tail": "to make sure everyone is up and ready for the day"
+    },
+    {
+      "score": 0.4566294550895691,
+      "head": "PersonX cooks PersonY breakfast",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.4566294550895691,
+      "head": "PersonX cooks PersonY breakfast",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.4566294550895691,
+      "head": "PersonX cooks PersonY breakfast",
+      "relation": "xAttr",
+      "tail": "helpful"
+    }
+  ],
+  "How do you like to eat them?": [
+    {
+      "score": 0.44627058506011963,
+      "head": "PersonX likes the taste of vegetables",
+      "relation": "xIntent",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.38935667276382446,
+      "head": "PersonX likes all kinds of food",
+      "relation": "xIntent",
+      "tail": "to try new things"
+    },
+    {
+      "score": 0.37702465057373047,
+      "head": "PersonX loves to eat.",
+      "relation": "xEffect",
+      "tail": "gains weight"
+    },
+    {
+      "score": 0.36537182331085205,
+      "head": "PersonX enjoys eating",
+      "relation": "xAttr",
+      "tail": "a foodie"
+    },
+    {
+      "score": 0.3618045449256897,
+      "head": "PersonX eats great food",
+      "relation": "xWant",
+      "tail": "to eat even better food"
+    },
+    {
+      "score": 0.3618045449256897,
+      "head": "PersonX eats great food",
+      "relation": "xAttr",
+      "tail": "healthy"
+    },
+    {
+      "score": 0.3602380156517029,
+      "head": "PersonX eats and enjoys",
+      "relation": "xIntent",
+      "tail": "to feel good"
+    },
+    {
+      "score": 0.36015182733535767,
+      "head": "PersonX likes to eat sushi",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3588690757751465,
+      "head": "PersonX loves to eat",
+      "relation": "xWant",
+      "tail": "to eat more"
+    },
+    {
+      "score": 0.3563563823699951,
+      "head": "PersonX eats fruits and vegetables",
+      "relation": "xAttr",
+      "tail": "healthy"
+    },
+    {
+      "score": 0.35612356662750244,
+      "head": "PersonX likes beans and potatoes",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.3561147451400757,
+      "head": "PersonX eats peas and carrots",
+      "relation": "xEffect",
+      "tail": "is healthy"
+    },
+    {
+      "score": 0.35541772842407227,
+      "head": "PersonX enjoys the taste of baby bok choy",
+      "relation": "xEffect",
+      "tail": "develops a taste for bok choy"
+    },
+    {
+      "score": 0.3545132875442505,
+      "head": "PersonX eats a few carrots",
+      "relation": "xIntent",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.3535343408584595,
+      "head": "PersonX points out a good place to eat",
+      "relation": "xEffect",
+      "tail": "gets a good meal"
+    },
+    {
+      "score": 0.3535343408584595,
+      "head": "PersonX points out a good place to eat",
+      "relation": "xIntent",
+      "tail": "to show a friend a good place to eat"
+    },
+    {
+      "score": 0.35276395082473755,
+      "head": "PersonX and PersonY eat some food",
+      "relation": "xIntent",
+      "tail": "to feel full"
+    },
+    {
+      "score": 0.35254454612731934,
+      "head": "PersonX likes spinach",
+      "relation": "xReact",
+      "tail": "pleased"
+    }
+  ],
+  "On top of bread preferably.": [
+    {
+      "score": 0.5436715483665466,
+      "head": "PersonX explains that there is no bread",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.48610615730285645,
+      "head": "PersonX carries the bread",
+      "relation": "xIntent",
+      "tail": "to help his mother"
+    },
+    {
+      "score": 0.48600178956985474,
+      "head": "PersonX orders 10 loaves of bread",
+      "relation": "xIntent",
+      "tail": "to be prepared for the holidays"
+    },
+    {
+      "score": 0.4795879125595093,
+      "head": "PersonX bakes bread",
+      "relation": "xIntent",
+      "tail": "to share his hobby with others"
+    },
+    {
+      "score": 0.4736133813858032,
+      "head": "PersonX eats a great deal of bread",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.47095441818237305,
+      "head": "PersonX makes a loaf of bread",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.45567846298217773,
+      "head": "PersonX makes bread",
+      "relation": "xAttr",
+      "tail": "skilled"
+    },
+    {
+      "score": 0.4548088312149048,
+      "head": "PersonX bakes a loaf of bread",
+      "relation": "xWant",
+      "tail": "to bake more bread"
+    },
+    {
+      "score": 0.44217073917388916,
+      "head": "PersonX asks for a piece of bread",
+      "relation": "xNeed",
+      "tail": "to be hungry"
+    },
+    {
+      "score": 0.4351579546928406,
+      "head": "PersonX buys the bag of bread",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.4351579546928406,
+      "head": "PersonX buys the bag of bread",
+      "relation": "xEffect",
+      "tail": "is thankful"
+    },
+    {
+      "score": 0.43482398986816406,
+      "head": "PersonX loves the smell of freshly baked bread",
+      "relation": "xEffect",
+      "tail": "loves to bake bread"
+    },
+    {
+      "score": 0.43287938833236694,
+      "head": "PersonX eats the bread",
+      "relation": "xIntent",
+      "tail": "to be nourished"
+    },
+    {
+      "score": 0.42770183086395264,
+      "head": "PersonX cuts up the loaf of bread",
+      "relation": "xIntent",
+      "tail": "to feed the family"
+    },
+    {
+      "score": 0.42770183086395264,
+      "head": "PersonX cuts up the loaf of bread",
+      "relation": "xWant",
+      "tail": "to eat the bread"
+    },
+    {
+      "score": 0.42737817764282227,
+      "head": "PersonX throws the bread away",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.42676985263824463,
+      "head": "PersonX buys a loaf of bread",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4203064441680908,
+      "head": "PersonX eats bread",
+      "relation": "xIntent",
+      "tail": "to feel full"
+    },
+    {
+      "score": 0.4192278981208801,
+      "head": "PersonX is learning how to bake bread",
+      "relation": "xIntent",
+      "tail": "to be self sufficient"
+    },
+    {
+      "score": 0.4192278981208801,
+      "head": "PersonX is learning how to bake bread",
+      "relation": "xNeed",
+      "tail": "to have a desire to bake bread"
+    }
+  ],
+  "Do you toast the bread or just leave it soft?": [
+    {
+      "score": 0.45839768648147583,
+      "head": "PersonX explains that there is no bread",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.455327570438385,
+      "head": "PersonX burned the toast",
+      "relation": "xAttr",
+      "tail": "hotheaded"
+    },
+    {
+      "score": 0.4486997127532959,
+      "head": "PersonX bakes a loaf of bread",
+      "relation": "xWant",
+      "tail": "to bake more bread"
+    },
+    {
+      "score": 0.445828914642334,
+      "head": "PersonX eats the bread",
+      "relation": "xIntent",
+      "tail": "to be nourished"
+    },
+    {
+      "score": 0.44070643186569214,
+      "head": "PersonX throws the bread away",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4393460154533386,
+      "head": "PersonX bakes bread",
+      "relation": "xIntent",
+      "tail": "to share his hobby with others"
+    },
+    {
+      "score": 0.43413299322128296,
+      "head": "PersonX loves the smell of freshly baked bread",
+      "relation": "xEffect",
+      "tail": "loves to bake bread"
+    },
+    {
+      "score": 0.4313373565673828,
+      "head": "PersonX gives a toast",
+      "relation": "xIntent",
+      "tail": "to be the center of attention"
+    },
+    {
+      "score": 0.42925703525543213,
+      "head": "PersonX makes a loaf of bread",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.425132691860199,
+      "head": "PersonX eats bread",
+      "relation": "xIntent",
+      "tail": "to feel full"
+    },
+    {
+      "score": 0.41881000995635986,
+      "head": "PersonX fixes the toaster",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.4172353744506836,
+      "head": "PersonX toasts with everyone",
+      "relation": "xReact",
+      "tail": "included"
+    },
+    {
+      "score": 0.41563189029693604,
+      "head": "PersonX buys a loaf of bread",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4115138053894043,
+      "head": "PersonX eats a great deal of bread",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.4072209596633911,
+      "head": "PersonX carries the bread",
+      "relation": "xIntent",
+      "tail": "to help his mother"
+    },
+    {
+      "score": 0.40578150749206543,
+      "head": "PersonX tastes the bread",
+      "relation": "xEffect",
+      "tail": "likes the bread"
+    },
+    {
+      "score": 0.40578126907348633,
+      "head": "PersonX tastes the bread",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.40578126907348633,
+      "head": "PersonX tastes the bread",
+      "relation": "xIntent",
+      "tail": "to eat the bread"
+    },
+    {
+      "score": 0.40480494499206543,
+      "head": "PersonX toasts with champagne",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.40480494499206543,
+      "head": "PersonX toasts with champagne",
+      "relation": "xReact",
+      "tail": "festive"
+    }
+  ],
+  "I like to toast the bread so it's nice and crispy.": [
+    {
+      "score": 0.4749554395675659,
+      "head": "PersonX loves the smell of freshly baked bread",
+      "relation": "xEffect",
+      "tail": "loves to bake bread"
+    },
+    {
+      "score": 0.4345463514328003,
+      "head": "PersonX eats a great deal of bread",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.43144458532333374,
+      "head": "PersonX bakes bread",
+      "relation": "xIntent",
+      "tail": "to share his hobby with others"
+    },
+    {
+      "score": 0.42608410120010376,
+      "head": "PersonX makes a loaf of bread",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.42249423265457153,
+      "head": "PersonX bakes a loaf of bread",
+      "relation": "xWant",
+      "tail": "to bake more bread"
+    },
+    {
+      "score": 0.41726744174957275,
+      "head": "PersonX explains that there is no bread",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.4115120768547058,
+      "head": "PersonX fixes the toaster",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.39882349967956543,
+      "head": "PersonX invents the toast",
+      "relation": "xNeed",
+      "tail": "to have a good idea"
+    },
+    {
+      "score": 0.3986999988555908,
+      "head": "PersonX burned the toast",
+      "relation": "xAttr",
+      "tail": "hotheaded"
+    },
+    {
+      "score": 0.39698827266693115,
+      "head": "PersonX makes bread",
+      "relation": "xAttr",
+      "tail": "skilled"
+    },
+    {
+      "score": 0.3923277258872986,
+      "head": "PersonX buys a loaf of bread",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.39021533727645874,
+      "head": "PersonX tastes the bread",
+      "relation": "xEffect",
+      "tail": "likes the bread"
+    },
+    {
+      "score": 0.3902151584625244,
+      "head": "PersonX tastes the bread",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.3902151584625244,
+      "head": "PersonX tastes the bread",
+      "relation": "xIntent",
+      "tail": "to eat the bread"
+    },
+    {
+      "score": 0.3895341157913208,
+      "head": "PersonX is learning how to bake bread",
+      "relation": "xNeed",
+      "tail": "to have a desire to bake bread"
+    },
+    {
+      "score": 0.3895341157913208,
+      "head": "PersonX is learning how to bake bread",
+      "relation": "xIntent",
+      "tail": "to be self sufficient"
+    },
+    {
+      "score": 0.3857414722442627,
+      "head": "PersonX eats the bread",
+      "relation": "xIntent",
+      "tail": "to be nourished"
+    },
+    {
+      "score": 0.3827689290046692,
+      "head": "PersonX asks PersonY to buy a loaf of bread",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.3820652961730957,
+      "head": "PersonX eats bread",
+      "relation": "xIntent",
+      "tail": "to feel full"
+    },
+    {
+      "score": 0.3813217878341675,
+      "head": "PersonX gives a toast",
+      "relation": "xIntent",
+      "tail": "to be the center of attention"
+    }
+  ]
+}

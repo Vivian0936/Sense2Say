@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: You know that I have a huge crush on Kendall.  I got her to go to the movies with me.",
+  "central_words": [
+    "size",
+    "crush",
+    "person_named_kendall",
+    "movie"
+  ],
+  "final_edges": [
+    "crush ─[/r/Desires]→ to_talk_to_her",
+    "crush ─[/r/Desires]→ to_meet_the_crush_again",
+    "crush ─[/r/HasReaction]→ happy",
+    "crush ─[/r/Desires]→ to_tell_her",
+    "crush ─[/r/Desires]→ to_kiss_someone",
+    "crush ─[/r/Desires]→ to_talk_to_PersonY",
+    "crush ─[/r/Desires]→ to_get_closer_to_PersonY",
+    "crush ─[/r/Desires]→ to_kiss_the_girl"
+  ]
+}

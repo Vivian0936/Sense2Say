@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: That seminar about the new drugs was so boring.\nS2: Well at least it's time for the reception.\nS1: I want to change my clothes and fix my makeup.",
+  "central_words": [
+    "seminar",
+    "new_seminar",
+    "drug",
+    "boring_seminar",
+    "reception",
+    "clothing",
+    "makeup"
+  ],
+  "selected_inference_edges": [
+    "engine ─[/r/HasReaction]→ loud",
+    "engine ─[/r/HasReaction]→ quiet",
+    "engine ─[/r/HasProperty]→ noisy"
+  ],
+  "hints": [
+    "Engine often makes people feel loud.",
+    "Engine often makes people feel quiet.",
+    "Engine shows you're noisy."
+  ],
+  "response": "Oh, I can imagine that. The seminar might have been loud, but it's time to freshen up before the reception. Let's take a moment to relax and rejuvenate before heading out."
+}

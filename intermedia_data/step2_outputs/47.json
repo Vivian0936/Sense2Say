@@ -1,0 +1,35 @@
+{
+  "dialogue_id": "Sydney was being mean to people, but she felt bad afterwards.",
+  "original_nodes": [
+    "mean",
+    "work",
+    "angry"
+  ],
+  "refined_nodes": [
+    "rude_behavior",
+    "occupation",
+    "angry_emotion"
+  ],
+  "mapping": {
+    "mean": "rude_behavior",
+    "work": "occupation",
+    "angry": "angry_emotion"
+  },
+  "edges": [
+    {
+      "source": "computers",
+      "target": "occupation",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "job",
+      "target": "occupation",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "occupation",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

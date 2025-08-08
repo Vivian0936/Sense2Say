@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: I spent several hours playing with the puppies at the shelter yesterday.\nS2: Did you find one to adopt?\nS1: I did, but it turns out Mom is allergic to dogs. She flared up at the dog hair on my clothes.",
+  "central_words": [
+    "puppy",
+    "animal_shelter",
+    "mother",
+    "allergic_individual",
+    "dog",
+    "dog_hair",
+    "clothing"
+  ],
+  "final_edges": [
+    "puppy ─[/r/LeadsTo]→ is_surprised_by_the_puppies",
+    "dog ─[/r/HasReaction]→ playful",
+    "puppy ─[/r/LeadsTo]→ is_happy",
+    "puppy ─[/r/HasReaction]→ upset",
+    "puppy ─[/r/Desires]→ to_have_a_pet",
+    "puppy ─[/r/Desires]→ to_help_the_puppy",
+    "puppy ─[/r/Desires]→ to_be_a_family_pet",
+    "animal_shelter ─[/r/HasReaction]→ compassionate",
+    "puppy ─[/r/HasReaction]→ happy",
+    "dog ─[/r/Desires]→ to_be_with_a_pet",
+    "dog ─[/r/HasProperty]→ friendly"
+  ]
+}

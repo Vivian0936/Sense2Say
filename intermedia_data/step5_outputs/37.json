@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: It is literally worrying how many pills I have to take.\nS2: What are those all for?\nS1: I am not sure myself. But I have to bring them all in to my doctor today so that he can figure out what's wrong with me.",
+  "central_words": [
+    "medication",
+    "agreement",
+    "physician"
+  ],
+  "selected_inference_edges": [
+    "hungry ─[/r/HasReaction]→ content",
+    "hungry ─[/r/HasReaction]→ happy",
+    "hungry ─[/r/LeadsTo]→ is_satisfied"
+  ]
+}

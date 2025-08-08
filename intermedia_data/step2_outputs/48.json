@@ -1,0 +1,82 @@
+{
+  "dialogue_id": "Riley's friends did not invite them to play football with them so Riley decided to make their own fun and painted a picture.",
+  "original_nodes": [
+    "terrible",
+    "guy",
+    "neighbourhood",
+    "football",
+    "sorry",
+    "picture",
+    "mad"
+  ],
+  "refined_nodes": [
+    "terrible_person",
+    "neighbor",
+    "neighborhood",
+    "football",
+    "apology",
+    "photo",
+    "anger"
+  ],
+  "mapping": {
+    "terrible": "terrible_person",
+    "guy": "neighbor",
+    "neighborhood": "neighborhood",
+    "football": "football",
+    "sorry": "apology",
+    "picture": "photo",
+    "mad": "anger"
+  },
+  "edges": [
+    {
+      "source": "fellow",
+      "target": "neighbor",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fellow",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "physical_activity",
+      "target": "football",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "game",
+      "target": "football",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "photo",
+      "target": "photo",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "photo",
+      "target": "image",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "photo",
+      "target": "photograph",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "photograph",
+      "target": "photo",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "neighbor",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "football",
+      "target": "sport",
+      "label": "/r/IsA"
+    }
+  ]
+}

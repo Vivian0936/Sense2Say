@@ -1,0 +1,147 @@
+{
+  "dialogue_id": "Jordan always felt awful seeing stray cats around, so Jordan raised money to help build a bigger animal shelter in their neighborhood.",
+  "zero_hop_nodes": [
+    "goal",
+    "shelter",
+    "able",
+    "large",
+    "money",
+    "unwanted",
+    "cat",
+    "chance",
+    "home"
+  ],
+  "nodes": [
+    "chance",
+    "hunt_mice",
+    "cat",
+    "shelter",
+    "money",
+    "soccer",
+    "unwanted",
+    "bank",
+    "wallet",
+    "profit",
+    "bed",
+    "place",
+    "tent",
+    "home",
+    "lap",
+    "nest",
+    "house",
+    "building",
+    "purpose",
+    "goal",
+    "able",
+    "large",
+    "opportunity",
+    "luck"
+  ],
+  "edges": [
+    {
+      "source": "chance",
+      "target": "opportunity",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "chance",
+      "target": "luck",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hunt_mice",
+      "target": "cat",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "cat",
+      "target": "lap",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cat",
+      "target": "bed",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shelter",
+      "target": "tent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "shelter",
+      "target": "house",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "shelter",
+      "target": "building",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "money",
+      "target": "bank",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "wallet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "profit",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bank",
+      "target": "money",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bank",
+      "target": "building",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "wallet",
+      "target": "money",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "place",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "nest",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "building",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "purpose",
+      "target": "goal",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "goal",
+      "target": "soccer",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

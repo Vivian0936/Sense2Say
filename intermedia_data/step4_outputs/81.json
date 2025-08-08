@@ -1,0 +1,26 @@
+{
+  "dialogue_context": "S1: I don't get how you can live in a place that has such a dirty garage.",
+  "central_words": [
+    "dirty_garage",
+    "garage"
+  ],
+  "final_edges": [
+    "dirty_garage ─[/r/HasReaction]→ excited",
+    "dirty_garage ─[/r/LeadsTo]→ has_more_space",
+    "dirty_garage ─[/r/HasPrerequisite]→ to_have_the_motivation_to_clean",
+    "dirty_garage ─[/r/HasPrerequisite]→ to_be_outside",
+    "dirty_garage ─[/r/Desires]→ to_clean_up",
+    "dirty_garage ─[/r/HasReaction]→ pleased",
+    "garage ─[/r/HasReaction]→ amused",
+    "garage ─[/r/HasReaction]→ interested",
+    "dirty_garage ─[/r/HasProperty]→ organized",
+    "dirty_garage ─[/r/HasReaction]→ pleased",
+    "garage ─[/r/Desires]→ to_be_prepared_for_an_emergency",
+    "garage ─[/r/HasPrerequisite]→ to_be_able_to_get_into_the_garage",
+    "garage ─[/r/LeadsTo]→ is_proud_of_his_work",
+    "garage ─[/r/HasProperty]→ irresponsible",
+    "garage ─[/r/HasReaction]→ happy",
+    "garage ─[/r/Desires]→ to_get_some_work_done",
+    "garage ─[/r/Desires]→ to_drive_the_car"
+  ]
+}

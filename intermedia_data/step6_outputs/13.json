@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Hey Austin, opened the door!\nS2: Why what do you need?\nS1: We left our toys in your room, can we get it now please?",
+  "central_words": [
+    "Austin",
+    "door",
+    "toy",
+    "room"
+  ],
+  "selected_inference_edges": [
+    "door ─[/r/LeadsTo]→ enters_the_room",
+    "door ─[/r/HasProperty]→ reliable",
+    "door ─[/r/HasReaction]→ annoyed"
+  ],
+  "hints": [
+    "Door can lead to enters the room.",
+    "Door shows you're reliable.",
+    "Door often makes people feel annoyed."
+  ],
+  "response": "Sorry to bother you, but can you let us in for a minute? We left our toys in the room and we'd really like to retrieve them. (optional) Oh, and I know you might be busy, but thanks for being so helpful."
+}

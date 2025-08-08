@@ -1,0 +1,57 @@
+{
+  "dialogue_id": "example_05",
+  "original_nodes": [
+    "skye",
+    "city",
+    "council"
+  ],
+  "refined_nodes": [
+  "skye",
+  "city",
+  "city_council"
+
+  ],
+  "mapping": {
+  "skye": "skye",
+  "city": "city",
+  "council": "city_council"
+},
+  "edges": [
+  {
+    "source": "government",
+    "target": "capital",
+    "label": "/r/RelatedTo"
+  },
+  {
+    "source": "city",
+    "target": "capital",
+    "label": "/r/RelatedTo"
+  },
+  {
+    "source": "city",
+    "target": "town",
+    "label": "/r/RelatedTo"
+  },
+  {
+    "source": "city",
+    "target": "car",
+    "label": "/r/AtLocation"
+  },
+  {
+    "source": "city_council",
+    "target": "group",
+    "label": "/r/RelatedTo"
+  },
+  {
+    "source": "city_council",
+    "target": "government",
+    "label": "/r/RelatedTo"
+  },
+  {
+    "source": "city_council",
+    "target": "decision_making",
+    "label": "/r/UsedFor"
+  }
+]
+
+}

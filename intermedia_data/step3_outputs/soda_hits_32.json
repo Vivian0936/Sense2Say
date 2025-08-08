@@ -1,0 +1,266 @@
+{
+  "Man that party last weekend was awesome.": [
+    {
+      "score": 0.49969327449798584,
+      "head": "PersonX has a great party",
+      "relation": "xIntent",
+      "tail": "to be popular"
+    },
+    {
+      "score": 0.4853156805038452,
+      "head": "PersonX is glad he did not go to the party",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4759896993637085,
+      "head": "PersonX enjoyed an evening party",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.4759896993637085,
+      "head": "PersonX enjoyed an evening party",
+      "relation": "xWant",
+      "tail": "to go to another party"
+    },
+    {
+      "score": 0.4759896993637085,
+      "head": "PersonX enjoyed an evening party",
+      "relation": "xAttr",
+      "tail": "sociable"
+    },
+    {
+      "score": 0.4759896993637085,
+      "head": "PersonX enjoyed an evening party",
+      "relation": "xEffect",
+      "tail": "gets drunk"
+    },
+    {
+      "score": 0.4718669652938843,
+      "head": "PersonX gave a wonderful dinner party",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.46433717012405396,
+      "head": "PersonX is glad to be at the party",
+      "relation": "xAttr",
+      "tail": "happy"
+    },
+    {
+      "score": 0.46145641803741455,
+      "head": "PersonX has a nice party",
+      "relation": "xAttr",
+      "tail": "a good host"
+    },
+    {
+      "score": 0.44248896837234497,
+      "head": "PersonX had a party",
+      "relation": "xWant",
+      "tail": "to go to another party"
+    },
+    {
+      "score": 0.44248896837234497,
+      "head": "PersonX had a party",
+      "relation": "xAttr",
+      "tail": "a social person"
+    },
+    {
+      "score": 0.44248896837234497,
+      "head": "PersonX had a party",
+      "relation": "xEffect",
+      "tail": "is drunk"
+    },
+    {
+      "score": 0.43126803636550903,
+      "head": "PersonX has a New Year's Day party",
+      "relation": "xNeed",
+      "tail": "to invite people"
+    },
+    {
+      "score": 0.42822301387786865,
+      "head": "PersonX loves a party",
+      "relation": "xReact",
+      "tail": "fun"
+    },
+    {
+      "score": 0.41918307542800903,
+      "head": "PersonX went to the party",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    },
+    {
+      "score": 0.418664813041687,
+      "head": "PersonX likes the weekend",
+      "relation": "xEffect",
+      "tail": "is happy on the weekend"
+    },
+    {
+      "score": 0.4156394600868225,
+      "head": "PersonX enjoys one party",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.41426265239715576,
+      "head": "PersonX has a good time at PartyZ",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.41178202629089355,
+      "head": "PersonX and his neighbours having a late-night party",
+      "relation": "xIntent",
+      "tail": "to enjoy the party"
+    },
+    {
+      "score": 0.4099775552749634,
+      "head": "PersonX enjoys a surprise party",
+      "relation": "xWant",
+      "tail": "to throw a surprise party"
+    }
+  ],
+  "Dude I did so much cocaine that night.": [
+    {
+      "score": 0.47253406047821045,
+      "head": "PersonX doesn't use cocaine",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.417399525642395,
+      "head": "PersonX gets high on drugs",
+      "relation": "xEffect",
+      "tail": "is arrested"
+    },
+    {
+      "score": 0.4040037989616394,
+      "head": "PersonX likes to drink coke",
+      "relation": "xEffect",
+      "tail": "drinks more coke"
+    },
+    {
+      "score": 0.39928364753723145,
+      "head": "PersonX had too much to drink",
+      "relation": "xEffect",
+      "tail": "gets drunk"
+    },
+    {
+      "score": 0.39708203077316284,
+      "head": "PersonX becomes addicted to a substance",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.39489781856536865,
+      "head": "PersonX becomes addicted to drugs",
+      "relation": "xReact",
+      "tail": "trapped"
+    },
+    {
+      "score": 0.3935747742652893,
+      "head": "PersonX is addicted to drugs",
+      "relation": "xWant",
+      "tail": "to stop using drugs"
+    },
+    {
+      "score": 0.3926387429237366,
+      "head": "PersonX drunk too much",
+      "relation": "xReact",
+      "tail": "sick"
+    },
+    {
+      "score": 0.3920234441757202,
+      "head": "PersonX feels good after being on drugs",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3880308270454407,
+      "head": "PersonX and PersonY say no to drugs",
+      "relation": "xEffect",
+      "tail": "and PersonY remain drug-free"
+    },
+    {
+      "score": 0.3880308270454407,
+      "head": "PersonX and PersonY say no to drugs",
+      "relation": "xIntent",
+      "tail": "to stay clean and PersonY wants to stay alive"
+    },
+    {
+      "score": 0.38785678148269653,
+      "head": "PersonX had a couple of drinks",
+      "relation": "xReact",
+      "tail": "in control"
+    },
+    {
+      "score": 0.386142373085022,
+      "head": "PersonX was a drug dealer",
+      "relation": "xReact",
+      "tail": "regretful"
+    },
+    {
+      "score": 0.3861299753189087,
+      "head": "PersonX regrets what he did last night",
+      "relation": "xAttr",
+      "tail": "remorseful"
+    },
+    {
+      "score": 0.3861299157142639,
+      "head": "PersonX regrets what he did last night",
+      "relation": "xWant",
+      "tail": "to make up for it"
+    },
+    {
+      "score": 0.3861299157142639,
+      "head": "PersonX regrets what he did last night",
+      "relation": "xWant",
+      "tail": "to be more careful"
+    },
+    {
+      "score": 0.3861299157142639,
+      "head": "PersonX regrets what he did last night",
+      "relation": "xEffect",
+      "tail": "doesn’t do it again"
+    },
+    {
+      "score": 0.3812873363494873,
+      "head": "PersonX grabs a coke from the fridge",
+      "relation": "xWant",
+      "tail": "to get drunk"
+    },
+    {
+      "score": 0.3812747597694397,
+      "head": "PersonX had a drink in the afternoon",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.37992554903030396,
+      "head": "PersonX got drunk on his birthday",
+      "relation": "xEffect",
+      "tail": "is embarrassed"
+    }
+  ],
+  "My parents totally flipped when they saw the mess that was left.": [
+    {
+      "score": 0.3667188286781311,
+      "head": "PersonX gives her parents a shock",
+      "relation": "xWant",
+      "tail": "to surprise them"
+    },
+    {
+      "score": 0.3599063754081726,
+      "head": "PersonX feels upset by her parents",
+      "relation": "xWant",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.35970592498779297,
+      "head": "PersonX surprises her parents",
+      "relation": "xEffect",
+      "tail": "is happy"
+    }
+  ]
+}

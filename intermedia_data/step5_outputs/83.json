@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: I think Tracy is going to leave me.\nS2: Why would you say a thing like that?\nS1: We've struggled financially since day one of the marriage. And I just can't carry all the stress of being the only one working. So I told her she needed to get a job.",
+  "central_words": [
+    "Tracy",
+    "marriage",
+    "stress",
+    "work",
+    "job"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ angry"
+  ]
+}

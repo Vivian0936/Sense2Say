@@ -1,0 +1,110 @@
+{
+  "dialogue_id": "Robin and their friends shop around a busy store. Robin takes all the items they want to the counter and waits in line.",
+  "zero_hop_nodes": [
+    "walmart",
+    "friend",
+    "cart",
+    "item",
+    "counter",
+    "line"
+  ],
+  "nodes": [
+    "walmart",
+    "supermarket",
+    "straight",
+    "dog",
+    "confiding",
+    "item",
+    "counting",
+    "counter",
+    "price",
+    "companionship",
+    "plate",
+    "coast",
+    "toy",
+    "kitchen",
+    "vehicle",
+    "verse",
+    "line",
+    "cart",
+    "friend",
+    "working_on"
+  ],
+  "edges": [
+    {
+      "source": "straight",
+      "target": "line",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "confiding",
+      "target": "friend",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "item",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "item",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "item",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "counting",
+      "target": "counter",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "counter",
+      "target": "kitchen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "counter",
+      "target": "working_on",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "line",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "verse",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cart",
+      "target": "supermarket",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cart",
+      "target": "vehicle",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

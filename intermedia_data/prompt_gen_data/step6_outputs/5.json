@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: Hey, Skye. I've been meaning to talk to you about something.\nS2: Hey, what's up?\nS1: I wanted to tell you that I've been elected to the city council.",
+  "central_words": [
+    "skye",
+    "city",
+    "city_council"
+  ],
+  "selected_inference_edges": [
+    "city_council ─[/r/HasReaction]→ pleased",
+    "alcohol ─[/r/Causes]→ loss_of_inhibition",
+    "stress ─[/r/RelatedTo]→ need_for_relief"
+  ],
+  "hints": [
+    "City council often makes people feel pleased.",
+    "Stress is closely related to need for relief."
+  ],
+  "response": "S2: Wow, that's amazing news! I'm so proud of you. I know how much hard work and dedication went into that campaign. You deserve this, and I'm really excited to see what positive changes you'll bring to our city. I hope this new role brings you joy and relief from the stress you've been carrying. Congratulations, again!"
+}

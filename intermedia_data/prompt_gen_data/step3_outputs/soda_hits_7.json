@@ -1,0 +1,42 @@
+{
+  "Wow, that's a great shot! How close were you to the alligator when you took it?": [],
+  "I was pretty close. I had to zoom in a bit, but I was maybe 10 or 15 feet away from it.": [
+    {
+      "score": 0.41516995429992676,
+      "head": "PersonX says something about the distance",
+      "relation": "xWant",
+      "tail": "to get closer"
+    },
+    {
+      "score": 0.41516995429992676,
+      "head": "PersonX says something about the distance",
+      "relation": "xAttr",
+      "tail": "opinionated"
+    },
+    {
+      "score": 0.3910599946975708,
+      "head": "PersonX can see very far",
+      "relation": "xNeed",
+      "tail": "to be near a window"
+    },
+    {
+      "score": 0.391059935092926,
+      "head": "PersonX can see very far",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.3639500141143799,
+      "head": "PersonX stares into the distance",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.36393868923187256,
+      "head": "PersonX gazes into the distance",
+      "relation": "xIntent",
+      "tail": "to see something beautiful"
+    }
+  ],
+  "That's amazing! I've never been that close to an alligator before. What was it like?": []
+}

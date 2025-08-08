@@ -1,0 +1,79 @@
+{
+  "dialogue_id": "Taylor has taken up himself to ensure Kai study properly thus increasing his efficiency at school.",
+  "zero_hop_nodes": [
+    "taylore",
+    "study",
+    "tiring",
+    "grade",
+    "efficiency",
+    "school"
+  ],
+  "nodes": [
+    "efficiency",
+    "school",
+    "fail",
+    "taylore",
+    "pass_class",
+    "taking_examination",
+    "pass_university_exams",
+    "grade",
+    "children",
+    "class",
+    "learn_about_subject",
+    "tiring",
+    "study",
+    "human"
+  ],
+  "edges": [
+    {
+      "source": "school",
+      "target": "children",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "fail",
+      "target": "taking_examination",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "pass_class",
+      "target": "study",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "taking_examination",
+      "target": "grade",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "pass_university_exams",
+      "target": "study",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "grade",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "fail",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "learn_about_subject",
+      "target": "study",
+      "label": "/r/HasPrerequisite"
+    }
+  ]
+}

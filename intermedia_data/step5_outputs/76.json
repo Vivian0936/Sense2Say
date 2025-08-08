@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I feel like nothing I say ever gets taken seriously.\nS2: Why, what happened? Something at work again?\nS1: Yeah. My boss keeps telling me I am doing something wrong when I know I'm not! She keeps telling me what to do when the work is supposed to be subjective!\nS2: Ah, well I guess it would be wise to just listen to her from now on. Don't waste your breath and put your job on the line. It's not worth it.\nS1: I know. I'm just exhausted from it all so I'm letting it go now. I'm just going to do what she wants me to do and turn in boring, mediocre work.",
+  "central_words": [
+    "work",
+    "boss",
+    "subjective_opinion",
+    "wise_person",
+    "breath",
+    "job",
+    "job_position",
+    "value",
+    "exhausted_state",
+    "boring_work",
+    "mediocre_work"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ annoyed",
+    "car ─[/r/HasPrerequisite]→"
+  ]
+}

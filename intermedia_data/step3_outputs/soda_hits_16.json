@@ -1,0 +1,269 @@
+{
+  "I was on a stand up show!": [
+    {
+      "score": 0.4949975609779358,
+      "head": "PersonX suddenly made a stand",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.47666943073272705,
+      "head": "PersonX attended a show",
+      "relation": "xIntent",
+      "tail": "to see a band"
+    },
+    {
+      "score": 0.47666943073272705,
+      "head": "PersonX attended a show",
+      "relation": "xReact",
+      "tail": "refreshed"
+    },
+    {
+      "score": 0.47308969497680664,
+      "head": "PersonX had a one-night stand",
+      "relation": "xAttr",
+      "tail": "promiscuous"
+    },
+    {
+      "score": 0.47308969497680664,
+      "head": "PersonX had a one-night stand",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.43359363079071045,
+      "head": "PersonX stands him up",
+      "relation": "xEffect",
+      "tail": "feels guilty"
+    },
+    {
+      "score": 0.43178343772888184,
+      "head": "PersonX finally stands up",
+      "relation": "xEffect",
+      "tail": "feels proud"
+    },
+    {
+      "score": 0.42931926250457764,
+      "head": "PersonX stands up from his chair",
+      "relation": "xReact",
+      "tail": "alert"
+    },
+    {
+      "score": 0.42931926250457764,
+      "head": "PersonX stands up from his chair",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.42443788051605225,
+      "head": "PersonX is standing up",
+      "relation": "xIntent",
+      "tail": "to show leadership"
+    },
+    {
+      "score": 0.4221985936164856,
+      "head": "PersonX wants to stand up",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4217938780784607,
+      "head": "PersonX booked a show",
+      "relation": "xAttr",
+      "tail": "organized"
+    },
+    {
+      "score": 0.4217938780784607,
+      "head": "PersonX booked a show",
+      "relation": "xAttr",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4217938780784607,
+      "head": "PersonX booked a show",
+      "relation": "xIntent",
+      "tail": "to make money"
+    },
+    {
+      "score": 0.4166087508201599,
+      "head": "PersonX chooses to stand up",
+      "relation": "xAttr",
+      "tail": "courageous"
+    },
+    {
+      "score": 0.4142373204231262,
+      "head": "PersonX tells PersonY to stand up",
+      "relation": "xReact",
+      "tail": "powerful"
+    },
+    {
+      "score": 0.41274547576904297,
+      "head": "PersonX stands up and listens",
+      "relation": "xReact",
+      "tail": "strong"
+    },
+    {
+      "score": 0.41124749183654785,
+      "head": "PersonX stands up to leave",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.41124749183654785,
+      "head": "PersonX stands up to leave",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.41090768575668335,
+      "head": "PersonX wishes the show were over",
+      "relation": "xReact",
+      "tail": "anxious"
+    }
+  ],
+  "That's why you moved out there.": [
+    {
+      "score": 0.392248272895813,
+      "head": "PersonX thinks about moving out",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.36616194248199463,
+      "head": "PersonX picked a nice place to live",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.36221110820770264,
+      "head": "PersonX doesn't like living here",
+      "relation": "xReact",
+      "tail": "bored"
+    },
+    {
+      "score": 0.36221110820770264,
+      "head": "PersonX doesn't like living here",
+      "relation": "xNeed",
+      "tail": "to have a bad feeling about living here"
+    },
+    {
+      "score": 0.36221110820770264,
+      "head": "PersonX doesn't like living here",
+      "relation": "xReact",
+      "tail": "anxious"
+    }
+  ],
+  "True, LA is amazing.": [
+    {
+      "score": 0.43821972608566284,
+      "head": "PersonX travels to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to experience a new culture"
+    },
+    {
+      "score": 0.43821972608566284,
+      "head": "PersonX travels to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to see the world"
+    },
+    {
+      "score": 0.4382196068763733,
+      "head": "PersonX travels to Los Angeles",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.4382196068763733,
+      "head": "PersonX travels to Los Angeles",
+      "relation": "xNeed",
+      "tail": "to be interested in going to LA"
+    },
+    {
+      "score": 0.4274558424949646,
+      "head": "PersonX moves to LA",
+      "relation": "xWant",
+      "tail": "to be a star"
+    },
+    {
+      "score": 0.4274558424949646,
+      "head": "PersonX moves to LA",
+      "relation": "xWant",
+      "tail": "to live in LA"
+    },
+    {
+      "score": 0.4274558424949646,
+      "head": "PersonX moves to LA",
+      "relation": "xAttr",
+      "tail": "independent"
+    },
+    {
+      "score": 0.4262963533401489,
+      "head": "PersonX spent time in Los Angeles",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.4262963533401489,
+      "head": "PersonX spent time in Los Angeles",
+      "relation": "xIntent",
+      "tail": "to travel"
+    },
+    {
+      "score": 0.42624491453170776,
+      "head": "PersonX is going to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to be a successful actor"
+    },
+    {
+      "score": 0.4239880442619324,
+      "head": "PersonX decides to move to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to live in a big city"
+    },
+    {
+      "score": 0.4239880442619324,
+      "head": "PersonX decides to move to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to be famous"
+    },
+    {
+      "score": 0.4016302227973938,
+      "head": "PersonX goes from LA to New York",
+      "relation": "xEffect",
+      "tail": "gets a promotion"
+    },
+    {
+      "score": 0.4016302227973938,
+      "head": "PersonX goes from LA to New York",
+      "relation": "xNeed",
+      "tail": "to be on a plane"
+    },
+    {
+      "score": 0.40019160509109497,
+      "head": "PersonX drives to Los Angeles",
+      "relation": "xNeed",
+      "tail": "to be able to drive"
+    },
+    {
+      "score": 0.3995378613471985,
+      "head": "PersonX is moving to Los Angeles",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.3995378613471985,
+      "head": "PersonX is moving to Los Angeles",
+      "relation": "xReact",
+      "tail": "happy"
+    }
+  ],
+  "You are really funny!": [
+    {
+      "score": 0.35163068771362305,
+      "head": "PersonX thanks PersonY for making him laugh",
+      "relation": "xEffect",
+      "tail": "feels better"
+    }
+  ],
+  "Thanks, I try my best.": []
+}

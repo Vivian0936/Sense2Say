@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I'm sorry I'm late. I had to go back home because I thought I left the oven on.",
+  "central_words": [
+    "apology",
+    "late_arrival",
+    "oven"
+  ],
+  "selected_inference_edges": [
+    "oven ─[/r/HasReaction]→ pleased",
+    "oven ─[/r/HasReaction]→ protective",
+    "oven ─[/r/HasReaction]→ accomplished"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I've been nervous and depressed all day.\nS2: What's wrong? You could have called me, when ever you need me\nS1: I know. Everything just seems to be going wrong.\nS2: I understand I have been there before. You know it's only a temporary thing.\nS1: It doesn't seem temporary. I've been just wringing my hands all day trying to think about anything else.",
+  "central_words": [
+    "nervous_state",
+    "depressed_state",
+    "temporary_state",
+    "hand"
+  ],
+  "selected_inference_edges": [
+    "depressed_state ─[/r/LeadsTo]→ takes_antidepressants",
+    "depressed_state ─[/r/HasReaction]→ sad",
+    "nervous_state ─[/r/LeadsTo]→ is_relaxed"
+  ],
+  "hints": [
+    "Depressed state can lead to takes antidepressants.",
+    "Depressed state often makes people feel sad.",
+    "Nervous state can lead to is relaxed."
+  ],
+  "response": "I'm really sorry you're feeling this way. Maybe taking a break and doing something you enjoy could help—maybe watch a movie or take a walk, whatever you feel comfortable with. If it continues, it may be helpful to talk to a professional; it's okay to take care of your mental health."
+}

@@ -1,0 +1,55 @@
+{
+  "dialogue_id": "Quinn was trying to let their friend know how they felt. Quinn defined their feelings in simple terms.",
+  "original_nodes": [
+    "hungry",
+    "dinner",
+    "stomach"
+  ],
+  "refined_nodes": [
+    "hunger",
+    "meal",
+    "stomach"
+  ],
+  "mapping": {
+    "hungry": "hunger",
+    "dinner": "meal",
+    "stomach": "stomach"
+  },
+  "edges": [
+    {
+      "source": "plate",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "stomach",
+      "target": "food",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "stomach",
+      "target": "belly",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "stomach",
+      "target": "human_body",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "meal",
+      "target": "meal",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "meal",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meal",
+      "target": "napkin",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

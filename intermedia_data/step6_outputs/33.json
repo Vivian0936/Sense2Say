@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: Aubrey and I have decided to date one another exclusively.\nS2: I thought you guys were already exclusive.\nS1: No, we spent a few months just getting to know one another.",
+  "central_words": [
+    "Aubrey",
+    "guy",
+    "exclusivity"
+  ],
+  "selected_inference_edges": [
+    "hungry ─[/r/HasReaction]→ content",
+    "hungry ─[/r/HasReaction]→ happy",
+    "hungry ─[/r/LeadsTo]→ is_satisfied"
+  ],
+  "hints": [
+    "Hungry often makes people feel content.",
+    "Hungry often makes people feel happy.",
+    "Hungry can lead to is satisfied."
+  ],
+  "response": "That's wonderful news! Congratulations on taking your relationship to the next level. It sounds like you're feeling pretty content about it."
+}

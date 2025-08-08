@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: Hey Austin, opened the door!\nS2: Why what do you need?\nS1: We left our toys in your room, can we get it now please?",
+  "central_words": [
+    "Austin",
+    "door",
+    "toy",
+    "room"
+  ],
+  "selected_inference_edges": [
+    "door ─[/r/LeadsTo]→ enters_the_room",
+    "door ─[/r/HasProperty]→ reliable",
+    "door ─[/r/HasReaction]→ annoyed"
+  ]
+}

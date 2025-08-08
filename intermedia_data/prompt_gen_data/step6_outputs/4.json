@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I can't believe I burnt the meat. I was really looking forward to this meal.\nS2: What happened?\nS1: I don't know. I was cooking it and then all of a sudden it was burnt.",
+  "central_words": [
+    "meat",
+    "meal",
+    "sudden_event"
+  ],
+  "selected_inference_edges": [
+    "meal ─[/r/HasReaction]→ proud",
+    "meat ─[/r/HasReaction]→ excited",
+    "meat ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Meal often makes people feel proud.",
+    "Meat often makes people feel excited.",
+    "Meat often makes people feel happy."
+  ],
+  "response": "S2: I'm sorry to hear that. Cooking a meal can be a satisfying experience, and it's disappointing when things don't go as planned. Try not to be too hard on yourself. Perhaps next time you can set a timer to keep track of the cooking time."
+}

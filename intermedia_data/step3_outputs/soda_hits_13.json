@@ -1,0 +1,308 @@
+{
+  "Hey Austin, opened the door!": [
+    {
+      "score": 0.49084848165512085,
+      "head": "PersonX swings the door open",
+      "relation": "xIntent",
+      "tail": "to get in"
+    },
+    {
+      "score": 0.4908484220504761,
+      "head": "PersonX swings the door open",
+      "relation": "xEffect",
+      "tail": "enters the room"
+    },
+    {
+      "score": 0.47770339250564575,
+      "head": "PersonX arrives at your door",
+      "relation": "xWant",
+      "tail": "to come in"
+    },
+    {
+      "score": 0.477703332901001,
+      "head": "PersonX arrives at your door",
+      "relation": "xAttr",
+      "tail": "reliable"
+    },
+    {
+      "score": 0.47648894786834717,
+      "head": "PersonX finds the door open",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.47648894786834717,
+      "head": "PersonX finds the door open",
+      "relation": "xIntent",
+      "tail": "to get in"
+    },
+    {
+      "score": 0.47520583868026733,
+      "head": "PersonX tried to open the door",
+      "relation": "xWant",
+      "tail": "to try again"
+    },
+    {
+      "score": 0.47520583868026733,
+      "head": "PersonX tried to open the door",
+      "relation": "xIntent",
+      "tail": "to help his sister"
+    },
+    {
+      "score": 0.4735453724861145,
+      "head": "PersonX just closed the door",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.47134923934936523,
+      "head": "PersonX reaches the door",
+      "relation": "xEffect",
+      "tail": "opens the door"
+    },
+    {
+      "score": 0.4711568355560303,
+      "head": "PersonX answers the door",
+      "relation": "xEffect",
+      "tail": "is surprised"
+    },
+    {
+      "score": 0.4711568355560303,
+      "head": "PersonX answers the door",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.46652019023895264,
+      "head": "PersonX gets a door opened",
+      "relation": "xNeed",
+      "tail": "to knock on the door"
+    },
+    {
+      "score": 0.46355730295181274,
+      "head": "PersonX moves to Austin",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.4616599678993225,
+      "head": "PersonX finds out the door is open",
+      "relation": "xIntent",
+      "tail": "to know what is going on"
+    },
+    {
+      "score": 0.4616599678993225,
+      "head": "PersonX finds out the door is open",
+      "relation": "xNeed",
+      "tail": "to be looking for the door"
+    },
+    {
+      "score": 0.46165984869003296,
+      "head": "PersonX finds out the door is open",
+      "relation": "xEffect",
+      "tail": "leaves the room"
+    },
+    {
+      "score": 0.4591744542121887,
+      "head": "PersonX arrives at the door",
+      "relation": "xIntent",
+      "tail": "to see the house"
+    },
+    {
+      "score": 0.4591744542121887,
+      "head": "PersonX arrives at the door",
+      "relation": "xIntent",
+      "tail": "to be home"
+    },
+    {
+      "score": 0.457402765750885,
+      "head": "PersonX looks at the door",
+      "relation": "xWant",
+      "tail": "to leave"
+    }
+  ],
+  "Why what do you need?": [
+    {
+      "score": 0.42749667167663574,
+      "head": "PersonX knows what is required",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.42749667167663574,
+      "head": "PersonX knows what is required",
+      "relation": "xReact",
+      "tail": "ready"
+    },
+    {
+      "score": 0.42749661207199097,
+      "head": "PersonX knows what is required",
+      "relation": "xAttr",
+      "tail": "wise"
+    },
+    {
+      "score": 0.4095374345779419,
+      "head": "PersonX gathers some basic necessities",
+      "relation": "xIntent",
+      "tail": "to be prepared for a journey"
+    },
+    {
+      "score": 0.3978835344314575,
+      "head": "PersonX writes a list of things she needs to buy",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.36631667613983154,
+      "head": "PersonX wonders what’s in the box",
+      "relation": "xWant",
+      "tail": "to open the box"
+    },
+    {
+      "score": 0.3599567413330078,
+      "head": "PersonX wonders how many supplies they'll need",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.35553550720214844,
+      "head": "PersonX lists all the reasons",
+      "relation": "xAttr",
+      "tail": "logical"
+    },
+    {
+      "score": 0.35553550720214844,
+      "head": "PersonX lists all the reasons",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.3555353879928589,
+      "head": "PersonX lists all the reasons",
+      "relation": "xIntent",
+      "tail": "to make a list"
+    }
+  ],
+  "We left our toys in your room, can we get it now please?": [
+    {
+      "score": 0.5011225938796997,
+      "head": "PersonX gives away his old toys",
+      "relation": "xIntent",
+      "tail": "to help others"
+    },
+    {
+      "score": 0.4755675792694092,
+      "head": "PersonX buys some toys",
+      "relation": "xWant",
+      "tail": "to play with them"
+    },
+    {
+      "score": 0.4729517698287964,
+      "head": "PersonX loves to get a new toy",
+      "relation": "xEffect",
+      "tail": "plays with the toy"
+    },
+    {
+      "score": 0.47265660762786865,
+      "head": "PersonX buys batteries for her son's toy",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.4676865339279175,
+      "head": "PersonX wants to keep PersonY’s toys",
+      "relation": "xWant",
+      "tail": "to play with PersonY’s toys"
+    },
+    {
+      "score": 0.46426934003829956,
+      "head": "PersonX searches for lost toys",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.4606401324272156,
+      "head": "PersonX goes to a toy store",
+      "relation": "xEffect",
+      "tail": "buys a toy"
+    },
+    {
+      "score": 0.45999282598495483,
+      "head": "PersonX buys a new toy",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.45321935415267944,
+      "head": "PersonX does not share his toys",
+      "relation": "xEffect",
+      "tail": "is a spoiled brat"
+    },
+    {
+      "score": 0.45321935415267944,
+      "head": "PersonX does not share his toys",
+      "relation": "xIntent",
+      "tail": "to be selfish"
+    },
+    {
+      "score": 0.4470518231391907,
+      "head": "PersonX buys toys for PersonY",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.44430816173553467,
+      "head": "PersonX gifts PersonY a teddy bear",
+      "relation": "xIntent",
+      "tail": "to show PersonY that he cares"
+    },
+    {
+      "score": 0.44099992513656616,
+      "head": "PersonX is interested in PersonY's toys",
+      "relation": "xEffect",
+      "tail": "plays with PersonY's toys"
+    },
+    {
+      "score": 0.43275153636932373,
+      "head": "PersonX greets PersonY and offers a new toy",
+      "relation": "xNeed",
+      "tail": "to have been friendly with PersonY"
+    },
+    {
+      "score": 0.43275153636932373,
+      "head": "PersonX greets PersonY and offers a new toy",
+      "relation": "xReact",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.4172414541244507,
+      "head": "PersonX retrieves her teddy bear",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.4126097559928894,
+      "head": "PersonX brings a toy dog to PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4072000980377197,
+      "head": "PersonX moves a child's toy",
+      "relation": "xEffect",
+      "tail": "is reprimanded by the child"
+    },
+    {
+      "score": 0.40631353855133057,
+      "head": "PersonX's new toy breaks",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.40522587299346924,
+      "head": "PersonX gives her son the responsibility of choosing his toys",
+      "relation": "xEffect",
+      "tail": "has a good relationship with her son"
+    }
+  ]
+}

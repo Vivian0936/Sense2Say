@@ -1,0 +1,35 @@
+{
+  "dialogue_id": "Sasha was on a stand up comedy show and she thinks it was really funny and amusing.",
+  "zero_hop_nodes": [
+    "stand",
+    "true",
+    "amazing",
+    "funny"
+  ],
+  "nodes": [
+    "walk",
+    "stand",
+    "leg",
+    "true",
+    "amazing",
+    "funny",
+    "wait_in_line"
+  ],
+  "edges": [
+    {
+      "source": "stand",
+      "target": "walk",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "stand",
+      "target": "leg",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "stand",
+      "target": "wait_in_line",
+      "label": "/r/HasSubevent"
+    }
+  ]
+}

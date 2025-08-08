@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I had to kick Jan out of my house last night.\nS2: What got you so mad that you kicked her out of the house?\nS1: She kept bugging the dog and bothering him.",
+  "central_words": [
+    "Jan",
+    "house",
+    "night",
+    "anger",
+    "dog"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ awake",
+    "coffee ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Coffee often makes people feel alert.",
+    "Coffee often makes people feel awake.",
+    "Coffee often makes people feel happy."
+  ],
+  "response": "That must be frustrating. Dogs can get upset easily when they're bothered. Maybe you should give Jan some tips on how to properly interact with pets to avoid future incidents."
+}

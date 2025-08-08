@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: Do you want to go the beach tomorrow?\nS2: Sure, but don't you have work tomorrow?\nS1: Not anymore. I got let go yesterday.\nS2: Seriously, why?\nS1: They said I was always leaving early and stealing company time.",
+  "central_words": [
+    "beach",
+    "work",
+    "company"
+  ],
+  "selected_inference_edges": [
+    "beach ─[/r/HasReaction]→ excited",
+    "beach ─[/r/LeadsTo]→ has_a_good_time_at_the_beach",
+    "beach ─[/r/HasProperty]→ a_beach_person"
+  ]
+}

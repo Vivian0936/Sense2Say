@@ -1,0 +1,71 @@
+{
+  "dialogue_id": "example_10",
+  "original_nodes": [
+    "option",
+    "project",
+    "quitter",
+    "capable",
+    "end",
+    "difficult"
+  ],
+  "refined_nodes": [
+  "option",
+  "project",
+  "quitter",
+  "capable_person",
+  "end",
+  "difficult_task"
+
+  ],
+  "mapping": {
+  "option": "option",
+  "project": "project",
+  "quitter": "quitter",
+  "capable": "capable_person",
+  "end": "end",
+  "difficult": "difficult_task"
+}
+,
+  "edges": [
+    {
+      "source": "easy",
+      "target": "challenging",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "easy",
+      "target": "hard",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "work_project",
+      "target": "near_completion",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "work_project",
+      "target": "task",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "finish",
+      "target": "conclusion",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "beginning",
+      "target": "conclusion",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "conclusion",
+      "target": "beginning",
+      "label": "/r/Antonym"
+    },
+    {
+      "source": "challenging",
+      "target": "hard",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

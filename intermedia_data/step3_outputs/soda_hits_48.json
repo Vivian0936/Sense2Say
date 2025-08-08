@@ -1,0 +1,247 @@
+{
+  "I had a terrible day today. The guys in the neighbourhood were playing football but didn't invite me.": [],
+  "I'm sorry, maybe they'll invite you next time. They probably had enough guys for now.": [
+    {
+      "score": 0.45941001176834106,
+      "head": "PersonX asks to be invited back",
+      "relation": "xAttr",
+      "tail": "trustworthy"
+    },
+    {
+      "score": 0.45752620697021484,
+      "head": "PersonX never gets invited",
+      "relation": "xAttr",
+      "tail": "uninteresting"
+    },
+    {
+      "score": 0.4220077395439148,
+      "head": "PersonX forgets that he or she was not invited",
+      "relation": "xEffect",
+      "tail": "is left out"
+    },
+    {
+      "score": 0.4220077395439148,
+      "head": "PersonX forgets that he or she was not invited",
+      "relation": "xAttr",
+      "tail": "forgetful"
+    },
+    {
+      "score": 0.4206960201263428,
+      "head": "PersonX will invite personY again",
+      "relation": "xWant",
+      "tail": "to see personY again"
+    },
+    {
+      "score": 0.4206960201263428,
+      "head": "PersonX will invite personY again",
+      "relation": "xIntent",
+      "tail": "to spend time with personY"
+    },
+    {
+      "score": 0.4206075668334961,
+      "head": "PersonX regrets having invited PersonY",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4206075668334961,
+      "head": "PersonX regrets having invited PersonY",
+      "relation": "xAttr",
+      "tail": "remorseful"
+    },
+    {
+      "score": 0.4206075668334961,
+      "head": "PersonX regrets having invited PersonY",
+      "relation": "xEffect",
+      "tail": "is angry with PersonY"
+    },
+    {
+      "score": 0.41810715198516846,
+      "head": "PersonX rips up the invitation",
+      "relation": "xIntent",
+      "tail": "to express his anger"
+    },
+    {
+      "score": 0.41810715198516846,
+      "head": "PersonX rips up the invitation",
+      "relation": "xEffect",
+      "tail": "gets angry"
+    },
+    {
+      "score": 0.4129742383956909,
+      "head": "PersonX is always invited",
+      "relation": "xReact",
+      "tail": "appreciated"
+    },
+    {
+      "score": 0.40994757413864136,
+      "head": "PersonX has not received an invitation",
+      "relation": "xEffect",
+      "tail": "is not invited to the party"
+    },
+    {
+      "score": 0.40994757413864136,
+      "head": "PersonX has not received an invitation",
+      "relation": "xAttr",
+      "tail": "unappreciative"
+    },
+    {
+      "score": 0.40479665994644165,
+      "head": "PersonX is not allowed to invite her friends",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.40293312072753906,
+      "head": "PersonX forgets to invite PersonY",
+      "relation": "xAttr",
+      "tail": "forgetful"
+    },
+    {
+      "score": 0.4010852575302124,
+      "head": "PersonX’s invitation is declined",
+      "relation": "xEffect",
+      "tail": "is disappointed"
+    },
+    {
+      "score": 0.40065622329711914,
+      "head": "PersonX invites PersonY to join",
+      "relation": "xWant",
+      "tail": "to hang out with PersonY"
+    },
+    {
+      "score": 0.399003267288208,
+      "head": "PersonX invites friends to a gathering",
+      "relation": "xIntent",
+      "tail": "to be social"
+    },
+    {
+      "score": 0.399003267288208,
+      "head": "PersonX invites friends to a gathering",
+      "relation": "xIntent",
+      "tail": "to spend time with friends"
+    }
+  ],
+  "Doesn't matter. I decided to paint a picture instead. It was nice while I was doing it but I'm mad again.": [
+    {
+      "score": 0.42930030822753906,
+      "head": "PersonX persuades PersonY to paint a picture",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.4293001890182495,
+      "head": "PersonX persuades PersonY to paint a picture",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.42308706045150757,
+      "head": "PersonX sees PersonY paint a picture",
+      "relation": "xNeed",
+      "tail": "to be in the same room as PersonY"
+    },
+    {
+      "score": 0.42308688163757324,
+      "head": "PersonX sees PersonY paint a picture",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4205446243286133,
+      "head": "PersonX sees PersonY painting a picture",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4205446243286133,
+      "head": "PersonX sees PersonY painting a picture",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.41297101974487305,
+      "head": "PersonX and PersonY paint a picture",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3864476680755615,
+      "head": "PersonX paints a picture of PersonY",
+      "relation": "xIntent",
+      "tail": "to express his feelings"
+    },
+    {
+      "score": 0.3789501190185547,
+      "head": "PersonX said the picture looked cool",
+      "relation": "xIntent",
+      "tail": "to make a good impression"
+    },
+    {
+      "score": 0.37755995988845825,
+      "head": "PersonX gives the painting to PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.37755995988845825,
+      "head": "PersonX gives the painting to PersonY",
+      "relation": "xEffect",
+      "tail": "gets thanked by PersonY"
+    },
+    {
+      "score": 0.3762437105178833,
+      "head": "PersonX does not like the painting",
+      "relation": "xIntent",
+      "tail": "to change the painting"
+    },
+    {
+      "score": 0.3762437105178833,
+      "head": "PersonX does not like the painting",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.37390631437301636,
+      "head": "PersonX begins painting again",
+      "relation": "xReact",
+      "tail": "inspired"
+    },
+    {
+      "score": 0.37390631437301636,
+      "head": "PersonX begins painting again",
+      "relation": "xIntent",
+      "tail": "to make art"
+    },
+    {
+      "score": 0.37328869104385376,
+      "head": "PersonX notices a painting",
+      "relation": "xReact",
+      "tail": "amazed"
+    },
+    {
+      "score": 0.37328040599823,
+      "head": "PersonX draws a picture of PersonY",
+      "relation": "xReact",
+      "tail": "creative"
+    },
+    {
+      "score": 0.37212979793548584,
+      "head": "PersonX sees a painting",
+      "relation": "xReact",
+      "tail": "moved"
+    },
+    {
+      "score": 0.3714369535446167,
+      "head": "PersonX paints a pretty picture",
+      "relation": "xWant",
+      "tail": "to paint a better one"
+    },
+    {
+      "score": 0.3714369535446167,
+      "head": "PersonX paints a pretty picture",
+      "relation": "xNeed",
+      "tail": "to have paint"
+    }
+  ]
+}

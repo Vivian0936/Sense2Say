@@ -1,0 +1,39 @@
+{
+  "dialogue_id": "Ash wasn't just being reprimanded by the parents for being so reckless, Sydney also gave Ash hell.",
+  "zero_hop_nodes": [
+    "ash",
+    "parent",
+    "angry"
+  ],
+  "nodes": [
+    "name_child",
+    "angry",
+    "ash",
+    "parent",
+    "mother",
+    "soot",
+    "dad"
+  ],
+  "edges": [
+    {
+      "source": "name_child",
+      "target": "parent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "ash",
+      "target": "soot",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

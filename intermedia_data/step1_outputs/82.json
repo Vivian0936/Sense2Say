@@ -1,0 +1,115 @@
+{
+  "dialogue_id": "During the speech, Remy gave Casey's interpretation of the situation to the guests.",
+  "zero_hop_nodes": [
+    "meeting",
+    "partner",
+    "program",
+    "casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "behalf"
+  ],
+  "nodes": [
+    "go_south",
+    "opera",
+    "meeting",
+    "casey",
+    "learn_programming_language",
+    "described_as_desperate",
+    "programmer",
+    "program",
+    "partner",
+    "notepad",
+    "behalf",
+    "stranger",
+    "thank_host",
+    "interpretation",
+    "turn_bad",
+    "kissing",
+    "agenda",
+    "stay_overnight",
+    "mate",
+    "situation",
+    "guest",
+    "gay",
+    "front_door"
+  ],
+  "edges": [
+    {
+      "source": "go_south",
+      "target": "situation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "meeting",
+      "target": "notepad",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "meeting",
+      "target": "agenda",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "meeting",
+      "target": "stranger",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "learn_programming_language",
+      "target": "program",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "described_as_desperate",
+      "target": "situation",
+      "label": "/r/ReceivesAction"
+    },
+    {
+      "source": "programmer",
+      "target": "program",
+      "label": "/r/CreatedBy"
+    },
+    {
+      "source": "program",
+      "target": "opera",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "partner",
+      "target": "kissing",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "partner",
+      "target": "gay",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "partner",
+      "target": "mate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "thank_host",
+      "target": "guest",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "turn_bad",
+      "target": "situation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "stay_overnight",
+      "target": "guest",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "guest",
+      "target": "front_door",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "dialogue_id": "Alex loved all instruments but in particular, she was happiest when she tickled the ivories.",
+  "original_nodes": [
+    "piano",
+    "instrument",
+    "ivory"
+  ],
+  "refined_nodes": [
+    "piano",
+    "musical_instrument",
+    "ivory_keys"
+  ],
+  "mapping": {
+    "piano": "piano",
+    "instrument": "musical_instrument",
+    "ivory": "ivory_keys"
+  },
+  "edges": [
+    {
+      "source": "clarinet",
+      "target": "musical_instrument",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "percussion_instrument",
+      "target": "piano",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "guitare",
+      "target": "musical_instrument",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "ivory_keys",
+      "target": "tusk",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ivory_keys",
+      "target": "elephant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "tusk",
+      "target": "elephant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "instrument_of_music",
+      "target": "piano",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "musical_instrument",
+      "target": "woodwind",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "performing_music",
+      "target": "piano",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

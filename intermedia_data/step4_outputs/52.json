@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: My knee is hurting so bad right now\nS2: Oh no, are you okay?\nS1: Yeah, I slipped and fell when I was walking outside",
+  "central_words": [
+    "knee"
+  ],
+  "final_edges": [
+    "knee ─[/r/HasReaction]→ hurt",
+    "knee ─[/r/HasReaction]→ in_pain",
+    "knee ─[/r/Desires]→ to_be_healthy",
+    "knee ─[/r/LeadsTo]→ can_walk_again",
+    "knee ─[/r/HasReaction]→ relieved",
+    "knee ─[/r/HasProperty]→ romantic",
+    "knee ─[/r/HasReaction]→ happy",
+    "knee ─[/r/HasProperty]→ clumsy",
+    "knee ─[/r/Desires]→ to_propose",
+    "knee ─[/r/Desires]→ to_propose_to_his_girlfriend",
+    "knee ─[/r/HasReaction]→ annoyed",
+    "knee ─[/r/HasReaction]→ ashamed",
+    "knee ─[/r/HasPrerequisite]→ to_be_willing_to_kneel",
+    "knee ─[/r/HasProperty]→ clumsy"
+  ]
+}

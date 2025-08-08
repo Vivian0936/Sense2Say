@@ -1,0 +1,63 @@
+{
+  "dialogue_id": "Jesse shopped one day. The weather was cold, rainy, and dark. So it was a perfect day to spend inside at the local mall.",
+  "original_nodes": [
+    "weather",
+    "terrible",
+    "trip",
+    "mall"
+  ],
+  "refined_nodes": [
+    "weather",
+    "poor_weather",
+    "trip",
+    "mall"
+  ],
+  "mapping": {
+    "weather": "weather",
+    "terrible": "poor_weather",
+    "trip": "trip",
+    "mall": "mall"
+  },
+  "edges": [
+    {
+      "source": "shopping_arcade",
+      "target": "mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shopping",
+      "target": "mall",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "escalator",
+      "target": "mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "trip",
+      "target": "fall",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "trip",
+      "target": "walking",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "trip",
+      "target": "dance",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "weather",
+      "target": "rain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "weather",
+      "target": "thunder",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

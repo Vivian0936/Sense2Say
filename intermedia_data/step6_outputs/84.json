@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: I'd like to run as class president.\nS2: That is a hard job. Are you sure you can handle it?\nS1: I'm sure I can. It will be good practice for my future.\nS2: What would you like to be after we graduate?\nS1: I would like to go into politics. I find this very interesting.",
+  "central_words": [
+    "class",
+    "presidency",
+    "difficulty",
+    "position",
+    "certainty",
+    "practice",
+    "future",
+    "politics",
+    "interest"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ content"
+  ],
+  "hints": [
+    "Pizza often makes people feel happy.",
+    "Pizza often makes people feel excited.",
+    "Pizza often makes people feel content."
+  ],
+  "response": "That's great to hear! Running for class president will definitely be good practice for your future in politics. Let's talk about your campaign ideas—what kind of changes would you like to bring to our school? And, since we're on the topic, what's your favorite type of pizza? 😉"
+}

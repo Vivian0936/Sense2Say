@@ -1,0 +1,12 @@
+{
+  "dialogue_context": "S1: I don't get how you can live in a place that has such a dirty garage.",
+  "central_words": [
+    "dirty_garage",
+    "garage"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ happy",
+    "car ─[/r/HasReaction]→ excited",
+    "car ─[/r/HasReaction]→ pleased"
+  ]
+}

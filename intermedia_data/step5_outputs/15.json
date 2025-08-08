@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: Do you want a Mimosa with breakfast?\nS2: No way, I feel sick from drinking so much last night.\nS1: Sometimes, a little alcohol can actually cure a hangover!",
+  "central_words": [
+    "mimosa",
+    "breakfast",
+    "illness",
+    "night",
+    "alcoholic_beverage",
+    "hangover"
+  ],
+  "selected_inference_edges": [
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/HasReaction]→ interested",
+    "breakfast ─[/r/LeadsTo]→ is_very_energetic"
+  ]
+}

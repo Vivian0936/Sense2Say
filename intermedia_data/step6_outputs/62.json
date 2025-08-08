@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: I'm so glad I joined these clubs and made some new friends\nS2: It's good to know people at school so you can have fun and meet new people\nS1: Yeah, I don't know why I was so shy at first but now I am having a good time",
+  "central_words": [
+    "happiness",
+    "club",
+    "new_club",
+    "friend",
+    "school",
+    "fun",
+    "shyness"
+  ],
+  "selected_inference_edges": [
+    "club ─[/r/HasProperty]→ outgoing",
+    "club ─[/r/HasReaction]→ excited",
+    "club ─[/r/HasProperty]→ intelligent"
+  ],
+  "hints": [
+    "Club shows you're outgoing.",
+    "Club often makes people feel excited.",
+    "Club shows you're intelligent."
+  ],
+  "response": "Sounds like you're really enjoying yourself in the clubs! It's great to see you being outgoing and meeting new people. What's the most exciting thing you've learned or experienced so far in the clubs?"
+}

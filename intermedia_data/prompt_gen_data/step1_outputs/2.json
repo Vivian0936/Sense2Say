@@ -1,0 +1,60 @@
+{
+  "dialogue_id": "example_02",
+  "zero_hop_nodes": [
+    "friend",
+    "usual",
+    "new",
+    "teacher",
+    "strict"
+  ],
+  "nodes": [
+    "school_student",
+    "teacher",
+    "friend",
+    "new",
+    "classroom",
+    "usual",
+    "strict",
+    "confiding",
+    "school_students",
+    "dog",
+    "companionship"
+  ],
+  "edges": [
+    {
+      "source": "school_student",
+      "target": "teacher",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "teacher",
+      "target": "school_students",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "teacher",
+      "target": "classroom",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

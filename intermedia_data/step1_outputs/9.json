@@ -1,0 +1,98 @@
+{
+  "dialogue_id": "Jan was at Taylor's house and wouldn't stop harassing their dog. Taylor kicked Jan out of the house.",
+  "zero_hop_nodes": [
+    "jan",
+    "house",
+    "night",
+    "mad",
+    "dog"
+  ],
+  "nodes": [
+    "home",
+    "dog",
+    "room",
+    "bark",
+    "sleep",
+    "mad",
+    "night",
+    "jan",
+    "guard_house",
+    "evening",
+    "pet",
+    "dream",
+    "computer",
+    "house"
+  ],
+  "edges": [
+    {
+      "source": "home",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dog",
+      "target": "bark",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "guard_house",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "pet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "room",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "jan",
+      "target": "jan",
+      "label": "/r/Synonym"
+    },
+    {
+      "source": "guard_house",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pet",
+      "target": "dog",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dream",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "computer",
+      "target": "house",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

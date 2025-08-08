@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I can't believe I burnt the meat. I was really looking forward to this meal.\nS2: What happened?\nS1: I don't know. I was cooking it and then all of a sudden it was burnt.",
+  "central_words": [
+    "meat",
+    "meal",
+    "sudden_event"
+  ],
+  "selected_inference_edges": [
+    "meal ─[/r/HasReaction]→ proud",
+    "meat ─[/r/HasReaction]→ excited",
+    "meat ─[/r/HasReaction]→ happy"
+  ]
+}

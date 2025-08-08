@@ -1,0 +1,12 @@
+{
+  "dialogue_context": "S1: I have to turn the page now\nS2: I am not done reading yet.\nS1: The narrator just turned the page too.",
+  "central_words": [
+    "web_page",
+    "narrator"
+  ],
+  "final_edges": [
+    "web_page ─[/r/LeadsTo]→ reads_the_last_page",
+    "web_page ─[/r/HasReaction]→ absorbed",
+    "web_page ─[/r/LeadsTo]→ reads_the_last_page"
+  ]
+}

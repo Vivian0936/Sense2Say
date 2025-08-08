@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: This was a really hard exam to take\nS2: yeah, I cant believe that it is 90% of our grade and it's due soon\nS1: I stayed up all night, but I believe all the hard work and studying will pay of for sure one of these days!",
+  "central_words": [
+    "difficult_exam",
+    "exam",
+    "grade",
+    "night",
+    "work",
+    "confident_response"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ pleased"
+  ]
+}

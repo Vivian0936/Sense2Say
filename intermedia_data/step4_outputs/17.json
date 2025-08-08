@@ -1,0 +1,27 @@
+{
+  "dialogue_context": "S1: I love piano so much! I like all instruments, but there's nothing like tickling the ivories!",
+  "central_words": [
+    "piano",
+    "musical_instrument",
+    "ivory_keys"
+  ],
+  "final_edges": [
+    "piano ─[/r/HasReaction]→ moved",
+    "piano ─[/r/LeadsTo]→ is_inspired_to_learn_to_play_the_piano",
+    "piano ─[/r/HasReaction]→ confident",
+    "piano ─[/r/HasProperty]→ smart",
+    "piano ─[/r/Desires]→ to_play_the_piano",
+    "piano ─[/r/HasProperty]→ talented",
+    "piano ─[/r/HasReaction]→ proud",
+    "piano ─[/r/HasReaction]→ hopeful",
+    "piano ─[/r/HasProperty]→ talented",
+    "piano ─[/r/Desires]→ to_play_the_piano",
+    "piano ─[/r/HasProperty]→ a_quick_learner",
+    "piano ─[/r/Desires]→ to_express_herself",
+    "piano ─[/r/HasReaction]→ relaxed",
+    "piano ─[/r/HasReaction]→ pleased",
+    "piano ─[/r/Desires]→ to_have_a_grand_piano",
+    "piano ─[/r/Desires]→ to_improve_her_skills",
+    "piano ─[/r/Desires]→ to_improve_her_skill"
+  ]
+}

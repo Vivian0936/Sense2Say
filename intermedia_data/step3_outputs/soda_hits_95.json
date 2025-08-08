@@ -1,0 +1,91 @@
+{
+  "I'll take these leftover bones outside.": [
+    {
+      "score": 0.4201025366783142,
+      "head": "PersonX digs up old bones",
+      "relation": "xIntent",
+      "tail": "to find the remains of his ancestor"
+    },
+    {
+      "score": 0.4201025366783142,
+      "head": "PersonX digs up old bones",
+      "relation": "xAttr",
+      "tail": "curious"
+    },
+    {
+      "score": 0.4201025366783142,
+      "head": "PersonX digs up old bones",
+      "relation": "xIntent",
+      "tail": "to study them"
+    },
+    {
+      "score": 0.4201025366783142,
+      "head": "PersonX digs up old bones",
+      "relation": "xNeed",
+      "tail": "to have a fascination with old bones"
+    },
+    {
+      "score": 0.37227296829223633,
+      "head": "PersonX gets a broken bone",
+      "relation": "xWant",
+      "tail": "to be on crutches"
+    },
+    {
+      "score": 0.3654754161834717,
+      "head": "PersonX breaks the bone",
+      "relation": "xReact",
+      "tail": "pain"
+    },
+    {
+      "score": 0.36173874139785767,
+      "head": "PersonX breaks another bone",
+      "relation": "xWant",
+      "tail": "to go to the hospital"
+    },
+    {
+      "score": 0.36173874139785767,
+      "head": "PersonX breaks another bone",
+      "relation": "xEffect",
+      "tail": "has a cast on his arm"
+    }
+  ],
+  "What are you doing with them?": [],
+  "I'm tossing them out for the dog.": [
+    {
+      "score": 0.3748903274536133,
+      "head": "PersonX sells the dogs",
+      "relation": "xEffect",
+      "tail": "is glad to be rid of the dogs"
+    },
+    {
+      "score": 0.36292898654937744,
+      "head": "PersonX's dog eats PersonY's hat",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3611510992050171,
+      "head": "PersonX's dog poops in the house",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.3576173782348633,
+      "head": "PersonX brings in dog food",
+      "relation": "xWant",
+      "tail": "to take care of the dog"
+    },
+    {
+      "score": 0.35421550273895264,
+      "head": "PersonX put on the dog",
+      "relation": "xIntent",
+      "tail": "to have a pet"
+    },
+    {
+      "score": 0.35255908966064453,
+      "head": "PersonX brings home a pet dog",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ]
+}

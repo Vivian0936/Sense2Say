@@ -1,0 +1,42 @@
+{
+  "dialogue_id": "example_08",
+  "zero_hop_nodes": [
+    "town",
+    "city"
+  ],
+  "nodes": [
+    "school",
+    "building",
+    "city",
+    "capital",
+    "town",
+    "car"
+  ],
+  "edges": [
+    {
+      "source": "city",
+      "target": "capital",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "city",
+      "target": "town",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "city",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "town",
+      "target": "school",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "town",
+      "target": "building",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

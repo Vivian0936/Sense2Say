@@ -1,0 +1,181 @@
+{
+  "Hey man, I moved out of my parents place. It was finally time.": [
+    {
+      "score": 0.43699997663497925,
+      "head": "PersonX moved back in with his mom",
+      "relation": "xAttr",
+      "tail": "needy"
+    },
+    {
+      "score": 0.4200751781463623,
+      "head": "PersonX moves out of his parents’ house",
+      "relation": "xReact",
+      "tail": "free"
+    },
+    {
+      "score": 0.4200751781463623,
+      "head": "PersonX moves out of his parents’ house",
+      "relation": "xNeed",
+      "tail": "to have enough money to pay rent"
+    },
+    {
+      "score": 0.4137389063835144,
+      "head": "PersonX moves out of her parents' house",
+      "relation": "xEffect",
+      "tail": "is alone"
+    },
+    {
+      "score": 0.3983117341995239,
+      "head": "PersonX moved away from his father",
+      "relation": "xEffect",
+      "tail": "'s father is angry"
+    },
+    {
+      "score": 0.3983117341995239,
+      "head": "PersonX moved away from his father",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.38466620445251465,
+      "head": "PersonX thinks about moving out",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.38432884216308594,
+      "head": "PersonX regrets having dropped out of school",
+      "relation": "xEffect",
+      "tail": "returns to school"
+    },
+    {
+      "score": 0.3800733685493469,
+      "head": "PersonX regrets moving",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3795536160469055,
+      "head": "PersonX picked a nice place to live",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.37409090995788574,
+      "head": "PersonX moved back in",
+      "relation": "xIntent",
+      "tail": "to be close to his family"
+    },
+    {
+      "score": 0.3694748878479004,
+      "head": "PersonX moved into a new house",
+      "relation": "xIntent",
+      "tail": "to start a new life"
+    },
+    {
+      "score": 0.3694748878479004,
+      "head": "PersonX moved into a new house",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3666728138923645,
+      "head": "PersonX leaves her parents’ house",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3666728138923645,
+      "head": "PersonX leaves her parents’ house",
+      "relation": "xEffect",
+      "tail": "lives alone"
+    },
+    {
+      "score": 0.3648766875267029,
+      "head": "PersonX moves back into his old apartment",
+      "relation": "xAttr",
+      "tail": "independent"
+    },
+    {
+      "score": 0.35780954360961914,
+      "head": "PersonX tells his parents to leave",
+      "relation": "xEffect",
+      "tail": "'s parents leave"
+    },
+    {
+      "score": 0.35298967361450195,
+      "head": "PersonX moved",
+      "relation": "xEffect",
+      "tail": "is now in New York"
+    }
+  ],
+  "That's good. Might be good for a little change of scenery.": [],
+  "We never got along, we were fighting a lot.": [
+    {
+      "score": 0.4177532196044922,
+      "head": "PersonX regrets fighting PersonY",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38984644412994385,
+      "head": "PersonX never fought with PersonY",
+      "relation": "xEffect",
+      "tail": "and PersonY are friends"
+    },
+    {
+      "score": 0.3869602680206299,
+      "head": "PersonX regrets having quarreled",
+      "relation": "xAttr",
+      "tail": "repentant"
+    },
+    {
+      "score": 0.38309603929519653,
+      "head": "PersonX and PersonY are always fighting",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.3737027645111084,
+      "head": "PersonX and PersonY fought bitterly",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3707427978515625,
+      "head": "PersonX and PersonY get along for a while",
+      "relation": "xNeed",
+      "tail": "to be nice to PersonY"
+    },
+    {
+      "score": 0.3707427978515625,
+      "head": "PersonX and PersonY get along for a while",
+      "relation": "xEffect",
+      "tail": "and PersonY are happy"
+    },
+    {
+      "score": 0.3568122386932373,
+      "head": "PersonX decides not to keep fighting",
+      "relation": "xEffect",
+      "tail": "is no longer in the ring"
+    },
+    {
+      "score": 0.3568122386932373,
+      "head": "PersonX decides not to keep fighting",
+      "relation": "xIntent",
+      "tail": "to avoid the fight"
+    },
+    {
+      "score": 0.3533139228820801,
+      "head": "PersonX and PersonY get along well",
+      "relation": "xAttr",
+      "tail": "sociable"
+    },
+    {
+      "score": 0.3503161668777466,
+      "head": "PersonX and PersonY got into a quarrel",
+      "relation": "xEffect",
+      "tail": "and PersonY broke up"
+    }
+  ]
+}

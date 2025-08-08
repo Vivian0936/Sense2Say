@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I finally found out what was going on at my place!\nS2: What happened, what was it?\nS1: I caught a mouse that was the responsible for the gnawing sounds.",
+  "central_words": [
+    "mouse",
+    "responsibility",
+    "sound"
+  ],
+  "selected_inference_edges": [
+    "mouse ─[/r/LeadsTo]→ is_grossed_out",
+    "mouse ─[/r/HasProperty]→ kind",
+    "mouse ─[/r/HasReaction]→ delighted"
+  ],
+  "hints": [
+    "Mouse can lead to is grossed out.",
+    "Mouse shows you're kind.",
+    "Mouse often makes people feel delighted."
+  ],
+  "response": "Wow, that's great that you found out what was making the noise! Catching a mouse can be a bit gross, but I'm sure you're relieved to know it's out of your home. You're pretty resourceful to handle it yourself, good job!"
+}

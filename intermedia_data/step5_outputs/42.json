@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I feel so guilty for going out with friends for a while.\nS2: Why would you feel guilty?\nS1: Sydney's mother found Sydney unresponsive while I was gone and now I regret leaving.",
+  "central_words": [
+    "guilt",
+    "friend",
+    "Sydney",
+    "mother",
+    "unresponsive_mother"
+  ],
+  "selected_inference_edges": [
+    "guilt ─[/r/HasReaction]→ hurt",
+    "guilt ─[/r/LeadsTo]→ apologizes",
+    "guilt ─[/r/HasReaction]→ upset"
+  ]
+}

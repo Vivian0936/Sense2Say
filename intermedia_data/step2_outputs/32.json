@@ -1,0 +1,122 @@
+{
+  "dialogue_id": "Remy invited friends over and made a small party without  his parents permission last weekend. Remy parents punished him for a week.",
+  "original_nodes": [
+    "party",
+    "weekend",
+    "awesome",
+    "cocaine",
+    "night",
+    "parent",
+    "mess"
+  ],
+  "refined_nodes": [
+    "party",
+    "weekend",
+    "positive_experience",
+    "illegal_substance",
+    "night",
+    "parent",
+    "messy_situation"
+  ],
+  "mapping": {
+    "party": "party",
+    "weekend": "weekend",
+    "awesome": "positive_experience",
+    "cocaine": "illegal_substance",
+    "night": "night",
+    "parent": "parent",
+    "mess": "messy_situation"
+  },
+  "edges": [
+    {
+      "source": "name_child",
+      "target": "parent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "messy_situation",
+      "target": "desk",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "messy_situation",
+      "target": "having_party",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "messy_situation",
+      "target": "drilling_hole",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "gathering",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "addictive",
+      "target": "illegal_substance",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "parent",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "crack",
+      "target": "illegal_substance",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "illegal_substance",
+      "target": "chemical",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "dream",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: thanks for letting me sleep last night\nS2: you looked so peaceful I didn't want to wake you\nS1: it was a real long day and that dinner was so good",
+  "central_words": [
+    "night",
+    "peaceful_night",
+    "real_dinner",
+    "dinner"
+  ],
+  "selected_inference_edges": [
+    "dinner ─[/r/HasReaction]→ satisfied",
+    "dinner ─[/r/LeadsTo]→ is_happy",
+    "dinner ─[/r/HasReaction]→ relaxed"
+  ],
+  "hints": [
+    "Dinner often makes people feel satisfied.",
+    "Dinner can lead to is happy.",
+    "Dinner often makes people feel relaxed."
+  ],
+  "response": "Dinner sounds amazing! I'm glad you had a good meal and could finally relax. What is your favorite part about the dinner we made?"
+}

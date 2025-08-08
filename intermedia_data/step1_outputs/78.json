@@ -1,0 +1,214 @@
+{
+  "dialogue_id": "Robin wrote a story about the local plant. It was letting toxic waste into the water way and poisoning drinking water.",
+  "zero_hop_nodes": [
+    "story",
+    "paper",
+    "draft",
+    "lack",
+    "sign",
+    "neighborhood",
+    "school",
+    "local",
+    "plant",
+    "toxic",
+    "waste",
+    "water",
+    "drinking"
+  ],
+  "nodes": [
+    "having",
+    "tale",
+    "tree",
+    "garbage",
+    "lack",
+    "sign",
+    "book",
+    "plant",
+    "waste",
+    "toxic",
+    "glass",
+    "children",
+    "fish",
+    "neighborhood",
+    "bar",
+    "paper",
+    "draft",
+    "school",
+    "sheet",
+    "driveway",
+    "yard",
+    "seed",
+    "road",
+    "neighbor",
+    "class",
+    "local",
+    "stop",
+    "plot",
+    "trash",
+    "enough",
+    "steam",
+    "card",
+    "rubbish",
+    "river",
+    "water",
+    "flower",
+    "writing",
+    "story",
+    "have",
+    "drinking",
+    "human",
+    "wine"
+  ],
+  "edges": [
+    {
+      "source": "having",
+      "target": "lack",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "tale",
+      "target": "story",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "garbage",
+      "target": "waste",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "garbage",
+      "target": "trash",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "lack",
+      "target": "enough",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "lack",
+      "target": "have",
+      "label": "/r/DistinctFrom"
+    },
+    {
+      "source": "sign",
+      "target": "stop",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sign",
+      "target": "road",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plant",
+      "target": "seed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plant",
+      "target": "tree",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plant",
+      "target": "flower",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "waste",
+      "target": "trash",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "waste",
+      "target": "rubbish",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "glass",
+      "target": "drinking",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "children",
+      "target": "school",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "fish",
+      "target": "water",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "neighborhood",
+      "target": "driveway",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "neighborhood",
+      "target": "neighbor",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "neighborhood",
+      "target": "yard",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bar",
+      "target": "drinking",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "paper",
+      "target": "writing",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "paper",
+      "target": "sheet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "paper",
+      "target": "card",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "plot",
+      "target": "story",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "steam",
+      "target": "water",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "river",
+      "target": "water",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "story",
+      "target": "book",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drinking",
+      "target": "wine",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

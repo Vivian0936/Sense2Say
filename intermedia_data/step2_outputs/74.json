@@ -1,0 +1,114 @@
+{
+  "dialogue_id": "Kendall wanted to have a great birthday party for her friend so she bought the cake.",
+  "original_nodes": [
+    "birthday",
+    "party",
+    "friend",
+    "surprise",
+    "cost",
+    "cake"
+  ],
+  "refined_nodes": [
+    "birthday",
+    "birthday_party",
+    "friend",
+    "surprise",
+    "cost",
+    "birthday_cake"
+  ],
+  "mapping": {
+    "birthday": "birthday",
+    "party": "birthday_party",
+    "friend": "friend",
+    "surprise": "surprise",
+    "cost": "cost",
+    "cake": "birthday_cake"
+  },
+  "edges": [
+    {
+      "source": "cost",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cost",
+      "target": "value",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dessert",
+      "target": "birthday_cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "opening_gift",
+      "target": "surprise",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "value",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "birthday",
+      "target": "birthday_cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "birthday",
+      "target": "celebration",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "shock",
+      "target": "surprise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "birthday_cake",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "gathering",
+      "target": "birthday_party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday_party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "surprise",
+      "target": "birthday_party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "birthday_party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

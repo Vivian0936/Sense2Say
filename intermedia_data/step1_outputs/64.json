@@ -1,0 +1,72 @@
+{
+  "dialogue_id": "Addison heard Sydney's parents arguing about a divorce, and was afraid to tell Sydney.",
+  "zero_hop_nodes": [
+    "sydney",
+    "parent",
+    "divorce",
+    "afraid",
+    "upset"
+  ],
+  "nodes": [
+    "name_child",
+    "divorce",
+    "upset",
+    "stopping_being_married_to",
+    "taller_buildings_than_melbourne",
+    "stop_being_married_to",
+    "curl_curl",
+    "afraid",
+    "sydney",
+    "parent",
+    "mother",
+    "syd",
+    "dad"
+  ],
+  "edges": [
+    {
+      "source": "name_child",
+      "target": "parent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "divorce",
+      "target": "stopping_being_married_to",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "divorce",
+      "target": "stop_being_married_to",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "stopping_being_married_to",
+      "target": "divorce",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "taller_buildings_than_melbourne",
+      "target": "sydney",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "curl_curl",
+      "target": "sydney",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "sydney",
+      "target": "syd",
+      "label": "/r/DerivedFrom"
+    },
+    {
+      "source": "parent",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

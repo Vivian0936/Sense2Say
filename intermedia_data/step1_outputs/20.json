@@ -1,0 +1,47 @@
+{
+  "dialogue_id": "The coach tossed the ball into the air between the two players and Jesse immediately took the ball.",
+  "zero_hop_nodes": [
+    "surprised",
+    "able",
+    "ball",
+    "player"
+  ],
+  "nodes": [
+    "sporting_event",
+    "team",
+    "toy",
+    "record",
+    "able",
+    "round",
+    "surprised",
+    "player",
+    "ball"
+  ],
+  "edges": [
+    {
+      "source": "team",
+      "target": "player",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "player",
+      "target": "record",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "player",
+      "target": "sporting_event",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "ball",
+      "target": "round",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ball",
+      "target": "toy",
+      "label": "/r/IsA"
+    }
+  ]
+}

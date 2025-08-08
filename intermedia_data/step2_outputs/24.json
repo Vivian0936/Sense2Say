@@ -1,0 +1,65 @@
+{
+  "dialogue_id": "Riley wanted to show off their cooking skills, so Riley made fish in the kitchen.",
+  "original_nodes": [
+    "cooking",
+    "skill",
+    "fish"
+  ],
+  "refined_nodes": [
+    "cooking_skill",
+    "cooking_skill",
+    "fish"
+  ],
+  "mapping": {
+    "cooking": "cooking_skill",
+    "skill": "cooking_skill",
+    "fish": "fish"
+  },
+  "edges": [
+    {
+      "source": "being_good_at",
+      "target": "cooking_skill",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "water",
+      "target": "fish",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "meditation",
+      "target": "cooking_skill",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "competing_against",
+      "target": "cooking_skill",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "pan",
+      "target": "cooking_skill",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "bass",
+      "target": "fish",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "cooking_skill",
+      "target": "frying_pan",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "cooking_skill",
+      "target": "oven",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "fish",
+      "target": "animal",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

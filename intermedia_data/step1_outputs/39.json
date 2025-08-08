@@ -1,0 +1,56 @@
+{
+  "dialogue_id": "Today is a Valentine day.  Alex made a card for her boyfriend.",
+  "zero_hop_nodes": [
+    "happy",
+    "valentines",
+    "mike",
+    "alex",
+    "valentine",
+    "card"
+  ],
+  "nodes": [
+    "got_flu",
+    "paper",
+    "mike",
+    "greeting",
+    "hungry",
+    "valentines",
+    "valentine",
+    "happy",
+    "alex",
+    "card",
+    "deck"
+  ],
+  "edges": [
+    {
+      "source": "got_flu",
+      "target": "mike",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "paper",
+      "target": "card",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mike",
+      "target": "hungry",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "greeting",
+      "target": "card",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "card",
+      "target": "deck",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "deck",
+      "target": "card",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

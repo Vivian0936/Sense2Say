@@ -1,0 +1,118 @@
+{
+  "dialogue_id": "Ash was driving slow and looking for obstacles. Ash ensured their safety.",
+  "original_nodes": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary",
+    "slow",
+    "steady"
+  ],
+  "refined_nodes": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary_situation",
+    "slow_speed",
+    "steady_progress"
+  ],
+  "mapping": {
+    "storm": "storm",
+    "damage": "damage",
+    "night": "night",
+    "debris": "debris",
+    "road": "road",
+    "driving": "driving",
+    "scary": "scary_situation",
+    "slow": "slow_speed",
+    "steady": "steady_progress"
+  },
+  "edges": [
+    {
+      "source": "highway",
+      "target": "road",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "listening_to_radio",
+      "target": "driving",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "dangerous",
+      "target": "driving",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "malfunction",
+      "target": "damage",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "hurricane",
+      "target": "storm",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "driving",
+      "target": "changing_location",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "damage",
+      "target": "break",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "thunderstorm",
+      "target": "storm",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "storm",
+      "target": "thunder",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "road",
+      "target": "street",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "debris",
+      "target": "orbit",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dream",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

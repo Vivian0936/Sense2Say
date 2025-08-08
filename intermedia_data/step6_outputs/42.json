@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I feel so guilty for going out with friends for a while.\nS2: Why would you feel guilty?\nS1: Sydney's mother found Sydney unresponsive while I was gone and now I regret leaving.",
+  "central_words": [
+    "guilt",
+    "friend",
+    "Sydney",
+    "mother",
+    "unresponsive_mother"
+  ],
+  "selected_inference_edges": [
+    "guilt ─[/r/HasReaction]→ hurt",
+    "guilt ─[/r/LeadsTo]→ apologizes",
+    "guilt ─[/r/HasReaction]→ upset"
+  ],
+  "hints": [
+    "Guilt often makes people feel hurt.",
+    "Guilt can lead to apologizes.",
+    "Guilt often makes people feel upset."
+  ],
+  "response": "I'm really sorry to hear that. Of course, you should apologize for leaving, but remember that you can't control everything. Take this as a reminder to communicate better with your friends about your responsibilities."
+}

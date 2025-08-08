@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: This story of mine's been getting a lot of attention on the internet!\nS2: How many followers do you have now?\nS1: A lot! People are really enjoying reading it.",
+  "central_words": [
+    "story",
+    "attention",
+    "internet",
+    "follower"
+  ],
+  "selected_inference_edges": [
+    "story ─[/r/HasProperty]→ intelligent",
+    "story ─[/r/HasProperty]→ persistent",
+    "story ─[/r/LeadsTo]→ writes_more_stories"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "dialogue_context": "S1: I just got elected to be the President of the club.\nS2: Wow, that's amazing. What is your role?\nS1: I provide financial support to the members.",
+  "central_words": [
+    "president",
+    "club",
+    "amazing_role",
+    "position",
+    "financial_aspect",
+    "support_role",
+    "club_member"
+  ],
+  "final_edges": [
+    "club_member ─[/r/LeadsTo]→ is_popular",
+    "president ─[/r/Desires]→ to_be_the_leader",
+    "president ─[/r/HasReaction]→ proud",
+    "president ─[/r/Desires]→ to_make_a_difference",
+    "president ─[/r/HasReaction]→ powerful",
+    "president ─[/r/HasReaction]→ ambitious",
+    "president ─[/r/HasReaction]→ proud",
+    "president ─[/r/HasProperty]→ influential",
+    "president ─[/r/HasReaction]→ important",
+    "amazing_role ─[/r/Desires]→ to_be_a_performer",
+    "amazing_role ─[/r/HasReaction]→ satisfied",
+    "amazing_role ─[/r/HasProperty]→ expressive",
+    "amazing_role ─[/r/Desires]→ to_be_a_good_actor",
+    "amazing_role ─[/r/HasPrerequisite]→ to_have_a_good_influence_on_people",
+    "support_role ─[/r/LeadsTo]→ inspires_others",
+    "support_role ─[/r/LeadsTo]→ inspires_other_kids",
+    "support_role ─[/r/HasProperty]→ responsible",
+    "amazing_role ─[/r/HasReaction]→ responsible",
+    "support_role ─[/r/HasProperty]→ supportive",
+    "support_role ─[/r/HasPrerequisite]→ to_feel_like_she_had_the_power_to_help_someone.",
+    "support_role ─[/r/HasProperty]→ compassionate",
+    "support_role ─[/r/HasProperty]→ supportive",
+    "support_role ─[/r/Desires]→ to_feel_better"
+  ]
+}

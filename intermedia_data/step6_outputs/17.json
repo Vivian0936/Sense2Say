@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I love piano so much! I like all instruments, but there's nothing like tickling the ivories!",
+  "central_words": [
+    "piano",
+    "musical_instrument",
+    "ivory_keys"
+  ],
+  "selected_inference_edges": [
+    "piano ─[/r/HasReaction]→ moved",
+    "piano ─[/r/HasReaction]→ confident",
+    "piano ─[/r/HasProperty]→ smart"
+  ],
+  "hints": [
+    "Piano often makes people feel moved.",
+    "Piano often makes people feel confident.",
+    "Piano shows you're smart."
+  ],
+  "response": "That's fantastic! Being able to play the piano is truly a gift—what's your favorite piece to play?"
+}

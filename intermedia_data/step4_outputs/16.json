@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: I was on a stand up show!\nS2: That's why you moved out there.\nS1: True, LA is amazing.\nS2: You are really funny!\nS1: Thanks, I try my best.",
+  "central_words": [
+    "stand",
+    "truth",
+    "amazing_quality",
+    "funny_quality"
+  ],
+  "final_edges": [
+    "stand ─[/r/HasReaction]→ determined",
+    "stand ─[/r/HasProperty]→ promiscuous",
+    "stand ─[/r/HasReaction]→ guilty",
+    "stand ─[/r/LeadsTo]→ feels_guilty",
+    "stand ─[/r/LeadsTo]→ feels_proud",
+    "stand ─[/r/HasReaction]→ alert",
+    "stand ─[/r/HasReaction]→ excited",
+    "stand ─[/r/Desires]→ to_show_leadership",
+    "stand ─[/r/HasReaction]→ proud",
+    "stand ─[/r/HasProperty]→ courageous",
+    "stand ─[/r/HasReaction]→ powerful",
+    "stand ─[/r/HasReaction]→ strong",
+    "stand ─[/r/HasReaction]→ relieved",
+    "stand ─[/r/Desires]→ to_be_independent"
+  ]
+}

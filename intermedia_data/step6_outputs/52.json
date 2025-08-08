@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: My knee is hurting so bad right now\nS2: Oh no, are you okay?\nS1: Yeah, I slipped and fell when I was walking outside",
+  "central_words": [
+    "knee"
+  ],
+  "selected_inference_edges": [
+    "knee ─[/r/HasReaction]→ hurt",
+    "knee ─[/r/HasReaction]→ in_pain",
+    "knee ─[/r/LeadsTo]→ can_walk_again"
+  ],
+  "hints": [
+    "Knee often makes people feel hurt.",
+    "Knee often makes people feel in pain.",
+    "Knee can lead to can walk again."
+  ],
+  "response": "I'm sorry to hear that. Let's make sure you're not in too much pain and try to find a comfortable position to rest your knee; Can you stand up or do you need to sit down?"
+}

@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I bought a bike for my daughter.\nS2: Oh that is lovely! Can she ride it well?\nS1: No, I just taught her how to ride at my prior training time.",
+  "central_words": [
+    "bicycle",
+    "daughter",
+    "lovely_quality",
+    "previous",
+    "training"
+  ],
+  "selected_inference_edges": [
+    "bicycle ─[/r/HasProperty]→ energetic",
+    "bicycle ─[/r/HasProperty]→ responsible",
+    "bicycle ─[/r/HasReaction]→ pleased"
+  ],
+  "hints": [
+    "Bicycle shows you're energetic.",
+    "Bicycle shows you're responsible.",
+    "Bicycle often makes people feel pleased."
+  ],
+  "response": "That's really nice of you! It's great to see parents teaching their kids new skills. How did it go with her first ride?"
+}

@@ -1,0 +1,45 @@
+{
+  "dialogue_id": "example_04",
+  "original_nodes": [
+    "meat",
+    "meal",
+    "sudden"
+  ],
+  "refined_nodes": [
+  "meat",
+  "meal",
+  "sudden_event"
+  ],
+  "mapping": {
+  "meat": "meat",
+  "meal": "meal",
+  "sudden": "sudden_event"
+  },
+  "edges": [
+    {
+      "source": "dinner",
+      "target": "meal",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "breakfast",
+      "target": "meal",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "meal",
+      "target": "soup",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meat",
+      "target": "chicken",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "meat",
+      "target": "eat",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

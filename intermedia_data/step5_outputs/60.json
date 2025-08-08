@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: Macy and I went to a big New Year's Party at a bar downtown.  I decided to leave the car keys at home and take a taxi.",
+  "central_words": [
+    "Macy",
+    "new_party",
+    "party",
+    "bar",
+    "downtown",
+    "car",
+    "key",
+    "home",
+    "taxi"
+  ],
+  "selected_inference_edges": [
+    "taxi ─[/r/LeadsTo]→ gets_home_safely",
+    "bar ─[/r/HasProperty]→ friendly",
+    "party ─[/r/LeadsTo]→ gets_drunk"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "dialogue_id": "Sasha was very shy and had never had many friends. She decided to join a few after school clubs and get involved in basketball and now she has made many good friends at school.",
+  "original_nodes": [
+    "glad",
+    "club",
+    "new",
+    "friend",
+    "school",
+    "fun",
+    "shy"
+  ],
+  "refined_nodes": [
+    "happiness",
+    "club",
+    "new_club",
+    "friend",
+    "school",
+    "fun",
+    "shyness"
+  ],
+  "mapping": {
+    "glad": "happiness",
+    "club": "club",
+    "new": "new_club",
+    "friend": "friend",
+    "school": "school",
+    "fun": "fun",
+    "shy": "shyness"
+  },
+  "edges": [
+    {
+      "source": "playing",
+      "target": "fun",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "confiding",
+      "target": "friend",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "play_golf",
+      "target": "club",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "children",
+      "target": "school",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "children",
+      "target": "sex",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "club",
+      "target": "beating",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "club",
+      "target": "weapon",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fun",
+      "target": "sex",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "fun",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

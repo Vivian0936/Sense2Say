@@ -1,0 +1,181 @@
+[
+  {
+    "dialogue_id": "Bailey is the President of the club.  Bailey provided financial support to members.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "I just got elected to be the President of the club."
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "Wow, that's amazing. What is your role?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "I provide financial support to the members."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Cameron was much older than his brother so he was embarrassed his brother was more successful.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "I'm really embarrassed that my brother is so much more successful than I am."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "After a difficult day as an emergency room doctor, Riley went to the pub and cried over their beer.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "Life is too stressful these days and today's events underscored that."
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "I'm sorry to hear that you're not doing so well. How have you been handling this?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "I went to the bar, got drunk and ended up crying over my beer."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Carson showed their daughter how to ride a bike at his own prior training time at Sakaja.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "I bought a bike for my daughter."
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "Oh that is lovely! Can she ride it well?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "No, I just taught her how to ride at my prior training time."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Remy loved the outdoors and named on her plants. She just named the lilly outside her window.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "Noticed today my plant named Manny just produced its first bloom"
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "You have a plant named Manny?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "Yes, I name all my plants"
+      }
+    ]
+  },
+  {
+    "dialogue_id": "The car has been making strange noises all week, so Addison checked Skylar's car.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "My car has been making strange noises all week."
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "Did you get it checked?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "Addison checked the car."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Bailey had a huge crush on Kendall and took her to the movies.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "You know that I have a huge crush on Kendall.  I got her to go to the movies with me."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Taylor stayed up all night to study for a very important exam which made up a large portion of their grade.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "This was a really hard exam to take"
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "yeah, I cant believe that it is 90% of our grade and it's due soon"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "I stayed up all night, but I believe all the hard work and studying will pay of for sure one of these days!"
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Jan was at Taylor's house and wouldn't stop harassing their dog. Taylor kicked Jan out of the house.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "I had to kick Jan out of my house last night."
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "What got you so mad that you kicked her out of the house?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "She kept bugging the dog and bothering him."
+      }
+    ]
+  },
+  {
+    "dialogue_id": "Tracy had been hearing gnawing sounds and seeing droppings. Tracy was able to catch the mouse responsible by using some cheese.",
+    "turns": [
+      {
+        "uid": 0,
+        "sid": "S1",
+        "utt": "I finally found out what was going on at my place!"
+      },
+      {
+        "uid": 1,
+        "sid": "S2",
+        "utt": "What happened, what was it?"
+      },
+      {
+        "uid": 2,
+        "sid": "S1",
+        "utt": "I caught a mouse that was the responsible for the gnawing sounds."
+      }
+    ]
+  }]

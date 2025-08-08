@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: Do you know how to bait the hook?\nS2: No, this is my first time fishing. Looks hard to bait it.\nS1: It's easy I'll do it for you right now just watch me so you can learn.",
+  "central_words": [
+    "fishing_hook",
+    "fishing",
+    "difficult_fishing",
+    "easy_fishing"
+  ],
+  "selected_inference_edges": [
+    "camping ─[/r/LeadsTo]→ enjoys_camping",
+    "camping ─[/r/HasReaction]→ happy",
+    "campfire ─[/r/LeadsTo]→ roasts_marshmallows"
+  ]
+}

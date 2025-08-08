@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: Hello, I saved you a spot next to me.\nS2: You must have got here early in the morning to get me a spot.\nS1: I did, I was the first one in, I love school so much.",
+  "central_words": [
+    "location",
+    "morning_time",
+    "school"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ disappointed"
+  ],
+  "hints": [
+    "Pizza often makes people feel excited.",
+    "Pizza often makes people feel happy.",
+    "Pizza often makes people feel disappointed."
+  ],
+  "response": "That's awesome! You're passionate about school—why not share your enthusiasm with the others and order a pizza to celebrate? What toppings would you like?"
+}

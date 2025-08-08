@@ -1,0 +1,14 @@
+{
+  "Excuse me, could I trouble you for the time?": [],
+  "Sure let me just check my phone.": [],
+  "Thank you so much!": [],
+  "It's currently one p. m. Do you not have your phone?": [
+    {
+      "score": 0.35969406366348267,
+      "head": "PersonX phones for an appointment",
+      "relation": "xReact",
+      "tail": "relieved"
+    }
+  ],
+  "Sadly not, I left it at home.": []
+}

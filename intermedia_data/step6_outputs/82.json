@@ -1,0 +1,24 @@
+{
+  "dialogue_context": "S1: I was at the meeting and my partner on the program didn't show up, so I had to give Casey's interpretation of the situation to the guests on behalf of Casey.",
+  "central_words": [
+    "meeting",
+    "partner",
+    "program",
+    "Casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "representative_role"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ happy",
+    "car ─[/r/HasReaction]→ sad",
+    "car ─[/r/HasReaction]→ frustrated"
+  ],
+  "hints": [
+    "Car often makes people feel happy.",
+    "Car often makes people feel sad.",
+    "Car often makes people feel frustrated."
+  ],
+  "response": "I'm sorry to hear that your partner wasn't there. It must have been frustrating to handle the situation on your own. Is there anything you'd like to discuss about it or any support you need to help you move forward?"
+}

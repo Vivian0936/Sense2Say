@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: I'm sorry I'm late. I had to go back home because I thought I left the oven on.",
+  "central_words": [
+    "apology",
+    "late_arrival",
+    "oven"
+  ],
+  "final_edges": [
+    "oven ─[/r/Desires]→ to_make_dinner",
+    "oven ─[/r/HasProperty]→ helpful",
+    "oven ─[/r/LeadsTo]→ has_a_nice_dinner",
+    "oven ─[/r/Desires]→ to_make_dinner",
+    "oven ─[/r/Desires]→ to_make_dinner",
+    "oven ─[/r/Desires]→ to_be_able_to_cook_a_meal",
+    "oven ─[/r/HasReaction]→ pleased",
+    "oven ─[/r/Desires]→ to_cook_for_himself",
+    "oven ─[/r/HasReaction]→ accomplished",
+    "oven ─[/r/HasReaction]→ pleased",
+    "oven ─[/r/HasProperty]→ in_control",
+    "oven ─[/r/Desires]→ to_save_PersonY's_energy",
+    "oven ─[/r/HasReaction]→ protective"
+  ]
+}

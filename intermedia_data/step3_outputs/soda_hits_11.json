@@ -1,0 +1,124 @@
+{
+  "I heard you were moving and I am here to lend a hand": [
+    {
+      "score": 0.438665509223938,
+      "head": "PersonX suggests moving",
+      "relation": "xNeed",
+      "tail": "to be willing to move"
+    },
+    {
+      "score": 0.4386654496192932,
+      "head": "PersonX suggests moving",
+      "relation": "xIntent",
+      "tail": "to be closer to his family"
+    },
+    {
+      "score": 0.42907506227493286,
+      "head": "PersonX is willing to move",
+      "relation": "xEffect",
+      "tail": "moves to another city"
+    },
+    {
+      "score": 0.42907488346099854,
+      "head": "PersonX is willing to move",
+      "relation": "xIntent",
+      "tail": "to live in a new place"
+    },
+    {
+      "score": 0.4148728847503662,
+      "head": "PersonX going to move",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4142798185348511,
+      "head": "PersonX talks about moving",
+      "relation": "xNeed",
+      "tail": "to have been thinking about moving"
+    },
+    {
+      "score": 0.40442293882369995,
+      "head": "PersonX moved",
+      "relation": "xEffect",
+      "tail": "is now in New York"
+    },
+    {
+      "score": 0.4042915105819702,
+      "head": "PersonX is looking for a new place to live",
+      "relation": "xEffect",
+      "tail": "moves to a new apartment"
+    },
+    {
+      "score": 0.4042915105819702,
+      "head": "PersonX is looking for a new place to live",
+      "relation": "xNeed",
+      "tail": "to move out of her apartment"
+    },
+    {
+      "score": 0.4007171392440796,
+      "head": "PersonX proposes moving to a new area",
+      "relation": "xIntent",
+      "tail": "to start a new life"
+    },
+    {
+      "score": 0.4007171392440796,
+      "head": "PersonX proposes moving to a new area",
+      "relation": "xIntent",
+      "tail": "to be closer to his family"
+    },
+    {
+      "score": 0.39862704277038574,
+      "head": "PersonX considers moving to a new location",
+      "relation": "xAttr",
+      "tail": "thoughtful"
+    },
+    {
+      "score": 0.3986269235610962,
+      "head": "PersonX considers moving to a new location",
+      "relation": "xAttr",
+      "tail": "a risk taker"
+    },
+    {
+      "score": 0.39377379417419434,
+      "head": "PersonX moved to a new city",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.39377379417419434,
+      "head": "PersonX moved to a new city",
+      "relation": "xIntent",
+      "tail": "to experience new things"
+    },
+    {
+      "score": 0.38932687044143677,
+      "head": "PersonX tells PersonY to move",
+      "relation": "xIntent",
+      "tail": "to make PersonY move"
+    },
+    {
+      "score": 0.3843083381652832,
+      "head": "PersonX suggests they move",
+      "relation": "xIntent",
+      "tail": "to be closer to his family"
+    },
+    {
+      "score": 0.3843083381652832,
+      "head": "PersonX suggests they move",
+      "relation": "xAttr",
+      "tail": "thoughtful"
+    },
+    {
+      "score": 0.383663535118103,
+      "head": "PersonX and PersonY move to a new city",
+      "relation": "xWant",
+      "tail": "to visit his friends"
+    },
+    {
+      "score": 0.38150525093078613,
+      "head": "PersonX considers moving away",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    }
+  ]
+}

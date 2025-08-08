@@ -1,0 +1,99 @@
+{
+  "dialogue_id": "Bailey is the President of the club.  Bailey provided financial support to members.",
+  "zero_hop_nodes": [
+    "president",
+    "club",
+    "amazing",
+    "role",
+    "financial",
+    "support",
+    "member"
+  ],
+  "nodes": [
+    "govern_country",
+    "president",
+    "member",
+    "govern_nation",
+    "support",
+    "leader",
+    "person",
+    "financial",
+    "column",
+    "help",
+    "play_golf",
+    "character",
+    "group",
+    "weapon",
+    "amazing",
+    "beating",
+    "club",
+    "role"
+  ],
+  "edges": [
+    {
+      "source": "govern_country",
+      "target": "president",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "president",
+      "target": "leader",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "president",
+      "target": "govern_nation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "member",
+      "target": "club",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "member",
+      "target": "group",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "member",
+      "target": "person",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "support",
+      "target": "column",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "support",
+      "target": "help",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "play_golf",
+      "target": "club",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "character",
+      "target": "person",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "beating",
+      "target": "club",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "club",
+      "target": "weapon",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "role",
+      "target": "character",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

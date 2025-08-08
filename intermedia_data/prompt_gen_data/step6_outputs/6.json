@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: Hey there! Thanks for taking the time to talk with me. It's really nice out here, isn't it?\nS2: Yeah, it is. I love coming to this lake to relax and clear my head. There's something about being surrounded by nature that just makes me feel at peace.\nS1: I know what you mean. I came out here today specifically to try and de-stress a bit. Work has been hectic lately and I just needed a break.",
+  "central_words": [
+    "lake",
+    "head",
+    "nature",
+    "peace",
+    "work",
+    "hectic_work",
+    "break"
+  ],
+  "selected_inference_edges": [
+    "lake ─[/r/LeadsTo]→ enjoys_the_lake",
+    "lake ─[/r/HasReaction]→ relaxed",
+    "alcohol ─[/r/Causes]→ loss_of_inhibition"
+  ],
+  "hints": [
+    "Lake can lead to enjoys the lake.",
+    "Lake often makes people feel relaxed."
+  ],
+  "response": "S1: It seems like you really enjoy coming to this lake, doesn't it? It's a great place to relax and find some peace, especially when things get hectic."
+}

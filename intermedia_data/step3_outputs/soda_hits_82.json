@@ -1,0 +1,124 @@
+{
+  "I was at the meeting and my partner on the program didn't show up, so I had to give Casey's interpretation of the situation to the guests on behalf of Casey.": [
+    {
+      "score": 0.47559690475463867,
+      "head": "PersonX had to cancel the meeting",
+      "relation": "xWant",
+      "tail": "to reschedule"
+    },
+    {
+      "score": 0.4585777521133423,
+      "head": "PersonX observes the meeting",
+      "relation": "xIntent",
+      "tail": "to learn from the meeting"
+    },
+    {
+      "score": 0.4585777521133423,
+      "head": "PersonX observes the meeting",
+      "relation": "xIntent",
+      "tail": "to understand the organization"
+    },
+    {
+      "score": 0.45468175411224365,
+      "head": "PersonX notices something at the meeting",
+      "relation": "xEffect",
+      "tail": "gets an idea"
+    },
+    {
+      "score": 0.45468175411224365,
+      "head": "PersonX notices something at the meeting",
+      "relation": "xWant",
+      "tail": "to see what it is"
+    },
+    {
+      "score": 0.4543953537940979,
+      "head": "PersonX sees the meeting in town",
+      "relation": "xIntent",
+      "tail": "to get out of the house"
+    },
+    {
+      "score": 0.4543953537940979,
+      "head": "PersonX sees the meeting in town",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.4523512125015259,
+      "head": "PersonX went to a meeting",
+      "relation": "xAttr",
+      "tail": "organized"
+    },
+    {
+      "score": 0.4510769844055176,
+      "head": "PersonX speaks up for PersonY at the meeting",
+      "relation": "xNeed",
+      "tail": "to have a good relationship with PersonY"
+    },
+    {
+      "score": 0.4466911554336548,
+      "head": "PersonX goes to bed thinking about the meeting",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.44661176204681396,
+      "head": "PersonX goes into the meeting",
+      "relation": "xIntent",
+      "tail": "to be seen"
+    },
+    {
+      "score": 0.4443886876106262,
+      "head": "PersonX dismisses the guests",
+      "relation": "xIntent",
+      "tail": "to spend time with his family"
+    },
+    {
+      "score": 0.4443886876106262,
+      "head": "PersonX dismisses the guests",
+      "relation": "xIntent",
+      "tail": "to be in control"
+    },
+    {
+      "score": 0.4383332133293152,
+      "head": "PersonX forgets to inform PersonY about a meeting",
+      "relation": "xEffect",
+      "tail": "misses the meeting"
+    },
+    {
+      "score": 0.43818914890289307,
+      "head": "PersonX has a meeting with a lawyer",
+      "relation": "xNeed",
+      "tail": "to have a lawyer"
+    },
+    {
+      "score": 0.43818897008895874,
+      "head": "PersonX has a meeting with a lawyer",
+      "relation": "xIntent",
+      "tail": "to do business"
+    },
+    {
+      "score": 0.4365311861038208,
+      "head": "PersonX is unable to forget about that meeting",
+      "relation": "xReact",
+      "tail": "stressed"
+    },
+    {
+      "score": 0.4365311861038208,
+      "head": "PersonX is unable to forget about that meeting",
+      "relation": "xEffect",
+      "tail": "feels guilty"
+    },
+    {
+      "score": 0.43639904260635376,
+      "head": "PersonX goes to the meeting",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.43639904260635376,
+      "head": "PersonX goes to the meeting",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    }
+  ]
+}

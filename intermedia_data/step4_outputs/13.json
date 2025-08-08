@@ -1,0 +1,42 @@
+{
+  "dialogue_context": "S1: Hey Austin, opened the door!\nS2: Why what do you need?\nS1: We left our toys in your room, can we get it now please?",
+  "central_words": [
+    "Austin",
+    "door",
+    "toy",
+    "room"
+  ],
+  "final_edges": [
+    "door ─[/r/Desires]→ to_get_in",
+    "door ─[/r/LeadsTo]→ enters_the_room",
+    "door ─[/r/Desires]→ to_come_in",
+    "door ─[/r/HasProperty]→ reliable",
+    "door ─[/r/HasReaction]→ annoyed",
+    "door ─[/r/Desires]→ to_get_in",
+    "door ─[/r/Desires]→ to_try_again",
+    "door ─[/r/Desires]→ to_help_his_sister",
+    "door ─[/r/Desires]→ to_be_alone",
+    "door ─[/r/LeadsTo]→ opens_the_door",
+    "door ─[/r/LeadsTo]→ is_surprised",
+    "door ─[/r/HasProperty]→ helpful",
+    "door ─[/r/HasPrerequisite]→ to_knock_on_the_door",
+    "Austin ─[/r/HasProperty]→ adventurous",
+    "door ─[/r/Desires]→ to_know_what_is_going_on",
+    "door ─[/r/HasPrerequisite]→ to_be_looking_for_the_door",
+    "door ─[/r/LeadsTo]→ leaves_the_room",
+    "door ─[/r/Desires]→ to_see_the_house",
+    "door ─[/r/Desires]→ to_be_home",
+    "door ─[/r/Desires]→ to_leave",
+    "toy ─[/r/Desires]→ to_help_others",
+    "toy ─[/r/Desires]→ to_play_with_them",
+    "toy ─[/r/LeadsTo]→ plays_with_the_toy",
+    "toy ─[/r/Desires]→ to_play_with_PersonY’s_toys",
+    "toy ─[/r/LeadsTo]→ buys_a_toy",
+    "toy ─[/r/HasReaction]→ pleased",
+    "toy ─[/r/HasReaction]→ happy",
+    "toy ─[/r/HasPrerequisite]→ to_have_been_friendly_with_PersonY",
+    "toy ─[/r/HasReaction]→ friendly",
+    "toy ─[/r/HasReaction]→ pleased",
+    "toy ─[/r/LeadsTo]→ is_reprimanded_by_the_child"
+  ]
+}

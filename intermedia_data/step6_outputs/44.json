@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: Excuse me, could I trouble you for the time?\nS2: Sure let me just check my phone.\nS1: Thank you so much!\nS2: It's currently one p. m. Do you not have your phone?\nS1: Sadly not, I left it at home.",
+  "central_words": [
+    "telephone",
+    "residence"
+  ],
+  "selected_inference_edges": [
+    "telephone ─[/r/HasReaction]→ relieved",
+    "hungry ─[/r/HasReaction]→ content",
+    "hungry ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Telephone often makes people feel relieved.",
+    "Hungry often makes people feel content.",
+    "Hungry often makes people feel happy."
+  ],
+  "response": "You're welcome! I'm glad I could help. Let me give you a suggestion—next time, keep some snacks in your bag in case you get hungry like that again."
+}

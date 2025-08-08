@@ -1,0 +1,332 @@
+{
+  "You should have these tickets Skylar.": [
+    {
+      "score": 0.49605607986450195,
+      "head": "PersonX hands PersonY the tickets",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.4866384267807007,
+      "head": "PersonX and PersonY buy tickets to a music concert",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4748463034629822,
+      "head": "PersonX buys the tickets",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.4748463034629822,
+      "head": "PersonX buys the tickets",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4748463034629822,
+      "head": "PersonX buys the tickets",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    },
+    {
+      "score": 0.4748462438583374,
+      "head": "PersonX buys the tickets",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4640039801597595,
+      "head": "PersonX gets tickets to the concert",
+      "relation": "xNeed",
+      "tail": "to be able to get tickets"
+    },
+    {
+      "score": 0.4640039801597595,
+      "head": "PersonX gets tickets to the concert",
+      "relation": "xNeed",
+      "tail": "to have the money"
+    },
+    {
+      "score": 0.4596736431121826,
+      "head": "PersonX and PersonY buy tickets",
+      "relation": "xIntent",
+      "tail": "to go to the concert"
+    },
+    {
+      "score": 0.4596736431121826,
+      "head": "PersonX and PersonY buy tickets",
+      "relation": "xWant",
+      "tail": "to go to the movies"
+    },
+    {
+      "score": 0.4554274082183838,
+      "head": "PersonX gets tickets",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4518706798553467,
+      "head": "PersonX takes the tickets",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.4518706798553467,
+      "head": "PersonX takes the tickets",
+      "relation": "xIntent",
+      "tail": "to have a good time"
+    },
+    {
+      "score": 0.4518706798553467,
+      "head": "PersonX takes the tickets",
+      "relation": "xReact",
+      "tail": "victorious"
+    },
+    {
+      "score": 0.4502127170562744,
+      "head": "PersonX can't find the tickets",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4502127170562744,
+      "head": "PersonX can't find the tickets",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4501532316207886,
+      "head": "PersonX buys a stack of tickets",
+      "relation": "xEffect",
+      "tail": "gets to see a concert"
+    },
+    {
+      "score": 0.4501532316207886,
+      "head": "PersonX buys a stack of tickets",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.44880223274230957,
+      "head": "PersonX has two tickets",
+      "relation": "xEffect",
+      "tail": "goes to the concert"
+    },
+    {
+      "score": 0.44458699226379395,
+      "head": "PersonX got tickets for PersonY",
+      "relation": "xAttr",
+      "tail": "generous"
+    }
+  ],
+  "Thank you Sasha you are such a good friend.": [
+    {
+      "score": 0.39374202489852905,
+      "head": "PersonX thanks her",
+      "relation": "xAttr",
+      "tail": "grateful"
+    },
+    {
+      "score": 0.3762133717536926,
+      "head": "PersonX thanks the friends",
+      "relation": "xIntent",
+      "tail": "to show gratitude"
+    },
+    {
+      "score": 0.37569135427474976,
+      "head": "PersonX thanks someone who helped her",
+      "relation": "xReact",
+      "tail": "thankful"
+    },
+    {
+      "score": 0.37569135427474976,
+      "head": "PersonX thanks someone who helped her",
+      "relation": "xWant",
+      "tail": "to thank the person again"
+    },
+    {
+      "score": 0.375691294670105,
+      "head": "PersonX thanks someone who helped her",
+      "relation": "xAttr",
+      "tail": "appreciative"
+    },
+    {
+      "score": 0.375691294670105,
+      "head": "PersonX thanks someone who helped her",
+      "relation": "xReact",
+      "tail": "grateful"
+    },
+    {
+      "score": 0.3711816668510437,
+      "head": "PersonX says thank you",
+      "relation": "xReact",
+      "tail": "grateful"
+    },
+    {
+      "score": 0.3656524419784546,
+      "head": "PersonX meets Becky",
+      "relation": "xWant",
+      "tail": "to be friends with Becky"
+    },
+    {
+      "score": 0.3647100329399109,
+      "head": "PersonX wants to thank you",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3646802306175232,
+      "head": "PersonX has a good friend",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.3635838031768799,
+      "head": "PersonX says that PersonY is a good friend",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.3585844039916992,
+      "head": "PersonX is my best friend",
+      "relation": "xEffect",
+      "tail": "is a great friend"
+    },
+    {
+      "score": 0.3561397194862366,
+      "head": "PersonX has many good friends",
+      "relation": "xReact",
+      "tail": "loved"
+    },
+    {
+      "score": 0.3506871461868286,
+      "head": "PersonX's friends welcome PersonY",
+      "relation": "xEffect",
+      "tail": "'s friends become closer"
+    }
+  ],
+  "I just hope you and your family can enjoy the show from a good seat.": [
+    {
+      "score": 0.4509128928184509,
+      "head": "PersonX and PersonY see a great show",
+      "relation": "xIntent",
+      "tail": "to have fun and PersonY wants to be with PersonX.\n"
+    },
+    {
+      "score": 0.4509128928184509,
+      "head": "PersonX and PersonY see a great show",
+      "relation": "xReact",
+      "tail": "surprised"
+    },
+    {
+      "score": 0.4243276119232178,
+      "head": "PersonX sees a good show",
+      "relation": "xReact",
+      "tail": "delighted"
+    },
+    {
+      "score": 0.4243276119232178,
+      "head": "PersonX sees a good show",
+      "relation": "xNeed",
+      "tail": "to be at a place where he could see a good show"
+    },
+    {
+      "score": 0.4243276119232178,
+      "head": "PersonX sees a good show",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.424327552318573,
+      "head": "PersonX sees a good show",
+      "relation": "xEffect",
+      "tail": "decides to go to the theater"
+    },
+    {
+      "score": 0.4162912368774414,
+      "head": "PersonX puts on a wonderful show",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4162912368774414,
+      "head": "PersonX puts on a wonderful show",
+      "relation": "xWant",
+      "tail": "to perform again"
+    },
+    {
+      "score": 0.40608781576156616,
+      "head": "PersonX watches TV with family",
+      "relation": "xAttr",
+      "tail": "family-oriented"
+    },
+    {
+      "score": 0.4034912586212158,
+      "head": "PersonX wishes the show were over",
+      "relation": "xAttr",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4034912586212158,
+      "head": "PersonX wishes the show were over",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4034912586212158,
+      "head": "PersonX wishes the show were over",
+      "relation": "xEffect",
+      "tail": "feels relieved"
+    },
+    {
+      "score": 0.4018896818161011,
+      "head": "PersonX has a happy family",
+      "relation": "xWant",
+      "tail": "to be a family man"
+    },
+    {
+      "score": 0.4014502167701721,
+      "head": "PersonX enjoys family gatherings",
+      "relation": "xAttr",
+      "tail": "social"
+    },
+    {
+      "score": 0.4014502167701721,
+      "head": "PersonX enjoys family gatherings",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.39627861976623535,
+      "head": "PersonX suggests going to the show",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.39627861976623535,
+      "head": "PersonX suggests going to the show",
+      "relation": "xEffect",
+      "tail": "and PersonX go to the show"
+    },
+    {
+      "score": 0.395885705947876,
+      "head": "PersonX urges PersonY to attend the show",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.3957679271697998,
+      "head": "PersonX seems to enjoy the theater",
+      "relation": "xIntent",
+      "tail": "to have fun"
+    },
+    {
+      "score": 0.388685941696167,
+      "head": "PersonX thinks about going to the theater",
+      "relation": "xReact",
+      "tail": "entertained"
+    }
+  ]
+}

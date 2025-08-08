@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: My car has been making strange noises all week.\nS2: Did you get it checked?\nS1: Addison checked the car.",
+  "central_words": [
+    "car",
+    "strange_noise",
+    "noise",
+    "time_period",
+    "addison"
+  ],
+  "selected_inference_edges": [
+    "noise ─[/r/LeadsTo]→ is_woken_up_by_the_noise",
+    "strange_noise ─[/r/HasProperty]→ annoying",
+    "strange_noise ─[/r/HasProperty]→ crazy"
+  ]
+}

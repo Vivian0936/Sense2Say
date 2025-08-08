@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I had to kick Jan out of my house last night.\nS2: What got you so mad that you kicked her out of the house?\nS1: She kept bugging the dog and bothering him.",
+  "central_words": [
+    "Jan",
+    "house",
+    "night",
+    "anger",
+    "dog"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ awake",
+    "coffee ─[/r/HasReaction]→ happy"
+  ]
+}

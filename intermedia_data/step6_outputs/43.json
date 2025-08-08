@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I want to take a nap but I am so hungry.\nS2: Why don't you eat then take a nap.\nS1: I just got back from the museum with the kids.  I think we are all going to order hamburgers.  We are starving.",
+  "central_words": [
+    "nap",
+    "hunger",
+    "museum",
+    "child",
+    "hamburger"
+  ],
+  "selected_inference_edges": [
+    "nap ─[/r/HasReaction]→ refreshed",
+    "nap ─[/r/LeadsTo]→ wakes_up_refreshed",
+    "nap ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Nap often makes people feel refreshed.",
+    "Nap can lead to wakes up refreshed.",
+    "Nap often makes people feel happy."
+  ],
+  "response": "Sounds like a good plan! Order some hamburgers and once you've eaten, take a nap to recharge. You'll wake up feeling refreshed and ready for anything!"
+}

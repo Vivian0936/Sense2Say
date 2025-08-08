@@ -1,0 +1,54 @@
+{
+  "dialogue_id": "Casey looked over Kai's shoulder at the stables as they walked towards their horses. Casey couldn't wait to see his horse again.",
+  "zero_hop_nodes": [
+    "excited",
+    "horse",
+    "man",
+    "sure",
+    "loyal"
+  ],
+  "nodes": [
+    "sure",
+    "excited",
+    "horse",
+    "four_legs",
+    "boy",
+    "person",
+    "animal",
+    "man",
+    "riding",
+    "loyal"
+  ],
+  "edges": [
+    {
+      "source": "horse",
+      "target": "animal",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "horse",
+      "target": "four_legs",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "horse",
+      "target": "riding",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boy",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "man",
+      "target": "person",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "riding",
+      "target": "horse",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

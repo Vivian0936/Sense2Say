@@ -1,0 +1,22 @@
+{
+  "dialogue_id": "Riley forgot to set Aubrey's alarm but woke them up on time when they woke up and remembered.",
+  "original_nodes": [
+    "glad",
+    "alarm"
+  ],
+  "refined_nodes": [
+    "happiness",
+    "warning_signal"
+  ],
+  "mapping": {
+    "glad": "happiness",
+    "alarm": "warning_signal"
+  },
+  "edges": [
+    {
+      "source": "warning_signal",
+      "target": "bell",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

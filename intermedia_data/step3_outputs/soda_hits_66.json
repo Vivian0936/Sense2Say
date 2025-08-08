@@ -1,0 +1,612 @@
+{
+  "I feel hungry.": [
+    {
+      "score": 0.5333935618400574,
+      "head": "PersonX feels like eating",
+      "relation": "xEffect",
+      "tail": "eats a large meal"
+    },
+    {
+      "score": 0.4961012601852417,
+      "head": "PersonX isn't hungry",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.48977363109588623,
+      "head": "PersonX sees that PersonY is hungry",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.4825373888015747,
+      "head": "PersonX has a craving for food",
+      "relation": "xAttr",
+      "tail": "greedy"
+    },
+    {
+      "score": 0.4774784445762634,
+      "head": "PersonX knows that PersonY is hungry",
+      "relation": "xAttr",
+      "tail": "perceptive"
+    },
+    {
+      "score": 0.46461671590805054,
+      "head": "PersonX asks PersonY if he’s hungry",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.46461671590805054,
+      "head": "PersonX asks PersonY if he’s hungry",
+      "relation": "xWant",
+      "tail": "to eat something"
+    },
+    {
+      "score": 0.46461671590805054,
+      "head": "PersonX asks PersonY if he’s hungry",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.45885682106018066,
+      "head": "PersonX keeps from being hungry",
+      "relation": "xIntent",
+      "tail": "to avoid getting sick"
+    },
+    {
+      "score": 0.4570627212524414,
+      "head": "PersonX gets hungry for dinner",
+      "relation": "xEffect",
+      "tail": "eats dinner"
+    },
+    {
+      "score": 0.4509119391441345,
+      "head": "PersonX wakes up hungry",
+      "relation": "xWant",
+      "tail": "to eat"
+    },
+    {
+      "score": 0.44818681478500366,
+      "head": "PersonX eats with a voracious appetite",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.4470173120498657,
+      "head": "PersonX wants to eat a meal with PersonY",
+      "relation": "xEffect",
+      "tail": "eats with PersonY"
+    },
+    {
+      "score": 0.4368997812271118,
+      "head": "PersonX gets hungry and PersonY feeds him",
+      "relation": "xWant",
+      "tail": "to eat with PersonY"
+    },
+    {
+      "score": 0.4368997812271118,
+      "head": "PersonX gets hungry and PersonY feeds him",
+      "relation": "xReact",
+      "tail": "cared for"
+    },
+    {
+      "score": 0.43085646629333496,
+      "head": "PersonX feeds a hungry PersonY",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.43085646629333496,
+      "head": "PersonX feeds a hungry PersonY",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.42428451776504517,
+      "head": "PersonX has a craving",
+      "relation": "xIntent",
+      "tail": "to eat something"
+    },
+    {
+      "score": 0.42012810707092285,
+      "head": "PersonX eats a light meal",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.42012810707092285,
+      "head": "PersonX eats a light meal",
+      "relation": "xIntent",
+      "tail": "to maintain a healthy lifestyle"
+    }
+  ],
+  "Yea, its almost dinner time.": [
+    {
+      "score": 0.4817708730697632,
+      "head": "PersonX enjoys an early dinner",
+      "relation": "xIntent",
+      "tail": "to eat a meal before going to work"
+    },
+    {
+      "score": 0.47698497772216797,
+      "head": "PersonX enjoys a late dinner",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.45405906438827515,
+      "head": "PersonX has already been to dinner",
+      "relation": "xEffect",
+      "tail": "is already at the restaurant"
+    },
+    {
+      "score": 0.4530830383300781,
+      "head": "PersonX eats early dinner",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.4504185914993286,
+      "head": "PersonX has already ordered dinner",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.44869136810302734,
+      "head": "PersonX schedules dinner with PersonY",
+      "relation": "xAttr",
+      "tail": "organized"
+    },
+    {
+      "score": 0.44869136810302734,
+      "head": "PersonX schedules dinner with PersonY",
+      "relation": "xWant",
+      "tail": "to see PersonY"
+    },
+    {
+      "score": 0.44711971282958984,
+      "head": "PersonX has a good dinner",
+      "relation": "xIntent",
+      "tail": "to feel full"
+    },
+    {
+      "score": 0.44395244121551514,
+      "head": "PersonX has an intimate dinner",
+      "relation": "xEffect",
+      "tail": "and his date are intimate"
+    },
+    {
+      "score": 0.44395244121551514,
+      "head": "PersonX has an intimate dinner",
+      "relation": "xEffect",
+      "tail": "is pleased with the evening"
+    },
+    {
+      "score": 0.4397592544555664,
+      "head": "PersonX sits down for dinner",
+      "relation": "xEffect",
+      "tail": "eats a delicious meal"
+    },
+    {
+      "score": 0.43921959400177,
+      "head": "PersonX has a normal dinner",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4381573796272278,
+      "head": "PersonX thinks about cooking dinner",
+      "relation": "xIntent",
+      "tail": "to be able to cook"
+    },
+    {
+      "score": 0.43789732456207275,
+      "head": "PersonX finishes eating dinner",
+      "relation": "xEffect",
+      "tail": "feels full"
+    },
+    {
+      "score": 0.43744009733200073,
+      "head": "PersonX suggests that PersonY have dinner",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.43744009733200073,
+      "head": "PersonX suggests that PersonY have dinner",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.43744009733200073,
+      "head": "PersonX suggests that PersonY have dinner",
+      "relation": "xReact",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.43476587533950806,
+      "head": "PersonX orders the turkey dinner",
+      "relation": "xEffect",
+      "tail": "is grateful"
+    },
+    {
+      "score": 0.43476587533950806,
+      "head": "PersonX orders the turkey dinner",
+      "relation": "xIntent",
+      "tail": "to have a Thanksgiving dinner"
+    },
+    {
+      "score": 0.43152809143066406,
+      "head": "PersonX and PersonY meet for dinner",
+      "relation": "xWant",
+      "tail": "to meet more people"
+    }
+  ],
+  "I haven't eaten in about 6 hours.": [
+    {
+      "score": 0.4541853070259094,
+      "head": "PersonX has not had lunch",
+      "relation": "xAttr",
+      "tail": "hungry"
+    },
+    {
+      "score": 0.4011618494987488,
+      "head": "PersonX does not eat or sleep",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.4011618494987488,
+      "head": "PersonX does not eat or sleep",
+      "relation": "xAttr",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.39889204502105713,
+      "head": "PersonX takes the time to eat",
+      "relation": "xIntent",
+      "tail": "to eat healthy"
+    },
+    {
+      "score": 0.39889204502105713,
+      "head": "PersonX takes the time to eat",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3887173533439636,
+      "head": "PersonX eats it right away",
+      "relation": "xAttr",
+      "tail": "quick"
+    },
+    {
+      "score": 0.38802409172058105,
+      "head": "PersonX fails to eat in the morning",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3843623995780945,
+      "head": "PersonX hasn't had his lunch",
+      "relation": "xEffect",
+      "tail": "has a stomach ache"
+    },
+    {
+      "score": 0.37952154874801636,
+      "head": "PersonX eats before a meal",
+      "relation": "xIntent",
+      "tail": "to be prepared for a meal"
+    },
+    {
+      "score": 0.37952154874801636,
+      "head": "PersonX eats before a meal",
+      "relation": "xEffect",
+      "tail": "is full"
+    },
+    {
+      "score": 0.37893903255462646,
+      "head": "PersonX does not enjoy his meal",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.37893903255462646,
+      "head": "PersonX does not enjoy his meal",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.37693679332733154,
+      "head": "PersonX has no food",
+      "relation": "xAttr",
+      "tail": "poor"
+    },
+    {
+      "score": 0.3739699125289917,
+      "head": "PersonX eats quickly",
+      "relation": "xIntent",
+      "tail": "to eat fast"
+    },
+    {
+      "score": 0.3739699125289917,
+      "head": "PersonX eats quickly",
+      "relation": "xAttr",
+      "tail": "a fast eater"
+    },
+    {
+      "score": 0.37345457077026367,
+      "head": "PersonX eats all day",
+      "relation": "xIntent",
+      "tail": "to get fatter"
+    },
+    {
+      "score": 0.37345457077026367,
+      "head": "PersonX eats all day",
+      "relation": "xAttr",
+      "tail": "gluttonous"
+    },
+    {
+      "score": 0.36785346269607544,
+      "head": "PersonX eats out three times a week",
+      "relation": "xAttr",
+      "tail": "healthy"
+    },
+    {
+      "score": 0.3660498857498169,
+      "head": "PersonX worries that PersonY won't eat",
+      "relation": "xAttr",
+      "tail": "a worrier"
+    },
+    {
+      "score": 0.3660498857498169,
+      "head": "PersonX worries that PersonY won't eat",
+      "relation": "xNeed",
+      "tail": "to think about PersonY"
+    }
+  ],
+  "Me neither. Its time to eat.": [
+    {
+      "score": 0.4340977668762207,
+      "head": "PersonX worries that PersonY won't eat",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4340977668762207,
+      "head": "PersonX worries that PersonY won't eat",
+      "relation": "xNeed",
+      "tail": "to think about PersonY"
+    },
+    {
+      "score": 0.4340977668762207,
+      "head": "PersonX worries that PersonY won't eat",
+      "relation": "xAttr",
+      "tail": "a worrier"
+    },
+    {
+      "score": 0.417074978351593,
+      "head": "PersonX does not enjoy his meal",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.417074978351593,
+      "head": "PersonX does not enjoy his meal",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4169582724571228,
+      "head": "PersonX does not want to eat",
+      "relation": "xIntent",
+      "tail": "to lose weight"
+    },
+    {
+      "score": 0.4149690866470337,
+      "head": "PersonX feels like eating",
+      "relation": "xEffect",
+      "tail": "eats a large meal"
+    },
+    {
+      "score": 0.4116191864013672,
+      "head": "PersonX isn't hungry",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.40826910734176636,
+      "head": "PersonX takes the time to eat",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.40826910734176636,
+      "head": "PersonX takes the time to eat",
+      "relation": "xIntent",
+      "tail": "to eat healthy"
+    },
+    {
+      "score": 0.39758729934692383,
+      "head": "PersonX wants to eat chicken tonight",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.39724838733673096,
+      "head": "PersonX has too much to eat",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.39206743240356445,
+      "head": "PersonX can't eat",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.39029550552368164,
+      "head": "PersonX is sick of eating the same thing",
+      "relation": "xIntent",
+      "tail": "to eat something different"
+    },
+    {
+      "score": 0.39029550552368164,
+      "head": "PersonX is sick of eating the same thing",
+      "relation": "xWant",
+      "tail": "to eat different food"
+    },
+    {
+      "score": 0.39029550552368164,
+      "head": "PersonX is sick of eating the same thing",
+      "relation": "xIntent",
+      "tail": "to try something new"
+    },
+    {
+      "score": 0.38450461626052856,
+      "head": "PersonX doesn't enjoy their breakfast",
+      "relation": "xIntent",
+      "tail": "to have a better breakfast"
+    },
+    {
+      "score": 0.38450461626052856,
+      "head": "PersonX doesn't enjoy their breakfast",
+      "relation": "xEffect",
+      "tail": "eats less"
+    },
+    {
+      "score": 0.3816559314727783,
+      "head": "PersonX wants to eat a meal with PersonY",
+      "relation": "xEffect",
+      "tail": "eats with PersonY"
+    },
+    {
+      "score": 0.38165223598480225,
+      "head": "PersonX wants to eat everything",
+      "relation": "xWant",
+      "tail": "to gain weight"
+    }
+  ],
+  "Well my stomach is growling.": [
+    {
+      "score": 0.4255189895629883,
+      "head": "PersonX has stomach-ache",
+      "relation": "xReact",
+      "tail": "nauseous"
+    },
+    {
+      "score": 0.4219096899032593,
+      "head": "PersonX has a stomach ache",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.42139238119125366,
+      "head": "PersonX feels a pain in his stomach",
+      "relation": "xEffect",
+      "tail": "is in pain"
+    },
+    {
+      "score": 0.415618896484375,
+      "head": "PersonX has a bad stomachache",
+      "relation": "xWant",
+      "tail": "to see a doctor"
+    },
+    {
+      "score": 0.41555243730545044,
+      "head": "PersonX complains of a stomachache",
+      "relation": "xEffect",
+      "tail": "has a gastric ulcer"
+    },
+    {
+      "score": 0.41555243730545044,
+      "head": "PersonX complains of a stomachache",
+      "relation": "xEffect",
+      "tail": "is sick"
+    },
+    {
+      "score": 0.4155166745185852,
+      "head": "PersonX urges PersonY to see his stomach",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.4145508408546448,
+      "head": "PersonX has stomachache",
+      "relation": "xEffect",
+      "tail": "is in pain"
+    },
+    {
+      "score": 0.4092068672180176,
+      "head": "PersonX complains about stomachache",
+      "relation": "xWant",
+      "tail": "to go to the doctor"
+    },
+    {
+      "score": 0.40475356578826904,
+      "head": "PersonX gets a stomachache",
+      "relation": "xReact",
+      "tail": "uncomfortable"
+    },
+    {
+      "score": 0.40422260761260986,
+      "head": "PersonX kicks PersonY in the stomach",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.4006733298301697,
+      "head": "PersonX burps after eating",
+      "relation": "xReact",
+      "tail": "sick"
+    },
+    {
+      "score": 0.4006732702255249,
+      "head": "PersonX burps after eating",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.3991893529891968,
+      "head": "PersonX gets a stomach ache",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.39545881748199463,
+      "head": "PersonX holds up the dog’s stomach",
+      "relation": "xIntent",
+      "tail": "to make sure the dog is okay"
+    },
+    {
+      "score": 0.3931378126144409,
+      "head": "PersonX has the stomach flu",
+      "relation": "xWant",
+      "tail": "to be able to eat"
+    },
+    {
+      "score": 0.3879551291465759,
+      "head": "PersonX has a tummy ache",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.38746505975723267,
+      "head": "PersonX complains of an upset stomach",
+      "relation": "xWant",
+      "tail": "to eat something"
+    },
+    {
+      "score": 0.38746505975723267,
+      "head": "PersonX complains of an upset stomach",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.3874650001525879,
+      "head": "PersonX complains of an upset stomach",
+      "relation": "xReact",
+      "tail": "miserable"
+    }
+  ]
+}

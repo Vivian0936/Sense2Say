@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: I am surprised I was able to catch the ball before the other player!",
+  "central_words": [
+    "surprise",
+    "ability",
+    "ball",
+    "player"
+  ],
+  "selected_inference_edges": [
+    "ball ─[/r/HasReaction]→ amazed",
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/HasProperty]→ athletic"
+  ]
+}

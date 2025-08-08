@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I had to give them all money for lunch, cost a me a fortune!",
+  "central_words": [
+    "money",
+    "lunch",
+    "fortune"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ awake"
+  ],
+  "hints": [
+    "Coffee often makes people feel energized.",
+    "Coffee often makes people feel alert.",
+    "Coffee often makes people feel awake."
+  ],
+  "response": "Oh dear, that sounds expensive! Maybe consider making your own coffee at home, it'll help cut down on costs while still giving that energy boost you need."
+}

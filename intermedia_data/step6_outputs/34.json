@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: Wow that storm did a lot of damage last night! There's so much debris on this road.\nS2: I know right? I would have been freaked out if I was the one driving.\nS1: It was scary, going slow and steady was definitely a good idea.",
+  "central_words": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary_situation",
+    "slow_speed",
+    "steady_progress"
+  ],
+  "selected_inference_edges": [
+    "storm ─[/r/HasReaction]→ nervous",
+    "storm ─[/r/HasProperty]→ a_worrier",
+    "driving ─[/r/HasReaction]→ upset"
+  ],
+  "hints": [
+    "Storm often makes people feel nervous.",
+    "Storm shows you're a worrier.",
+    "Driving often makes people feel upset."
+  ],
+  "response": "I can understand why the storm would be nerve-racking. It's always better to be cautious when driving, but if it helps, there were no accidents reported from last night. How are you feeling now that the storm has passed?"
+}

@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: Did you finish your story for the paper? I think the drafts were due today.\nS2: Yes, but I don't think my story is that great. I wrote about the lack of stop signs in the neighborhoods by the school. What is your story on?.\nS1: I wrote about how the local plant is releasing toxic waste in the water and poisoning the drinking water for the surrounding neighborhoods.",
+  "central_words": [
+    "story",
+    "paper",
+    "draft",
+    "lack",
+    "signature",
+    "neighborhood",
+    "school",
+    "local_community",
+    "plant",
+    "toxic_substance",
+    "waste",
+    "water",
+    "drinking_water"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ disappointed"
+  ]
+}

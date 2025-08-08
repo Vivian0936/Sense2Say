@@ -1,0 +1,18 @@
+{
+  "dialogue_id": "Jordan quickly stopped. They were asked nicely and meant no offense.",
+  "zero_hop_nodes": [
+    "girlfriend",
+    "controlling",
+    "sorry",
+    "agreeance",
+    "offense"
+  ],
+  "nodes": [
+    "controlling",
+    "sorry",
+    "agreeance",
+    "girlfriend",
+    "offense"
+  ],
+  "edges": []
+}

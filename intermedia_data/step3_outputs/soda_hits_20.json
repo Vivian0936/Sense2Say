@@ -1,0 +1,124 @@
+{
+  "I am surprised I was able to catch the ball before the other player!": [
+    {
+      "score": 0.5530920028686523,
+      "head": "PersonX catches a ball",
+      "relation": "xReact",
+      "tail": "amazed"
+    },
+    {
+      "score": 0.5059343576431274,
+      "head": "PersonX gets the ball out of bounds",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.5026395320892334,
+      "head": "PersonX and PersonY grab the ball",
+      "relation": "xIntent",
+      "tail": "to catch the ball"
+    },
+    {
+      "score": 0.4982481598854065,
+      "head": "PersonX passes PersonY the ball",
+      "relation": "xIntent",
+      "tail": "to be part of the team"
+    },
+    {
+      "score": 0.4982481598854065,
+      "head": "PersonX passes PersonY the ball",
+      "relation": "xAttr",
+      "tail": "athletic"
+    },
+    {
+      "score": 0.49691635370254517,
+      "head": "PersonX tries to return the ball",
+      "relation": "xIntent",
+      "tail": "to be fair"
+    },
+    {
+      "score": 0.4937739372253418,
+      "head": "PersonX watches PersonY throw a ball",
+      "relation": "xWant",
+      "tail": "to throw a ball"
+    },
+    {
+      "score": 0.4937739372253418,
+      "head": "PersonX watches PersonY throw a ball",
+      "relation": "xIntent",
+      "tail": "to see PersonY play"
+    },
+    {
+      "score": 0.49073469638824463,
+      "head": "PersonX passes the soccer ball",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.4897986054420471,
+      "head": "PersonX returns the ball",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.48979854583740234,
+      "head": "PersonX returns the ball",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.48832881450653076,
+      "head": "PersonX catches a football",
+      "relation": "xReact",
+      "tail": "amazed"
+    },
+    {
+      "score": 0.48602569103240967,
+      "head": "PersonX dives into the ball game",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.48602569103240967,
+      "head": "PersonX dives into the ball game",
+      "relation": "xNeed",
+      "tail": "to be excited about the game"
+    },
+    {
+      "score": 0.48504161834716797,
+      "head": "PersonX fumbles the ball",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.48504161834716797,
+      "head": "PersonX fumbles the ball",
+      "relation": "xEffect",
+      "tail": "is angry"
+    },
+    {
+      "score": 0.4814765453338623,
+      "head": "PersonX fails to pass the ball",
+      "relation": "xEffect",
+      "tail": "is scolded by his coach"
+    },
+    {
+      "score": 0.47821199893951416,
+      "head": "PersonX watches PersonY kick the ball",
+      "relation": "xIntent",
+      "tail": "to see PersonY kick the ball"
+    },
+    {
+      "score": 0.4781320095062256,
+      "head": "PersonX kicked the ball at PersonY",
+      "relation": "xEffect",
+      "tail": "is scolded by PersonY"
+    },
+    {
+      "score": 0.4759775996208191,
+      "head": "PersonX takes a whack at the ball",
+      "relation": "xEffect",
+      "tail": "is hurt"
+    }
+  ]
+}

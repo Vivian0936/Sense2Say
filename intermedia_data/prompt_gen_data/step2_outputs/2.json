@@ -1,0 +1,64 @@
+{
+  "dialogue_id": "example_02",
+  "original_nodes": [
+    "friend",
+    "usual",
+    "new",
+    "teacher",
+    "strict"
+  ],
+  "refined_nodes": [
+  "friend",
+  "usual",
+  "new_teacher",
+  "teacher",
+  "strict_teacher"
+
+  ],
+  "mapping": {
+  "friend": "friend",
+  "usual": "usual",
+  "new": "new_teacher",
+  "teacher": "teacher",
+  "strict": "strict_teacher"
+}
+  ,
+  "edges": [
+    {
+      "source": "school_student",
+      "target": "teacher",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "teacher",
+      "target": "school_students",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "teacher",
+      "target": "classroom",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    }
+  ]
+
+}

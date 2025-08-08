@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: Hey, Skye. I've been meaning to talk to you about something.\nS2: Hey, what's up?\nS1: I wanted to tell you that I've been elected to the city council.",
+  "central_words": [
+    "skye",
+    "city",
+    "city_council"
+  ],
+  "final_edges": [
+    "city_council ─[/r/HasReaction]→ pleased",
+    "city_council ─[/r/Desires]→ to_be_involved_in_the_community",
+    "city_council ─[/r/HasPrerequisite]→ to_have_a_reason_to_question_the_mayor"
+  ]
+}

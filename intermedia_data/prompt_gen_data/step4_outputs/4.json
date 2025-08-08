@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I can't believe I burnt the meat. I was really looking forward to this meal.\nS2: What happened?\nS1: I don't know. I was cooking it and then all of a sudden it was burnt.",
+  "central_words": [
+    "meat",
+    "meal",
+    "sudden_event"
+  ],
+  "final_edges": [
+    "meal ─[/r/HasReaction]→ proud",
+    "meat ─[/r/Desires]→ to_eat_a_good_meal",
+    "meat ─[/r/HasReaction]→ excited",
+    "meat ─[/r/HasReaction]→ happy",
+    "meat ─[/r/LeadsTo]→ is_a_vegetarian",
+    "meat ─[/r/HasReaction]→ pleased",
+    "meat ─[/r/HasReaction]→ guilty",
+    "meat ─[/r/HasReaction]→ pleased",
+    "meat ─[/r/Desires]→ to_eat",
+    "meal ─[/r/LeadsTo]→ makes_a_delicious_meal"
+  ]
+}

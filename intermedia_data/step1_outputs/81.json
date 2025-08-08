@@ -1,0 +1,31 @@
+{
+  "dialogue_id": "Remy couldn't take how dirty Jordan's garage was so she decided to clean out Jordan's garage.",
+  "zero_hop_nodes": [
+    "dirty",
+    "garage"
+  ],
+  "nodes": [
+    "lawn_mower",
+    "dirty",
+    "mouse",
+    "bicycle",
+    "garage"
+  ],
+  "edges": [
+    {
+      "source": "lawn_mower",
+      "target": "garage",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "mouse",
+      "target": "garage",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bicycle",
+      "target": "garage",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

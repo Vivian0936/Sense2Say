@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: I wish I didn't have to always use the bus because I never seem to be on time.\nS2: I wonder why your routes are always late, I don't have that problem.\nS1: I'm not sure! I waited an entire hour after work to get a ride home.",
+  "central_words": [
+    "bus",
+    "bus_route",
+    "delay",
+    "certainty",
+    "entire_journey",
+    "work",
+    "ride",
+    "home"
+  ],
+  "selected_inference_edges": [
+    "bus ─[/r/HasProperty]→ practical",
+    "bus ─[/r/HasReaction]→ safe",
+    "bus ─[/r/HasReaction]→ motivated"
+  ]
+}

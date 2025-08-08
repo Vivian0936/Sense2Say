@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Kendall just rubbed my chin.\nS2: Why did he do that?\nS1: He said it is a good luck but I find it weird.",
+  "central_words": [
+    "Kendall",
+    "chin",
+    "luck",
+    "weird_occurrence"
+  ],
+  "selected_inference_edges": [
+    "luck ─[/r/HasProperty]→ lucky",
+    "luck ─[/r/HasReaction]→ hopeful",
+    "hungry ─[/r/HasReaction]→ content"
+  ],
+  "hints": [
+    "Luck shows you're lucky.",
+    "Luck often makes people feel hopeful.",
+    "Hungry often makes people feel content."
+  ],
+  "response": "That's an interesting gesture! Rubbing your chin is meant to bring good luck, so maybe it's Kendall's way of wishing you well. Do you have something big coming up that he knows about?"
+}

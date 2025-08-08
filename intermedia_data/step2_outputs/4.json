@@ -1,0 +1,76 @@
+{
+  "dialogue_id": "Carson showed their daughter how to ride a bike at his own prior training time at Sakaja.",
+  "original_nodes": [
+    "bike",
+    "daughter",
+    "lovely",
+    "prior",
+    "training"
+  ],
+  "refined_nodes": [
+    "bicycle",
+    "daughter",
+    "lovely_quality",
+    "previous",
+    "training"
+  ],
+  "mapping": {
+    "bike": "bicycle",
+    "daughter": "daughter",
+    "lovely": "lovely_quality",
+    "prior": "previous",
+    "training": "training"
+  },
+  "edges": [
+    {
+      "source": "bicycle",
+      "target": "riding_bike",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "bicycle",
+      "target": "two_wheels",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "bicycle",
+      "target": "transport",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "child",
+      "target": "daughter",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "becoming_scuba_diver",
+      "target": "training",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "girl",
+      "target": "daughter",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "girl",
+      "target": "female",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "daughter",
+      "target": "female",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "training",
+      "target": "getting_exercise",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "training",
+      "target": "exercising",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

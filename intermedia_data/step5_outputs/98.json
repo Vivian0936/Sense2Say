@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I cannot believe Ash's got away with it, his parents were so angry with him!",
+  "central_words": [
+    "Ash",
+    "Parent",
+    "Angry_State"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/HasReaction]→ happy",
+    "dog ─[/r/HasReaction]→ excited",
+    "dog ─[/r/HasReaction]→ content"
+  ]
+}

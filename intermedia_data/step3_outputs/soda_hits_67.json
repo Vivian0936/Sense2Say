@@ -1,0 +1,124 @@
+{
+  "I'm glad you remembered to wake me up, since you forgot to set the alarm": [
+    {
+      "score": 0.5034875869750977,
+      "head": "PersonX wakes up to the alarm",
+      "relation": "xIntent",
+      "tail": "to be ready for work"
+    },
+    {
+      "score": 0.43616992235183716,
+      "head": "PersonX sleeps through his alarm",
+      "relation": "xAttr",
+      "tail": "lazy"
+    },
+    {
+      "score": 0.4359390139579773,
+      "head": "PersonX wakes up on a bright morning",
+      "relation": "xEffect",
+      "tail": "is in a good mood"
+    },
+    {
+      "score": 0.4359390139579773,
+      "head": "PersonX wakes up on a bright morning",
+      "relation": "xEffect",
+      "tail": "gets up early"
+    },
+    {
+      "score": 0.4359390139579773,
+      "head": "PersonX wakes up on a bright morning",
+      "relation": "xIntent",
+      "tail": "to see the sunrise"
+    },
+    {
+      "score": 0.42604804039001465,
+      "head": "PersonX realizes it is morning",
+      "relation": "xEffect",
+      "tail": "gets up"
+    },
+    {
+      "score": 0.42418408393859863,
+      "head": "PersonX loves to be woken up",
+      "relation": "xEffect",
+      "tail": "gets up early"
+    },
+    {
+      "score": 0.42269235849380493,
+      "head": "PersonX turns off the alarm clock",
+      "relation": "xWant",
+      "tail": "to sleep in"
+    },
+    {
+      "score": 0.41909879446029663,
+      "head": "PersonX wakes up at the wrong time",
+      "relation": "xAttr",
+      "tail": "unreliable"
+    },
+    {
+      "score": 0.41909879446029663,
+      "head": "PersonX wakes up at the wrong time",
+      "relation": "xEffect",
+      "tail": "misses the bus"
+    },
+    {
+      "score": 0.41463810205459595,
+      "head": "PersonX remembers that he forgot to lock the door",
+      "relation": "xWant",
+      "tail": "to lock the door"
+    },
+    {
+      "score": 0.4146219491958618,
+      "head": "PersonX awakens to a good morning",
+      "relation": "xEffect",
+      "tail": "is pleased with his day"
+    },
+    {
+      "score": 0.41252797842025757,
+      "head": "PersonX wakes up to find the door open",
+      "relation": "xWant",
+      "tail": "to lock the door"
+    },
+    {
+      "score": 0.41086333990097046,
+      "head": "PersonX wakes up at midnight",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4083571434020996,
+      "head": "PersonX finds it hard to wake up in the morning",
+      "relation": "xReact",
+      "tail": "groggy"
+    },
+    {
+      "score": 0.40206068754196167,
+      "head": "PersonX asks PersonY to wake up",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.40027326345443726,
+      "head": "PersonX wakes up at 6am",
+      "relation": "xIntent",
+      "tail": "to be productive"
+    },
+    {
+      "score": 0.3980405330657959,
+      "head": "PersonX wakes up, again",
+      "relation": "xEffect",
+      "tail": "is angry"
+    },
+    {
+      "score": 0.3970135450363159,
+      "head": "PersonX wakes up early the next morning",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.39701342582702637,
+      "head": "PersonX wakes up early the next morning",
+      "relation": "xAttr",
+      "tail": "a morning person"
+    }
+  ]
+}

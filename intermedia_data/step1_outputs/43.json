@@ -1,0 +1,106 @@
+{
+  "dialogue_id": "After she took us all to the museum, Kendall felt like she needed a hamburger and a nap.",
+  "zero_hop_nodes": [
+    "nap",
+    "hungry",
+    "museum",
+    "kid",
+    "hamburger"
+  ],
+  "nodes": [
+    "hamburger",
+    "child",
+    "kid",
+    "fast_food_restaurant",
+    "toy",
+    "cat",
+    "statue",
+    "pizza",
+    "hungry",
+    "nap",
+    "painting",
+    "sleep",
+    "rest",
+    "museum",
+    "food",
+    "baby",
+    "art"
+  ],
+  "edges": [
+    {
+      "source": "hamburger",
+      "target": "fast_food_restaurant",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "hamburger",
+      "target": "food",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "hamburger",
+      "target": "pizza",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "child",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "kid",
+      "target": "child",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "kid",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "kid",
+      "target": "baby",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nap",
+      "target": "rest",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nap",
+      "target": "cat",
+      "label": "/r/Desires"
+    },
+    {
+      "source": "nap",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "painting",
+      "target": "art",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "painting",
+      "target": "museum",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "rest",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "museum",
+      "target": "art",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "museum",
+      "target": "statue",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

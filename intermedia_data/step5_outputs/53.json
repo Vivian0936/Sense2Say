@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I'm so excited to see my horse!\nS2: Me too man! how long has it been since you've seen her\nS1: It's been at least 6 months. I hope she'll remember me\nS2: I'm sure she will horses are loyal\nS1: I can't wait to ride her either, I've really missed it",
+  "central_words": [
+    "excitement",
+    "horse",
+    "man",
+    "certainty",
+    "loyalty"
+  ],
+  "selected_inference_edges": [
+    "horse ─[/r/HasProperty]→ courageous",
+    "horse ─[/r/HasReaction]→ pleased",
+    "horse ─[/r/LeadsTo]→ is_a_horse_owner"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "dialogue_id": "Jordan and Tracy was married and struggling financially. Jordan told Tracy to get a job.",
+  "original_nodes": [
+    "tracy",
+    "marriage",
+    "stress",
+    "working",
+    "job"
+  ],
+  "refined_nodes": [
+    "Tracy",
+    "marriage",
+    "stress",
+    "work",
+    "job"
+  ],
+  "mapping": {
+    "tracy": "Tracy",
+    "marriage": "marriage",
+    "stress": "stress",
+    "working": "work",
+    "job": "job"
+  },
+  "edges": [
+    {
+      "source": "proposing_to_woman",
+      "target": "marriage",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "interview",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "stress",
+      "target": "work",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "stress",
+      "target": "taking_finals",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "stress",
+      "target": "being_in_charge_of_project",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "work",
+      "target": "using_computer",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "work",
+      "target": "desk",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "propose",
+      "target": "marriage",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "marriage",
+      "target": "love",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

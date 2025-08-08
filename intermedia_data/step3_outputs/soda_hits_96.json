@@ -1,0 +1,88 @@
+{
+  "I'm sorry I'm late. I had to go back home because I thought I left the oven on.": [
+    {
+      "score": 0.44495582580566406,
+      "head": "PersonX puts something in the oven",
+      "relation": "xIntent",
+      "tail": "to make dinner"
+    },
+    {
+      "score": 0.44020307064056396,
+      "head": "PersonX puts the roast into the oven",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.44020307064056396,
+      "head": "PersonX puts the roast into the oven",
+      "relation": "xEffect",
+      "tail": "has a nice dinner"
+    },
+    {
+      "score": 0.43347489833831787,
+      "head": "PersonX starts the oven",
+      "relation": "xIntent",
+      "tail": "to make dinner"
+    },
+    {
+      "score": 0.42409253120422363,
+      "head": "PersonX lights the oven",
+      "relation": "xIntent",
+      "tail": "to make dinner"
+    },
+    {
+      "score": 0.42409253120422363,
+      "head": "PersonX lights the oven",
+      "relation": "xIntent",
+      "tail": "to be able to cook a meal"
+    },
+    {
+      "score": 0.4173499345779419,
+      "head": "PersonX uses a microwave oven",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.39662277698516846,
+      "head": "PersonX develops an oven",
+      "relation": "xIntent",
+      "tail": "to cook for himself"
+    },
+    {
+      "score": 0.39409202337265015,
+      "head": "PersonX puts the oil in the oven",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.38410675525665283,
+      "head": "PersonX adjusts the temperature of the oven",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3622483015060425,
+      "head": "PersonX decides to go back to cooking",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.35890620946884155,
+      "head": "PersonX turns off PersonY's oven",
+      "relation": "xAttr",
+      "tail": "in control"
+    },
+    {
+      "score": 0.35890620946884155,
+      "head": "PersonX turns off PersonY's oven",
+      "relation": "xIntent",
+      "tail": "to save PersonY's energy"
+    },
+    {
+      "score": 0.35605043172836304,
+      "head": "PersonX puts on oven mitts",
+      "relation": "xReact",
+      "tail": "protective"
+    }
+  ]
+}

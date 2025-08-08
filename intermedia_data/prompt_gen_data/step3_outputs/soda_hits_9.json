@@ -1,0 +1,176 @@
+{
+  "I got into a fight with my best friend and I'm feeling really down.": [
+    {
+      "score": 0.3998525142669678,
+      "head": "PersonX fights with a friend",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.37125301361083984,
+      "head": "PersonX backs down from a fight",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.3697463274002075,
+      "head": "PersonX loses his best friend",
+      "relation": "xAttr",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.36701953411102295,
+      "head": "PersonX and PersonY make up after a fight",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3667583465576172,
+      "head": "PersonX argues with her best friend",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.36675822734832764,
+      "head": "PersonX argues with her best friend",
+      "relation": "xEffect",
+      "tail": "is in a fight"
+    },
+    {
+      "score": 0.36675822734832764,
+      "head": "PersonX argues with her best friend",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.36675822734832764,
+      "head": "PersonX argues with her best friend",
+      "relation": "xIntent",
+      "tail": "to be more assertive"
+    },
+    {
+      "score": 0.3606226444244385,
+      "head": "PersonX gets angry at a friend",
+      "relation": "xWant",
+      "tail": "to avoid the friend"
+    },
+    {
+      "score": 0.3606225252151489,
+      "head": "PersonX gets angry at a friend",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.3569328784942627,
+      "head": "PersonX is hurt in a fight",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.3568524122238159,
+      "head": "PersonX and PersonY fight over someone",
+      "relation": "xWant",
+      "tail": "to stop fighting"
+    },
+    {
+      "score": 0.3555688261985779,
+      "head": "PersonX grieves the loss of a friend",
+      "relation": "xWant",
+      "tail": "to grieve"
+    },
+    {
+      "score": 0.3555688261985779,
+      "head": "PersonX grieves the loss of a friend",
+      "relation": "xWant",
+      "tail": "to be alone"
+    }
+  ],
+  "Oh, I'm sorry to hear that. What happened?": [
+    {
+      "score": 0.41658663749694824,
+      "head": "PersonX and PersonY hear what happened",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3918289542198181,
+      "head": "PersonX says it was his fault",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.3876834511756897,
+      "head": "PersonX suddenly broke into tears",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3831673264503479,
+      "head": "PersonX said it was your fault",
+      "relation": "xAttr",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3824560046195984,
+      "head": "PersonX died unexpectedly",
+      "relation": "xEffect",
+      "tail": "’s parents are sad"
+    }
+  ],
+  "We were arguing about something and it just got out of hand. We said some really hurtful things to each other and now I don't even know if we can fix things.": [
+    {
+      "score": 0.42184507846832275,
+      "head": "PersonX mends a broken relationship",
+      "relation": "xEffect",
+      "tail": "has a happy relationship"
+    },
+    {
+      "score": 0.37921786308288574,
+      "head": "PersonX and PersonY got into a quarrel",
+      "relation": "xEffect",
+      "tail": "and PersonY broke up"
+    },
+    {
+      "score": 0.37694984674453735,
+      "head": "PersonX regrets having quarreled",
+      "relation": "xAttr",
+      "tail": "repentant"
+    },
+    {
+      "score": 0.3747764825820923,
+      "head": "PersonX and PersonY get in a quarrel",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3747764229774475,
+      "head": "PersonX and PersonY get in a quarrel",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.368386447429657,
+      "head": "PersonX and PersonY start arguing",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.357008695602417,
+      "head": "PersonX wonders how to apologize",
+      "relation": "xReact",
+      "tail": "apologetic"
+    },
+    {
+      "score": 0.35356366634368896,
+      "head": "PersonX and PersonY continue arguing",
+      "relation": "xNeed",
+      "tail": "to have a problem with PersonY"
+    },
+    {
+      "score": 0.35287225246429443,
+      "head": "PersonX tries to heal his relationship",
+      "relation": "xReact",
+      "tail": "hopeful"
+    }
+  ]
+}

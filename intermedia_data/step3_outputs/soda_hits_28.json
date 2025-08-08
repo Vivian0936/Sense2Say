@@ -1,0 +1,365 @@
+{
+  "I asked my dad about his charming techniques back in the day.": [
+    {
+      "score": 0.3616570830345154,
+      "head": "PersonX kisses his father",
+      "relation": "xWant",
+      "tail": "to be with his father"
+    },
+    {
+      "score": 0.3616570830345154,
+      "head": "PersonX kisses his father",
+      "relation": "xReact",
+      "tail": "loving"
+    }
+  ],
+  "Oh, your dad dated around a lot when he was young?": [
+    {
+      "score": 0.45229899883270264,
+      "head": "PersonX and his dad talk",
+      "relation": "xEffect",
+      "tail": "feels better"
+    },
+    {
+      "score": 0.45229893922805786,
+      "head": "PersonX and his dad talk",
+      "relation": "xAttr",
+      "tail": "polite"
+    },
+    {
+      "score": 0.41924822330474854,
+      "head": "PersonX talks to Dad",
+      "relation": "xReact",
+      "tail": "comfortable"
+    },
+    {
+      "score": 0.4147038459777832,
+      "head": "PersonX meets his father for the first time",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4144986867904663,
+      "head": "PersonX has a good relationship with his parents",
+      "relation": "xAttr",
+      "tail": "well-behaved"
+    },
+    {
+      "score": 0.4053192138671875,
+      "head": "PersonX meets his parents",
+      "relation": "xIntent",
+      "tail": "to get to know his parents"
+    },
+    {
+      "score": 0.40195798873901367,
+      "head": "PersonX meets his father",
+      "relation": "xWant",
+      "tail": "to know his father"
+    },
+    {
+      "score": 0.40007078647613525,
+      "head": "PersonX thinks of his dad",
+      "relation": "xIntent",
+      "tail": "to be closer to his dad"
+    },
+    {
+      "score": 0.3994811773300171,
+      "head": "PersonX tells his dad about PersonY",
+      "relation": "xIntent",
+      "tail": "to tell his dad about PersonY"
+    },
+    {
+      "score": 0.39879822731018066,
+      "head": "PersonX meets with his father",
+      "relation": "xWant",
+      "tail": "to tell his father that he loves him"
+    },
+    {
+      "score": 0.396375834941864,
+      "head": "PersonX visits his father",
+      "relation": "xIntent",
+      "tail": "to show his father that he is a good son.\n"
+    },
+    {
+      "score": 0.396375834941864,
+      "head": "PersonX visits his father",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.396375834941864,
+      "head": "PersonX visits his father",
+      "relation": "xAttr",
+      "tail": "a good son"
+    },
+    {
+      "score": 0.396375834941864,
+      "head": "PersonX visits his father",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.39153873920440674,
+      "head": "PersonX talks to his father",
+      "relation": "xIntent",
+      "tail": "to understand his father"
+    },
+    {
+      "score": 0.39153873920440674,
+      "head": "PersonX talks to his father",
+      "relation": "xIntent",
+      "tail": "to know his father's opinion"
+    },
+    {
+      "score": 0.39153873920440674,
+      "head": "PersonX talks to his father",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3915386199951172,
+      "head": "PersonX talks to his father",
+      "relation": "xNeed",
+      "tail": "to have a father"
+    },
+    {
+      "score": 0.3915386199951172,
+      "head": "PersonX talks to his father",
+      "relation": "xEffect",
+      "tail": "'s father is proud of him"
+    },
+    {
+      "score": 0.39145272970199585,
+      "head": "PersonX sees his dad again",
+      "relation": "xEffect",
+      "tail": "feels good about his dad"
+    }
+  ],
+  "Yeah, I don't think he was very proud. He wouldn't tell me anything.": [
+    {
+      "score": 0.4423831105232239,
+      "head": "PersonX's mother isn't proud of him",
+      "relation": "xEffect",
+      "tail": "is criticized by his mother"
+    },
+    {
+      "score": 0.4279634952545166,
+      "head": "PersonX is too proud to say he was wrong",
+      "relation": "xIntent",
+      "tail": "to be in control"
+    },
+    {
+      "score": 0.4279634952545166,
+      "head": "PersonX is too proud to say he was wrong",
+      "relation": "xIntent",
+      "tail": "to look good"
+    },
+    {
+      "score": 0.4205114245414734,
+      "head": "PersonX is quite proud of himself",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4205114245414734,
+      "head": "PersonX is quite proud of himself",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4205114245414734,
+      "head": "PersonX is quite proud of himself",
+      "relation": "xNeed",
+      "tail": "to do something proud"
+    },
+    {
+      "score": 0.40960997343063354,
+      "head": "PersonX is proud of himself",
+      "relation": "xIntent",
+      "tail": "to be recognized"
+    },
+    {
+      "score": 0.3971157670021057,
+      "head": "PersonX accuses PersonY of being proud",
+      "relation": "xReact",
+      "tail": "jealous"
+    },
+    {
+      "score": 0.3966282606124878,
+      "head": "PersonX is very proud of himself",
+      "relation": "xNeed",
+      "tail": "to do something impressive"
+    },
+    {
+      "score": 0.39066439867019653,
+      "head": "PersonX is proud of his accomplishments",
+      "relation": "xIntent",
+      "tail": "to be a good role model"
+    },
+    {
+      "score": 0.3775225877761841,
+      "head": "PersonX feels proud of herself",
+      "relation": "xNeed",
+      "tail": "to do something proud of herself"
+    },
+    {
+      "score": 0.3759768605232239,
+      "head": "PersonX regrets her pride",
+      "relation": "xIntent",
+      "tail": "to apologize to the people she has hurt"
+    },
+    {
+      "score": 0.37269991636276245,
+      "head": "PersonX is overly proud",
+      "relation": "xIntent",
+      "tail": "to show off"
+    },
+    {
+      "score": 0.363358736038208,
+      "head": "PersonX is proud of his father",
+      "relation": "xIntent",
+      "tail": "to be like his father"
+    },
+    {
+      "score": 0.3610982894897461,
+      "head": "PersonX is so proud of what he's accomplished",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.35746222734451294,
+      "head": "PersonX is proud of what they did",
+      "relation": "xIntent",
+      "tail": "to be remembered"
+    },
+    {
+      "score": 0.35121238231658936,
+      "head": "PersonX felt pride",
+      "relation": "xIntent",
+      "tail": "to be proud of his achievements"
+    }
+  ],
+  "That's strange.": [],
+  "I think he was too embarrassed, I'll ask again another time.": [
+    {
+      "score": 0.4730027914047241,
+      "head": "PersonX was embarrassed",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.44409000873565674,
+      "head": "PersonX looks embarrassed",
+      "relation": "xEffect",
+      "tail": "gets embarrassed"
+    },
+    {
+      "score": 0.4373204708099365,
+      "head": "PersonX is embarrassed about his prank",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.4373204708099365,
+      "head": "PersonX is embarrassed about his prank",
+      "relation": "xWant",
+      "tail": "to be less embarrassed"
+    },
+    {
+      "score": 0.4221980571746826,
+      "head": "PersonX is highly embarrassed",
+      "relation": "xWant",
+      "tail": "to be less embarrassed"
+    },
+    {
+      "score": 0.42219799757003784,
+      "head": "PersonX is highly embarrassed",
+      "relation": "xWant",
+      "tail": "to hide"
+    },
+    {
+      "score": 0.4188089966773987,
+      "head": "PersonX finds himself in an embarrassing situation",
+      "relation": "xWant",
+      "tail": "to hide"
+    },
+    {
+      "score": 0.41804778575897217,
+      "head": "PersonX is too embarrassed to say what he wants",
+      "relation": "xWant",
+      "tail": "to be left alone"
+    },
+    {
+      "score": 0.4154564142227173,
+      "head": "PersonX is too embarrassed to ask for help",
+      "relation": "xReact",
+      "tail": "helpless"
+    },
+    {
+      "score": 0.4021763801574707,
+      "head": "PersonX feels very embarrassed",
+      "relation": "xWant",
+      "tail": "to be more confident"
+    },
+    {
+      "score": 0.4021763801574707,
+      "head": "PersonX feels very embarrassed",
+      "relation": "xWant",
+      "tail": "to be invisible"
+    },
+    {
+      "score": 0.4021763801574707,
+      "head": "PersonX feels very embarrassed",
+      "relation": "xWant",
+      "tail": "to hide"
+    },
+    {
+      "score": 0.3798699378967285,
+      "head": "PersonX is too embarrassed to help PersonY",
+      "relation": "xEffect",
+      "tail": "feels guilty"
+    },
+    {
+      "score": 0.36971455812454224,
+      "head": "PersonX has an embarrassing moment",
+      "relation": "xAttr",
+      "tail": "self-conscious"
+    },
+    {
+      "score": 0.36971455812454224,
+      "head": "PersonX has an embarrassing moment",
+      "relation": "xReact",
+      "tail": "humiliated"
+    },
+    {
+      "score": 0.36621159315109253,
+      "head": "PersonX finds PersonY’s most embarrassing moment",
+      "relation": "xAttr",
+      "tail": "insightful"
+    },
+    {
+      "score": 0.36378026008605957,
+      "head": "PersonX wonders if he should confess",
+      "relation": "xEffect",
+      "tail": "confesses"
+    },
+    {
+      "score": 0.36378026008605957,
+      "head": "PersonX wonders if he should confess",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.36046677827835083,
+      "head": "PersonX embarrassed on the playground",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.36046677827835083,
+      "head": "PersonX embarrassed on the playground",
+      "relation": "xWant",
+      "tail": "to be invisible"
+    }
+  ]
+}

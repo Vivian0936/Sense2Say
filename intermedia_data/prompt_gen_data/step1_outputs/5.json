@@ -1,0 +1,56 @@
+{
+  "dialogue_id": "example_05",
+  "zero_hop_nodes": [
+    "skye",
+    "city",
+    "council"
+  ],
+  "nodes": [
+    "government",
+    "city",
+    "capital",
+    "council",
+    "town",
+    "skye",
+    "decision_making",
+    "car",
+    "group"
+  ],
+  "edges": [
+    {
+      "source": "government",
+      "target": "capital",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "city",
+      "target": "capital",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "city",
+      "target": "town",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "city",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "council",
+      "target": "group",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "council",
+      "target": "government",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "council",
+      "target": "decision_making",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

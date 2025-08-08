@@ -1,0 +1,54 @@
+{
+  "Yeah, I know how that is. I've been there before too. It's nice to just get away from everything and be in nature.": [],
+  "Exactly. So what have you been up to? How's work?": [],
+  "Work is good. I just got promoted, so that's been keeping me busy. But other than that, not much else new is going on. How about you? What's new with you?": [
+    {
+      "score": 0.3993023633956909,
+      "head": "PersonX gets excited about a new job",
+      "relation": "xIntent",
+      "tail": "to succeed"
+    },
+    {
+      "score": 0.3993023633956909,
+      "head": "PersonX gets excited about a new job",
+      "relation": "xIntent",
+      "tail": "to be more confident"
+    },
+    {
+      "score": 0.3836706280708313,
+      "head": "PersonX has a great, new job",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.3712949752807617,
+      "head": "PersonX is happy about her new job",
+      "relation": "xWant",
+      "tail": "to work harder"
+    },
+    {
+      "score": 0.3603081703186035,
+      "head": "PersonX has just started a new job",
+      "relation": "xWant",
+      "tail": "to be promoted"
+    },
+    {
+      "score": 0.35628223419189453,
+      "head": "PersonX gets a great new job",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.35308682918548584,
+      "head": "PersonX got a new job",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3529244065284729,
+      "head": "PersonX is comfortable in new job",
+      "relation": "xReact",
+      "tail": "happy"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I bought Bailey's kids a toy.\nS2: That's so nice of you.\nS1: Yeah, I did it because I wanted them to be happy and entertained.",
+  "central_words": [
+    "Bailey",
+    "child",
+    "toy",
+    "happiness"
+  ],
+  "final_edges": [
+    "toy ─[/r/Desires]→ to_play_with_them",
+    "toy ─[/r/HasProperty]→ fun",
+    "toy ─[/r/HasReaction]→ happy",
+    "toy ─[/r/HasReaction]→ pleased",
+    "toy ─[/r/LeadsTo]→ buys_a_toy",
+    "toy ─[/r/Desires]→ to_help_others",
+    "toy ─[/r/Desires]→ to_be_entertained",
+    "toy ─[/r/LeadsTo]→ plays_with_the_toy"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: I hope my ball ends up being okay.\nS2: Why wouldn't it be okay?\nS1: Well my brothers had asked if they could play with it.",
+  "central_words": [
+    "ball",
+    "brother"
+  ],
+  "selected_inference_edges": [
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/HasReaction]→ pleased",
+    "ball ─[/r/HasReaction]→ good"
+  ],
+  "hints": [
+    "Ball often makes people feel frustrated.",
+    "Ball often makes people feel pleased.",
+    "Ball often makes people feel good."
+  ],
+  "response": "It's understandable to be worried about your ball. If your brothers treat it well and they have fun, it could be a nice moment between you guys."
+}

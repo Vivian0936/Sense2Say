@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I am surprised I was able to catch the ball before the other player!",
+  "central_words": [
+    "surprise",
+    "ability",
+    "ball",
+    "player"
+  ],
+  "selected_inference_edges": [
+    "ball ─[/r/HasReaction]→ amazed",
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/HasProperty]→ athletic"
+  ],
+  "hints": [
+    "Ball often makes people feel amazed.",
+    "Ball often makes people feel frustrated.",
+    "Ball shows you're athletic."
+  ],
+  "response": "Wow, that's impressive! Showing off your athletic skills like that must have felt pretty great."
+}

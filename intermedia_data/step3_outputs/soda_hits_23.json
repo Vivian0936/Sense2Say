@@ -1,0 +1,368 @@
+{
+  "I wish I didn't have to always use the bus because I never seem to be on time.": [
+    {
+      "score": 0.47438257932662964,
+      "head": "PersonX thinks about taking a bus",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.47438257932662964,
+      "head": "PersonX thinks about taking a bus",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.45392489433288574,
+      "head": "PersonX or PersonY misses the bus",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.44192880392074585,
+      "head": "PersonX decides to travel by bus",
+      "relation": "xReact",
+      "tail": "safe"
+    },
+    {
+      "score": 0.4380887746810913,
+      "head": "PersonX decides to walk instead of take the bus",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4380887746810913,
+      "head": "PersonX decides to walk instead of take the bus",
+      "relation": "xEffect",
+      "tail": "becomes more fit"
+    },
+    {
+      "score": 0.4358443021774292,
+      "head": "PersonX and PersonY miss a bus",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4358443021774292,
+      "head": "PersonX and PersonY miss a bus",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.4358443021774292,
+      "head": "PersonX and PersonY miss a bus",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4338110685348511,
+      "head": "PersonX uses the bus",
+      "relation": "xNeed",
+      "tail": "to be able to use the bus"
+    },
+    {
+      "score": 0.4309905767440796,
+      "head": "PersonX almost misses the bus",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.43017542362213135,
+      "head": "PersonX misses his bus",
+      "relation": "xWant",
+      "tail": "to be picked up"
+    },
+    {
+      "score": 0.43014681339263916,
+      "head": "PersonX asks for a seat on the bus",
+      "relation": "xIntent",
+      "tail": "to sit next to a friend"
+    },
+    {
+      "score": 0.427972674369812,
+      "head": "PersonX rides the bus to get a load of groceries",
+      "relation": "xIntent",
+      "tail": "to be prepared for the week"
+    },
+    {
+      "score": 0.427972674369812,
+      "head": "PersonX rides the bus to get a load of groceries",
+      "relation": "xEffect",
+      "tail": "is sweaty"
+    },
+    {
+      "score": 0.4269040822982788,
+      "head": "PersonX is sad that PersonY missed the bus",
+      "relation": "xWant",
+      "tail": "to see PersonY"
+    },
+    {
+      "score": 0.4253685474395752,
+      "head": "PersonX misses the school bus",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4253685474395752,
+      "head": "PersonX misses the school bus",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4247283935546875,
+      "head": "PersonX travels on the bus",
+      "relation": "xIntent",
+      "tail": "to see the world"
+    },
+    {
+      "score": 0.42311739921569824,
+      "head": "PersonX gets off a bus",
+      "relation": "xEffect",
+      "tail": "walks to the station"
+    }
+  ],
+  "I wonder why your routes are always late, I don't have that problem.": [
+    {
+      "score": 0.47574394941329956,
+      "head": "PersonX takes the longer route",
+      "relation": "xIntent",
+      "tail": "to be more considerate"
+    },
+    {
+      "score": 0.47574394941329956,
+      "head": "PersonX takes the longer route",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.4359985589981079,
+      "head": "PersonX finds another route",
+      "relation": "xEffect",
+      "tail": "saves time"
+    },
+    {
+      "score": 0.43497711420059204,
+      "head": "PersonX finds a different route",
+      "relation": "xEffect",
+      "tail": "arrives at work on time"
+    },
+    {
+      "score": 0.41335368156433105,
+      "head": "PersonX chooses one route over another",
+      "relation": "xAttr",
+      "tail": "decisive"
+    },
+    {
+      "score": 0.41335350275039673,
+      "head": "PersonX chooses one route over another",
+      "relation": "xNeed",
+      "tail": "to have chosen a route"
+    },
+    {
+      "score": 0.41335350275039673,
+      "head": "PersonX chooses one route over another",
+      "relation": "xNeed",
+      "tail": "to have a choice"
+    },
+    {
+      "score": 0.4015938639640808,
+      "head": "PersonX and PersonY are late for a flight",
+      "relation": "xWant",
+      "tail": "to catch the flight"
+    },
+    {
+      "score": 0.3993763327598572,
+      "head": "PersonX finds an alternative route",
+      "relation": "xIntent",
+      "tail": "to avoid the rain"
+    },
+    {
+      "score": 0.3993763327598572,
+      "head": "PersonX finds an alternative route",
+      "relation": "xWant",
+      "tail": "to get to work faster"
+    },
+    {
+      "score": 0.3993762135505676,
+      "head": "PersonX finds an alternative route",
+      "relation": "xIntent",
+      "tail": "to avoid traffic"
+    },
+    {
+      "score": 0.3969975709915161,
+      "head": "PersonX thinks it is getting late",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.39386916160583496,
+      "head": "PersonX keeps late hours",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.39386916160583496,
+      "head": "PersonX keeps late hours",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3922428488731384,
+      "head": "PersonX has a two-hour delay at the airport",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.3922428488731384,
+      "head": "PersonX has a two-hour delay at the airport",
+      "relation": "xEffect",
+      "tail": "misses his flight"
+    },
+    {
+      "score": 0.386030912399292,
+      "head": "PersonX decides to work late",
+      "relation": "xIntent",
+      "tail": "to finish a project"
+    },
+    {
+      "score": 0.386030912399292,
+      "head": "PersonX decides to work late",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.38374316692352295,
+      "head": "PersonX is not allowed to stay late",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.38022303581237793,
+      "head": "PersonX is delayed in getting somewhere",
+      "relation": "xAttr",
+      "tail": "unreliable"
+    }
+  ],
+  "I'm not sure! I waited an entire hour after work to get a ride home.": [
+    {
+      "score": 0.4570859670639038,
+      "head": "PersonX waits for a ride",
+      "relation": "xReact",
+      "tail": "impatient"
+    },
+    {
+      "score": 0.42202436923980713,
+      "head": "PersonX asks PersonY for a ride home",
+      "relation": "xIntent",
+      "tail": "to spend time with PersonY"
+    },
+    {
+      "score": 0.42202436923980713,
+      "head": "PersonX asks PersonY for a ride home",
+      "relation": "xAttr",
+      "tail": "polite"
+    },
+    {
+      "score": 0.4191282391548157,
+      "head": "PersonX asks about a ride",
+      "relation": "xIntent",
+      "tail": "to be picked up"
+    },
+    {
+      "score": 0.4191282391548157,
+      "head": "PersonX asks about a ride",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.38667237758636475,
+      "head": "PersonX tells the taxi driver to wait",
+      "relation": "xReact",
+      "tail": "in control"
+    },
+    {
+      "score": 0.38530683517456055,
+      "head": "PersonX asks if PersonY wants a ride",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3833664059638977,
+      "head": "PersonX commutes at 5pm",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.374758243560791,
+      "head": "PersonX takes two days off work",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.37113523483276367,
+      "head": "PersonX comes home late and leaves early",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3702854514122009,
+      "head": "PersonX waits five hours for PersonY",
+      "relation": "xIntent",
+      "tail": "to be sure PersonY will come"
+    },
+    {
+      "score": 0.3695682883262634,
+      "head": "PersonX gets home after a day’s work",
+      "relation": "xNeed",
+      "tail": "to be at work"
+    },
+    {
+      "score": 0.3687150478363037,
+      "head": "PersonX needs a ride to the airport",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.3684746026992798,
+      "head": "PersonX arrives late at work",
+      "relation": "xEffect",
+      "tail": "is reprimanded"
+    },
+    {
+      "score": 0.36723411083221436,
+      "head": "PersonX was late for the bus",
+      "relation": "xAttr",
+      "tail": "unreliable"
+    },
+    {
+      "score": 0.3669259548187256,
+      "head": "PersonX spends the whole day waiting",
+      "relation": "xNeed",
+      "tail": "to be in a place where he could wait for a long"
+    },
+    {
+      "score": 0.36599087715148926,
+      "head": "PersonX finishes the job before noon",
+      "relation": "xNeed",
+      "tail": "to be on time"
+    },
+    {
+      "score": 0.3658212423324585,
+      "head": "PersonX takes a week-end trip",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3658212423324585,
+      "head": "PersonX takes a week-end trip",
+      "relation": "xAttr",
+      "tail": "sociable"
+    },
+    {
+      "score": 0.3653363585472107,
+      "head": "PersonX suggests the car ride",
+      "relation": "xIntent",
+      "tail": "to go on a trip"
+    }
+  ]
+}

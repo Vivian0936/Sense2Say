@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I'll take these leftover bones outside.\nS2: What are you doing with them?\nS1: I'm tossing them out for the dog.",
+  "central_words": [
+    "leftover_food",
+    "bone",
+    "dog"
+  ],
+  "final_edges": [
+    "bone ─[/r/Desires]→ to_find_the_remains_of_his_ancestor",
+    "bone ─[/r/HasProperty]→ curious",
+    "bone ─[/r/Desires]→ to_study_them",
+    "bone ─[/r/HasPrerequisite]→ to_have_a_fascination_with_old_bones",
+    "bone ─[/r/Desires]→ to_be_on_crutches",
+    "bone ─[/r/HasReaction]→ pain",
+    "bone ─[/r/Desires]→ to_go_to_the_hospital",
+    "bone ─[/r/LeadsTo]→ has_a_cast_on_his_arm",
+    "dog ─[/r/Desires]→ to_have_a_pet"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dialogue_id": "Carson couldn't bring all their things when they moved so Skylar packed up their things for them.",
+  "zero_hop_nodes": [
+    "carson"
+  ],
+  "nodes": [
+    "carson"
+  ],
+  "edges": []
+}

@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: I bought so much stuff from Walmart yesterday.\nS2: What did you all buy?\nS1: I was shopping with my friends and I suddenly realized my cart was getting too full.\nS2: Did you end up buying everything?\nS1: Yes, I took all my items to the counter and waited in line.",
+  "central_words": [
+    "Walmart",
+    "friend",
+    "shopping_cart",
+    "item",
+    "checkout_counter",
+    "checkout_line"
+  ],
+  "selected_inference_edges": [
+    "shopping_cart ─[/r/LeadsTo]→ gets_a_discount",
+    "shopping_cart ─[/r/HasReaction]→ satisfied",
+    "shopping_cart ─[/r/HasProperty]→ a_good_shopper"
+  ]
+}

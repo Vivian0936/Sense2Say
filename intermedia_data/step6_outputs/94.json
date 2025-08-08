@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I love to gossip.\nS2: That's fine as long you are not talking about me.\nS1: I wasn't talking about you but I had something that I wanted to tell Lee.\nS2: Something confidential?\nS1: I leaned towards Lee with a secret that we were not supposed to tell.",
+  "central_words": [
+    "fine",
+    "Lee",
+    "confidential_information",
+    "secret_information"
+  ],
+  "selected_inference_edges": [
+    "gossip ─[/r/HasReaction]→ excited",
+    "gossip ─[/r/HasReaction]→ curious",
+    "gossip ─[/r/HasReaction]→ interested"
+  ],
+  "hints": [
+    "Gossip often makes people feel excited.",
+    "Gossip often makes people feel curious.",
+    "Gossip often makes people feel interested."
+  ],
+  "response": "You seem to have quite the story—tell me more about it. Just remember, it's important to respect people's privacy. Is this something that could possibly hurt someone if it got out?"
+}

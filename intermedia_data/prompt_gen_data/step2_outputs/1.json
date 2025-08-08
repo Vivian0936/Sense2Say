@@ -1,0 +1,34 @@
+{
+  "dialogue_id": "example_01",
+  "original_nodes": [
+    "hungry"
+  ],
+  "refined_nodes": [
+    "hungry"
+  ],
+  "mapping": {
+    "hungry": "hungry"
+  },
+  "edges": [
+    {
+      "source": "have_lunch",
+      "target": "eat_food",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "hungry",
+      "target": "eat_food",
+      "label": "/r/MotivatedByGoal"
+    },
+    {
+      "source": "hungry",
+      "target": "have_lunch",
+      "label": "/r/MotivatedByGoal"
+    },
+    {
+      "source": "hungry",
+      "target": "person_wants_food_when",
+      "label": "/r/HasProperty"
+    }
+  ]
+}

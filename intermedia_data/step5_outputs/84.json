@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I'd like to run as class president.\nS2: That is a hard job. Are you sure you can handle it?\nS1: I'm sure I can. It will be good practice for my future.\nS2: What would you like to be after we graduate?\nS1: I would like to go into politics. I find this very interesting.",
+  "central_words": [
+    "class",
+    "presidency",
+    "difficulty",
+    "position",
+    "certainty",
+    "practice",
+    "future",
+    "politics",
+    "interest"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ content"
+  ]
+}

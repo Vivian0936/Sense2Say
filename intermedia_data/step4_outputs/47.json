@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: I feel really bad about something I did today\nS2: what did you do to feel bad?\nS1: I was being really mean to people at work, I just felt angry",
+  "central_words": [
+    "rude_behavior",
+    "occupation",
+    "angry_emotion"
+  ],
+  "final_edges": [
+    "angry_emotion ─[/r/LeadsTo]→ is_upset",
+    "angry_emotion ─[/r/LeadsTo]→ is_reprimanded_by_PersonY",
+    "angry_emotion ─[/r/HasProperty]→ aggressive",
+    "angry_emotion ─[/r/HasReaction]→ annoyed",
+    "angry_emotion ─[/r/HasReaction]→ angry",
+    "angry_emotion ─[/r/LeadsTo]→ becomes_more_aggressive",
+    "angry_emotion ─[/r/Desires]→ to_avoid_the_friend",
+    "angry_emotion ─[/r/HasProperty]→ aggressive",
+    "angry_emotion ─[/r/LeadsTo]→ is_very_upset",
+    "angry_emotion ─[/r/Desires]→ to_punish_someone",
+    "angry_emotion ─[/r/HasReaction]→ hurt",
+    "angry_emotion ─[/r/Desires]→ to_stay_calm",
+    "angry_emotion ─[/r/HasProperty]→ emotional",
+    "angry_emotion ─[/r/HasReaction]→ worried",
+    "angry_emotion ─[/r/HasReaction]→ angry"
+  ]
+}

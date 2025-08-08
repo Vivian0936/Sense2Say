@@ -1,0 +1,33 @@
+{
+  "dialogue_id": "Sydney was being mean to people, but she felt bad afterwards.",
+  "zero_hop_nodes": [
+    "mean",
+    "work",
+    "angry"
+  ],
+  "nodes": [
+    "computers",
+    "job",
+    "work",
+    "computer",
+    "angry",
+    "mean"
+  ],
+  "edges": [
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

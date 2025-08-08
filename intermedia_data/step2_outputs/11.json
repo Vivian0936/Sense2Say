@@ -1,0 +1,29 @@
+{
+  "dialogue_id": "Tiffany was moving to another apartment down the road. Robin came and helped.",
+  "original_nodes": [
+    "hand"
+  ],
+  "refined_nodes": [
+    "hand"
+  ],
+  "mapping": {
+    "hand": "hand"
+  },
+  "edges": [
+    {
+      "source": "hand",
+      "target": "fingers",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "arm",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "finger",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

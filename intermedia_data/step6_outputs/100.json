@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: Taylore has really beenstrictt on me when it comes to my studies.\nS2: I think he just wants to see you do well.\nS1: I understand. But sometimes it gets a little tiring.\nS2: How has your grades been?\nS1: My efficiency at school has increased.",
+  "central_words": [
+    "Taylore",
+    "study",
+    "tiring_study",
+    "grade",
+    "study_efficiency",
+    "school"
+  ],
+  "selected_inference_edges": [
+    "study ─[/r/HasProperty]→ intelligent",
+    "tiring_study ─[/r/LeadsTo]→ gets_tired",
+    "grade ─[/r/HasProperty]→ a_bad_student"
+  ],
+  "hints": [
+    "Study shows you're intelligent.",
+    "Tiring study can lead to gets tired.",
+    "Grade shows you're a bad student."
+  ],
+  "response": "It's great to see that your efficiency has improved, but I understand that the pressure can be exhausting. Maybe taking a break or working with a study group could help lighten the load for you; have you ever tried that before?"
+}

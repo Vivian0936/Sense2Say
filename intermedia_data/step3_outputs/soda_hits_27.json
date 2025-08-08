@@ -1,0 +1,67 @@
+{
+  "I hope my ball ends up being okay.": [
+    {
+      "score": 0.4051332473754883,
+      "head": "PersonX gets the ball out of bounds",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3797023296356201,
+      "head": "PersonX tries to return the ball",
+      "relation": "xIntent",
+      "tail": "to be fair"
+    },
+    {
+      "score": 0.3736341595649719,
+      "head": "PersonX returns the ball",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3736341595649719,
+      "head": "PersonX returns the ball",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.36718136072158813,
+      "head": "PersonX reaches for a ball",
+      "relation": "xNeed",
+      "tail": "to be in a position to reach for a ball.\n"
+    },
+    {
+      "score": 0.36133408546447754,
+      "head": "PersonX keeps getting hit by ball",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.35502809286117554,
+      "head": "PersonX gets hit by a ball",
+      "relation": "xWant",
+      "tail": "to go to the doctor"
+    },
+    {
+      "score": 0.35502809286117554,
+      "head": "PersonX gets hit by a ball",
+      "relation": "xReact",
+      "tail": "angry"
+    }
+  ],
+  "Why wouldn't it be okay?": [],
+  "Well my brothers had asked if they could play with it.": [
+    {
+      "score": 0.41390377283096313,
+      "head": "PersonX teaches her brother how to play a game",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.35327214002609253,
+      "head": "PersonX wishes he had a brother",
+      "relation": "xNeed",
+      "tail": "to think about having a brother"
+    }
+  ]
+}

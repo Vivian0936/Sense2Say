@@ -1,0 +1,61 @@
+{
+  "dialogue_id": "Taylor was trying to talk to her brother but the music was too loud. Taylor got louder as they raised their voice over the music.",
+  "zero_hop_nodes": [
+    "morning",
+    "brother",
+    "music"
+  ],
+  "nodes": [
+    "sibling",
+    "morning",
+    "early",
+    "brother",
+    "day",
+    "music",
+    "male",
+    "time",
+    "sister"
+  ],
+  "edges": [
+    {
+      "source": "sibling",
+      "target": "brother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sibling",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning",
+      "target": "day",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning",
+      "target": "early",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "male",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "day",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

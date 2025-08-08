@@ -1,0 +1,89 @@
+{
+  "dialogue_id": "Even though we were all still hungover, Lee got us to drink.",
+  "original_nodes": [
+    "mimosa",
+    "breakfast",
+    "sick",
+    "night",
+    "alcohol",
+    "hangover"
+  ],
+  "refined_nodes": [
+    "mimosa",
+    "breakfast",
+    "illness",
+    "night",
+    "alcoholic_beverage",
+    "hangover"
+  ],
+  "mapping": {
+    "mimosa": "mimosa",
+    "breakfast": "breakfast",
+    "sick": "illness",
+    "night": "night",
+    "alcohol": "alcoholic_beverage",
+    "hangover": "hangover"
+  },
+  "edges": [
+    {
+      "source": "alcoholic_beverage",
+      "target": "cloud_judgement",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "alcoholic_beverage",
+      "target": "wine",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "breakfast",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breakfast",
+      "target": "meal",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "breakfast",
+      "target": "first_meal_of_day",
+      "label": "/r/DefinedAs"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "evening",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hangover",
+      "target": "getting_drunk",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "hangover",
+      "target": "celebrating",
+      "label": "/r/Causes"
+    }
+  ]
+}

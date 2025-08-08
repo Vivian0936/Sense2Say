@@ -1,0 +1,296 @@
+{
+  "Noticed today my plant named Manny just produced its first bloom": [
+    {
+      "score": 0.4069456458091736,
+      "head": "PersonX bought a new plant",
+      "relation": "xIntent",
+      "tail": "to have a new pet"
+    },
+    {
+      "score": 0.3971874713897705,
+      "head": "PersonX knows the names of plants",
+      "relation": "xNeed",
+      "tail": "to learn the names of plants"
+    },
+    {
+      "score": 0.3645237684249878,
+      "head": "PersonX plants a rosebush",
+      "relation": "xIntent",
+      "tail": "to make a contribution to the environment"
+    },
+    {
+      "score": 0.3645237684249878,
+      "head": "PersonX plants a rosebush",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.3613952398300171,
+      "head": "PersonX discovers a new crop of flowers",
+      "relation": "xReact",
+      "tail": "amazed"
+    },
+    {
+      "score": 0.3613952398300171,
+      "head": "PersonX discovers a new crop of flowers",
+      "relation": "xWant",
+      "tail": "to plant them"
+    },
+    {
+      "score": 0.3533453345298767,
+      "head": "PersonX plants new roses",
+      "relation": "xIntent",
+      "tail": "to be nice to people"
+    },
+    {
+      "score": 0.3506360650062561,
+      "head": "PersonX leaves flowers",
+      "relation": "xReact",
+      "tail": "touched"
+    },
+    {
+      "score": 0.3506360650062561,
+      "head": "PersonX leaves flowers",
+      "relation": "xEffect",
+      "tail": "is thanked by Mary"
+    }
+  ],
+  "You have a plant named Manny?": [
+    {
+      "score": 0.5443438291549683,
+      "head": "PersonX knows the names of plants",
+      "relation": "xNeed",
+      "tail": "to learn the names of plants"
+    },
+    {
+      "score": 0.46726328134536743,
+      "head": "PersonX gives the plant to PersonY",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.4645134210586548,
+      "head": "PersonX gives a plant to PersonY",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.4625951647758484,
+      "head": "PersonX gives PersonY a plant",
+      "relation": "xEffect",
+      "tail": "is thanked by PersonY"
+    },
+    {
+      "score": 0.4625951647758484,
+      "head": "PersonX gives PersonY a plant",
+      "relation": "xReact",
+      "tail": "generous"
+    },
+    {
+      "score": 0.45451420545578003,
+      "head": "PersonX brings PersonY a plant",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.45400750637054443,
+      "head": "PersonX brings a plant to PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.43365055322647095,
+      "head": "PersonX gives PersonY a potted plant",
+      "relation": "xAttr",
+      "tail": "thoughtful"
+    },
+    {
+      "score": 0.43365055322647095,
+      "head": "PersonX gives PersonY a potted plant",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.4311181902885437,
+      "head": "PersonX plants a rosebush",
+      "relation": "xIntent",
+      "tail": "to make a contribution to the environment"
+    },
+    {
+      "score": 0.4311181902885437,
+      "head": "PersonX plants a rosebush",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.42040181159973145,
+      "head": "PersonX discovers rare combination of plants",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4204016327857971,
+      "head": "PersonX discovers rare combination of plants",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4196015000343323,
+      "head": "PersonX arranges some plants",
+      "relation": "xIntent",
+      "tail": "to make the house look nice"
+    },
+    {
+      "score": 0.4192526340484619,
+      "head": "PersonX breeds a plant",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4192526340484619,
+      "head": "PersonX breeds a plant",
+      "relation": "xIntent",
+      "tail": "to create a new plant"
+    },
+    {
+      "score": 0.4189276099205017,
+      "head": "PersonX buys PersonY a plant",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.41892755031585693,
+      "head": "PersonX buys PersonY a plant",
+      "relation": "xEffect",
+      "tail": "is thanked by PersonY"
+    },
+    {
+      "score": 0.4177156686782837,
+      "head": "PersonX bought a new plant",
+      "relation": "xIntent",
+      "tail": "to have a new pet"
+    },
+    {
+      "score": 0.4127131700515747,
+      "head": "PersonX plants PersonY's seed",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    }
+  ],
+  "Yes, I name all my plants": [
+    {
+      "score": 0.5833556652069092,
+      "head": "PersonX knows the names of plants",
+      "relation": "xNeed",
+      "tail": "to learn the names of plants"
+    },
+    {
+      "score": 0.3769569396972656,
+      "head": "PersonX arranges some plants",
+      "relation": "xIntent",
+      "tail": "to make the house look nice"
+    },
+    {
+      "score": 0.37201106548309326,
+      "head": "PersonX knows the names of all the planets",
+      "relation": "xEffect",
+      "tail": "is smart"
+    },
+    {
+      "score": 0.37201106548309326,
+      "head": "PersonX knows the names of all the planets",
+      "relation": "xNeed",
+      "tail": "to learn the names of all the planets"
+    },
+    {
+      "score": 0.36538660526275635,
+      "head": "PersonX discovers rare combination of plants",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3653864860534668,
+      "head": "PersonX discovers rare combination of plants",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.35771608352661133,
+      "head": "PersonX plants an herb garden",
+      "relation": "xEffect",
+      "tail": "gets better at gardening"
+    },
+    {
+      "score": 0.35771602392196655,
+      "head": "PersonX plants an herb garden",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.35771602392196655,
+      "head": "PersonX plants an herb garden",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.3566458821296692,
+      "head": "PersonX plants in the garden",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.35579586029052734,
+      "head": "PersonX plants a tomato plant",
+      "relation": "xAttr",
+      "tail": "resourceful"
+    },
+    {
+      "score": 0.35398757457733154,
+      "head": "PersonX gives a plant to PersonY",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.35083454847335815,
+      "head": "PersonX takes care of the plants",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.35083454847335815,
+      "head": "PersonX takes care of the plants",
+      "relation": "xNeed",
+      "tail": "to water the plants"
+    },
+    {
+      "score": 0.35075193643569946,
+      "head": "PersonX brings a plant to PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.35047274827957153,
+      "head": "PersonX gives PersonY a plant",
+      "relation": "xReact",
+      "tail": "generous"
+    },
+    {
+      "score": 0.35047274827957153,
+      "head": "PersonX gives PersonY a plant",
+      "relation": "xEffect",
+      "tail": "is thanked by PersonY"
+    },
+    {
+      "score": 0.35027313232421875,
+      "head": "PersonX breeds a plant",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.35027313232421875,
+      "head": "PersonX breeds a plant",
+      "relation": "xIntent",
+      "tail": "to create a new plant"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "dialogue_id": "example_03",
+  "original_nodes": [
+    "nature",
+    "work",
+    "busy",
+    "new"
+  ],
+  "refined_nodes": [
+  "nature",
+  "work",
+  "busy",
+  "new_thing"
+  ],
+  "mapping": {
+    "nature": "natural_environment",
+    "work": "occupation",
+    "busy": "occupied_state",
+    "new": "novelty"
+  },
+  "edges": [
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nature",
+      "target": "find_outside",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "nature",
+      "target": "outdoors",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nature",
+      "target": "cat",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

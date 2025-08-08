@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I can't believe we've reached our goal at the shelter! We're going to be able to build a larger shelter.\nS2: Are you serious? We need to find a way to raise some money\nS1: I know, and there are so many unwanted cats around. I hope this gives them a chance to find a home.",
+  "central_words": [
+    "goal",
+    "shelter",
+    "capable",
+    "large_shelter",
+    "money",
+    "unwanted_cat",
+    "cat",
+    "opportunity",
+    "home"
+  ],
+  "selected_inference_edges": [
+    "shelter ─[/r/LeadsTo]→ and_PersonY_are_successful",
+    "shelter ─[/r/HasReaction]→ motivated",
+    "shelter ─[/r/HasReaction]→ relieved"
+  ]
+}

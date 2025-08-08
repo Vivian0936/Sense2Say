@@ -1,0 +1,31 @@
+{
+  "dialogue_context": "S1: It's time for me to go to work this morning, but my car is surrounded with snow. It snowed all night.",
+  "central_words": [
+    "work",
+    "morning",
+    "car",
+    "snow",
+    "night"
+  ],
+  "final_edges": [
+    "snow ─[/r/HasReaction]→ happy",
+    "snow ─[/r/LeadsTo]→ gets_snow",
+    "snow ─[/r/HasProperty]→ smart",
+    "snow ─[/r/HasReaction]→ scared",
+    "snow ─[/r/HasReaction]→ frustrated",
+    "snow ─[/r/HasReaction]→ afraid",
+    "snow ─[/r/HasReaction]→ nostalgic",
+    "snow ─[/r/Desires]→ to_be_warm",
+    "snow ─[/r/Desires]→ to_be_responsible",
+    "snow ─[/r/HasProperty]→ clever",
+    "snow ─[/r/HasReaction]→ anxious",
+    "snow ─[/r/LeadsTo]→ is_injured",
+    "snow ─[/r/HasPrerequisite]→ to_be_able_to_walk_in_the_snow",
+    "snow ─[/r/HasReaction]→ comfortable",
+    "snow ─[/r/LeadsTo]→ is_cold",
+    "snow ─[/r/Desires]→ to_enjoy_the_snow",
+    "snow ─[/r/LeadsTo]→ is_a_skier",
+    "snow ─[/r/HasReaction]→ excited",
+    "snow ─[/r/Desires]→ to_share_the_surprise"
+  ]
+}

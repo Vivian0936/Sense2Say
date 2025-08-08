@@ -1,0 +1,194 @@
+{
+  "dialogue_id": "Addison was planning a surprise party for their mother. Addison gathered eggs, milk, flour, sugar, vanilla, and frosting then begin baking.",
+  "original_nodes": [
+    "cake",
+    "surprise",
+    "party",
+    "mom",
+    "fun",
+    "egg",
+    "milk",
+    "flour",
+    "sugar",
+    "vanilla",
+    "frosting"
+  ],
+  "refined_nodes": [
+    "cake",
+    "surprise",
+    "party",
+    "mother",
+    "fun",
+    "egg",
+    "milk",
+    "flour",
+    "sugar",
+    "vanilla_extract",
+    "frosting"
+  ],
+  "mapping": {
+    "cake": "cake",
+    "surprise": "surprise",
+    "party": "party",
+    "mom": "mother",
+    "fun": "fun",
+    "egg": "egg",
+    "milk": "milk",
+    "flour": "flour",
+    "sugar": "sugar",
+    "vanilla": "vanilla_extract",
+    "frosting": "frosting"
+  },
+  "edges": [
+    {
+      "source": "flour",
+      "target": "bread",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "flour",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "flour",
+      "target": "pantry",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "milk",
+      "target": "cow",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "milk",
+      "target": "white",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shock",
+      "target": "surprise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "playing",
+      "target": "fun",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "chicken",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "oval",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sugar",
+      "target": "sweet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sugar",
+      "target": "white",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sugar",
+      "target": "sweetener",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "frosting",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "gathering",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mother",
+      "target": "mother_baby",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "mother",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mother",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "food",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "surprise",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "surprise",
+      "target": "opening_gift",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "opening_gift",
+      "target": "surprise",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "sweet",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dessert",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fun",
+      "target": "sex",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "fun",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bread",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "birthday",
+      "target": "cake",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "dialogue_id": "Kaia had never been fishing before, so Remy baited Kai's hook.",
+  "zero_hop_nodes": [
+    "hook",
+    "fishing",
+    "hard",
+    "easy"
+  ],
+  "nodes": [
+    "hook_up",
+    "catching_fish",
+    "end_of_line",
+    "bait_hook",
+    "boat",
+    "hook",
+    "catch_fish",
+    "easy",
+    "hard",
+    "fishing"
+  ],
+  "edges": [
+    {
+      "source": "catching_fish",
+      "target": "fishing",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "end_of_line",
+      "target": "hook",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bait_hook",
+      "target": "fishing",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "hook",
+      "target": "catch_fish",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "hook",
+      "target": "hook_up",
+      "label": "/r/DerivedFrom"
+    },
+    {
+      "source": "catch_fish",
+      "target": "fishing",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "fishing",
+      "target": "boat",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

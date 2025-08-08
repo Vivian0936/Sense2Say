@@ -1,0 +1,74 @@
+{
+  "dialogue_id": "Carson had been searching for employment since graduation. They recently began a new job.",
+  "zero_hop_nodes": [
+    "job",
+    "thankful",
+    "school",
+    "finding",
+    "work",
+    "easy"
+  ],
+  "nodes": [
+    "human",
+    "computers",
+    "thankful",
+    "job",
+    "school",
+    "servant",
+    "discover",
+    "work",
+    "finding",
+    "children",
+    "class",
+    "computer",
+    "easy",
+    "interview"
+  ],
+  "edges": [
+    {
+      "source": "human",
+      "target": "school",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "interview",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "children",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "discover",
+      "target": "finding",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

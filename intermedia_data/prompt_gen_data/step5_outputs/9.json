@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I got into a fight with my best friend and I'm feeling really down.\nS2: Oh, I'm sorry to hear that. What happened?\nS1: We were arguing about something and it just got out of hand. We said some really hurtful things to each other and now I don't even know if we can fix things.",
+  "central_words": [
+    "fight",
+    "friend",
+    "sorry",
+    "hand",
+    "hurtful_comment"
+  ],
+  "selected_inference_edges": [
+    "fight ─[/r/HasReaction]→ irritated",
+    "fight ─[/r/HasReaction]→ ashamed",
+    "alcohol ─[/r/Causes]→ loss_of_inhibition"
+  ]
+}

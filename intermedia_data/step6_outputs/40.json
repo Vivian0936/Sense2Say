@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I bought Bailey's kids a toy.\nS2: That's so nice of you.\nS1: Yeah, I did it because I wanted them to be happy and entertained.",
+  "central_words": [
+    "Bailey",
+    "child",
+    "toy",
+    "happiness"
+  ],
+  "selected_inference_edges": [
+    "toy ─[/r/HasProperty]→ fun",
+    "toy ─[/r/HasReaction]→ happy",
+    "toy ─[/r/HasReaction]→ pleased"
+  ],
+  "hints": [
+    "Toy shows you're fun.",
+    "Toy often makes people feel happy.",
+    "Toy often makes people feel pleased."
+  ],
+  "response": "That's a wonderful thing you did for the kids. It's always great to see someone brighten someone else's day like that! Have you thought about getting a toy for yourself too as a reward for being so kind?"
+}

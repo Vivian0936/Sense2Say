@@ -1,0 +1,40 @@
+{
+  "dialogue_id": "Skylar was a friend of Riley. Riley was moving to a different state.",
+  "original_nodes": [
+    "riley",
+    "friend",
+    "sure"
+  ],
+  "refined_nodes": [
+    "riley",
+    "friend",
+    "agreement"
+  ],
+  "mapping": {
+    "riley": "riley",
+    "friend": "friend",
+    "sure": "agreement"
+  },
+  "edges": [
+    {
+      "source": "companionship",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "companionship",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

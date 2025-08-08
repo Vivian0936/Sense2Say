@@ -1,0 +1,425 @@
+{
+  "It was so wonderful to see Aubrey driving by!": [
+    {
+      "score": 0.3958193063735962,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "compliments PersonY"
+    },
+    {
+      "score": 0.39581918716430664,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "is impressed by PersonY's driving"
+    },
+    {
+      "score": 0.39581918716430664,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xAttr",
+      "tail": "perceptive"
+    },
+    {
+      "score": 0.39581918716430664,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.39581918716430664,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "gives PersonY a ride"
+    },
+    {
+      "score": 0.3926588296890259,
+      "head": "PersonX watched her drive away",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3839748501777649,
+      "head": "PersonX, while driving, remembers a song",
+      "relation": "xEffect",
+      "tail": "hums the song"
+    },
+    {
+      "score": 0.36386990547180176,
+      "head": "PersonX \"on the road\" with PersonY",
+      "relation": "xIntent",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.3569642901420593,
+      "head": "PersonX sees PersonY driving by",
+      "relation": "xEffect",
+      "tail": "is happy to see PersonY"
+    }
+  ],
+  "Why is that?": [],
+  "My car broke down and I had to pull over to the side of the road.": [
+    {
+      "score": 0.44224095344543457,
+      "head": "PersonX had a road accident",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.42701613903045654,
+      "head": "PersonX pulls over on the side of the road",
+      "relation": "xIntent",
+      "tail": "to rest"
+    },
+    {
+      "score": 0.42317360639572144,
+      "head": "PersonX pulls over to the side of the road",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.4058809280395508,
+      "head": "PersonX pulled PersonY out of the car",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.40396612882614136,
+      "head": "PersonX had a car accident",
+      "relation": "xEffect",
+      "tail": "is injured"
+    },
+    {
+      "score": 0.40396612882614136,
+      "head": "PersonX had a car accident",
+      "relation": "xWant",
+      "tail": "to be safe"
+    },
+    {
+      "score": 0.3996337056159973,
+      "head": "PersonX's car pulls over",
+      "relation": "xIntent",
+      "tail": "to take a break"
+    },
+    {
+      "score": 0.3996337056159973,
+      "head": "PersonX's car pulls over",
+      "relation": "xWant",
+      "tail": "to call a tow truck"
+    },
+    {
+      "score": 0.38729119300842285,
+      "head": "PersonX experiences a car accident",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.38297998905181885,
+      "head": "PersonX drives past a bad accident",
+      "relation": "xReact",
+      "tail": "distressed"
+    },
+    {
+      "score": 0.38157224655151367,
+      "head": "PersonX falls from the car",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.378290057182312,
+      "head": "PersonX was run over by a car",
+      "relation": "xEffect",
+      "tail": "dies"
+    },
+    {
+      "score": 0.37449419498443604,
+      "head": "PersonX hurt in an accident",
+      "relation": "xEffect",
+      "tail": "has a scar"
+    },
+    {
+      "score": 0.37390774488449097,
+      "head": "PersonX accidentally hits a parked car",
+      "relation": "xWant",
+      "tail": "to fix the car"
+    },
+    {
+      "score": 0.3689829111099243,
+      "head": "PersonX breaks down after crossing the road",
+      "relation": "xAttr",
+      "tail": "fragile"
+    },
+    {
+      "score": 0.3689829111099243,
+      "head": "PersonX breaks down after crossing the road",
+      "relation": "xWant",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.36868393421173096,
+      "head": "PersonX saw his car broken",
+      "relation": "xEffect",
+      "tail": "bought a new car"
+    },
+    {
+      "score": 0.36624813079833984,
+      "head": "PersonX backs into a parked car",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.36624813079833984,
+      "head": "PersonX backs into a parked car",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.3632049560546875,
+      "head": "PersonX got hit by car",
+      "relation": "xReact",
+      "tail": "angry"
+    }
+  ],
+  "And Aubrey was driving by and spotted you?": [
+    {
+      "score": 0.41500377655029297,
+      "head": "PersonX saw PersonY driving",
+      "relation": "xWant",
+      "tail": "to confront PersonY"
+    },
+    {
+      "score": 0.40522581338882446,
+      "head": "PersonX watched her drive away",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.40375447273254395,
+      "head": "PersonX and PersonY drive around in the car",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.39544641971588135,
+      "head": "PersonX sees PersonY driving by",
+      "relation": "xEffect",
+      "tail": "is happy to see PersonY"
+    },
+    {
+      "score": 0.3936085104942322,
+      "head": "PersonX went on a driving trip",
+      "relation": "xWant",
+      "tail": "to go on a vacation"
+    },
+    {
+      "score": 0.3936085104942322,
+      "head": "PersonX went on a driving trip",
+      "relation": "xEffect",
+      "tail": "got lost"
+    },
+    {
+      "score": 0.39345258474349976,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "compliments PersonY"
+    },
+    {
+      "score": 0.3934524655342102,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "gives PersonY a ride"
+    },
+    {
+      "score": 0.3934524655342102,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xEffect",
+      "tail": "is impressed by PersonY's driving"
+    },
+    {
+      "score": 0.3934524655342102,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xAttr",
+      "tail": "perceptive"
+    },
+    {
+      "score": 0.3934524655342102,
+      "head": "PersonX notices PersonY's good driving",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.39213550090789795,
+      "head": "PersonX notices something while driving",
+      "relation": "xReact",
+      "tail": "amazed"
+    },
+    {
+      "score": 0.38315093517303467,
+      "head": "PersonX and PersonY meet in the car park",
+      "relation": "xIntent",
+      "tail": "to be close to PersonY"
+    },
+    {
+      "score": 0.38305020332336426,
+      "head": "PersonX is driving and notices a police car behind him",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.37509340047836304,
+      "head": "PersonX looks after his car",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.37418293952941895,
+      "head": "PersonX sees PersonY get into a car",
+      "relation": "xEffect",
+      "tail": "is angry"
+    },
+    {
+      "score": 0.3700776696205139,
+      "head": "PersonX notices the car",
+      "relation": "xEffect",
+      "tail": "is impressed by the car"
+    },
+    {
+      "score": 0.3632461428642273,
+      "head": "PersonX meets PersonY in PersonX's car",
+      "relation": "xIntent",
+      "tail": "to spend time with PersonY"
+    },
+    {
+      "score": 0.3623771667480469,
+      "head": "PersonX and PersonY drove to the airport",
+      "relation": "xIntent",
+      "tail": "to be able to drive"
+    },
+    {
+      "score": 0.3601168990135193,
+      "head": "PersonX was driving carelessly",
+      "relation": "xAttr",
+      "tail": "careless"
+    }
+  ],
+  "That’s correct. She called an emergency number and drove me home.": [
+    {
+      "score": 0.4818626642227173,
+      "head": "PersonX calls 911 for emergency help",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.44923317432403564,
+      "head": "PersonX has to go to the emergency room",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.44923317432403564,
+      "head": "PersonX has to go to the emergency room",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.44923317432403564,
+      "head": "PersonX has to go to the emergency room",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4487316608428955,
+      "head": "PersonX calls 911 for help",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.44228047132492065,
+      "head": "PersonX goes to the emergency room",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.44228047132492065,
+      "head": "PersonX goes to the emergency room",
+      "relation": "xEffect",
+      "tail": "is treated for a cut"
+    },
+    {
+      "score": 0.4419463872909546,
+      "head": "PersonX watched her drive away",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.44138193130493164,
+      "head": "PersonX calls the emergency services",
+      "relation": "xWant",
+      "tail": "to see a doctor"
+    },
+    {
+      "score": 0.44138187170028687,
+      "head": "PersonX calls the emergency services",
+      "relation": "xIntent",
+      "tail": "to help someone"
+    },
+    {
+      "score": 0.43764638900756836,
+      "head": "PersonX drives PersonY to the emergency room",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.4364500641822815,
+      "head": "PersonX asks PersonY to return her call",
+      "relation": "xIntent",
+      "tail": "to be in touch with PersonY"
+    },
+    {
+      "score": 0.4364500045776367,
+      "head": "PersonX asks PersonY to return her call",
+      "relation": "xIntent",
+      "tail": "to speak to PersonY"
+    },
+    {
+      "score": 0.4322890043258667,
+      "head": "PersonX went to the police",
+      "relation": "xIntent",
+      "tail": "to be taken seriously"
+    },
+    {
+      "score": 0.4322890043258667,
+      "head": "PersonX went to the police",
+      "relation": "xReact",
+      "tail": "brave"
+    },
+    {
+      "score": 0.43195492029190063,
+      "head": "PersonX drives to her sister's house",
+      "relation": "xAttr",
+      "tail": "independent"
+    },
+    {
+      "score": 0.4253838062286377,
+      "head": "PersonX takes PersonY to the emergency room",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.4253838062286377,
+      "head": "PersonX takes PersonY to the emergency room",
+      "relation": "xAttr",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.42460179328918457,
+      "head": "PersonX went on a driving trip",
+      "relation": "xWant",
+      "tail": "to go on a vacation"
+    },
+    {
+      "score": 0.424601674079895,
+      "head": "PersonX went on a driving trip",
+      "relation": "xEffect",
+      "tail": "got lost"
+    }
+  ]
+}

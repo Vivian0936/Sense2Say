@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: It's time for me to go to work this morning, but my car is surrounded with snow. It snowed all night.",
+  "central_words": [
+    "work",
+    "morning",
+    "car",
+    "snow",
+    "night"
+  ],
+  "selected_inference_edges": [
+    "snow ─[/r/HasReaction]→ happy",
+    "snow ─[/r/LeadsTo]→ gets_snow",
+    "snow ─[/r/HasProperty]→ smart"
+  ]
+}

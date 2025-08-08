@@ -1,0 +1,69 @@
+{
+  "dialogue_id": "Alex always left work early, and was eventually fired for it.",
+  "zero_hop_nodes": [
+    "beach",
+    "work",
+    "company"
+  ],
+  "nodes": [
+    "beach",
+    "coast",
+    "computers",
+    "job",
+    "driftwood",
+    "business",
+    "toyota",
+    "work",
+    "sand",
+    "computer",
+    "corporation",
+    "company"
+  ],
+  "edges": [
+    {
+      "source": "beach",
+      "target": "sand",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "beach",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "beach",
+      "target": "driftwood",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "business",
+      "target": "company",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "toyota",
+      "target": "company",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "corporation",
+      "target": "company",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

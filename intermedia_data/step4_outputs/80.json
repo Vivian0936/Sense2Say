@@ -1,0 +1,24 @@
+{
+  "dialogue_context": "S1: Hi, I would like to apply for a job.\nS2: Great, we are actually hiring for a dishwasher position right now. It is yours if you want it.\nS1: That would be great! When do I start?\nS2: Tomorrow at noon!\nS1: Excellent, I will be here. What is the pay?",
+  "central_words": [
+    "job",
+    "dishwasher_position",
+    "position",
+    "time",
+    "excellent_pay",
+    "salary"
+  ],
+  "final_edges": [
+    "job ─[/r/HasReaction]→ anxious",
+    "job ─[/r/HasReaction]→ hopeful",
+    "dishwasher_position ─[/r/Desires]→ to_make_her_house_cleaner",
+    "dishwasher_position ─[/r/Desires]→ to_clean_the_dishes",
+    "dishwasher_position ─[/r/Desires]→ to_be_efficient",
+    "dishwasher_position ─[/r/Desires]→ to_help_out",
+    "dishwasher_position ─[/r/Desires]→ to_keep_the_house_clean",
+    "dishwasher_position ─[/r/HasProperty]→ responsible",
+    "dishwasher_position ─[/r/Desires]→ to_help_his_family",
+    "salary ─[/r/Desires]→ to_be_able_to_pay_for_his_future",
+    "excellent_pay ─[/r/Desires]→ to_make_money"
+  ]
+}

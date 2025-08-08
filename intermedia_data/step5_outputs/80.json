@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: Hi, I would like to apply for a job.\nS2: Great, we are actually hiring for a dishwasher position right now. It is yours if you want it.\nS1: That would be great! When do I start?\nS2: Tomorrow at noon!\nS1: Excellent, I will be here. What is the pay?",
+  "central_words": [
+    "job",
+    "dishwasher_position",
+    "position",
+    "time",
+    "excellent_pay",
+    "salary"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ broken",
+    "car ─[/r/HasReaction]→ damaged",
+    "car ─[/r/HasReaction]→ needs_repair"
+  ]
+}

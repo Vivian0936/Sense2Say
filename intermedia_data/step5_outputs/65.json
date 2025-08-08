@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I've really been trying to eat eggs lately for breakfast.\nS2: How do you like to eat them?\nS1: On top of bread preferably.\nS2: Do you toast the bread or just leave it soft?\nS1: I like to toast the bread so it's nice and crispy.",
+  "central_words": [
+    "egg",
+    "breakfast",
+    "bread",
+    "soft_texture",
+    "crispy_texture"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ jittery",
+    "coffee ─[/r/HasReaction]→ happy"
+  ]
+}

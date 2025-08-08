@@ -1,0 +1,368 @@
+{
+  "I had to kick Jan out of my house last night.": [
+    {
+      "score": 0.5157331228256226,
+      "head": "PersonX got kicked out of the house",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.5008015632629395,
+      "head": "PersonX was kicked out of the house",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.48210591077804565,
+      "head": "PersonX is kicked out of the house",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4596010446548462,
+      "head": "PersonX gets kicked out of his home",
+      "relation": "xReact",
+      "tail": "alone"
+    },
+    {
+      "score": 0.4596010446548462,
+      "head": "PersonX gets kicked out of his home",
+      "relation": "xWant",
+      "tail": "to get a new home"
+    },
+    {
+      "score": 0.458623468875885,
+      "head": "PersonX gets kicked out of home",
+      "relation": "xEffect",
+      "tail": "is homeless"
+    },
+    {
+      "score": 0.4263864755630493,
+      "head": "PersonX runs into Jan",
+      "relation": "xWant",
+      "tail": "to talk to Jan"
+    },
+    {
+      "score": 0.4263864755630493,
+      "head": "PersonX runs into Jan",
+      "relation": "xWant",
+      "tail": "to see Jan again"
+    },
+    {
+      "score": 0.4218286871910095,
+      "head": "PersonX gets kicked out of PersonY's house",
+      "relation": "xReact",
+      "tail": "rejected"
+    },
+    {
+      "score": 0.4184163808822632,
+      "head": "PersonX left the house",
+      "relation": "xIntent",
+      "tail": "to see the world"
+    },
+    {
+      "score": 0.41453903913497925,
+      "head": "PersonX got kicked out of school",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4090139865875244,
+      "head": "PersonX had never left the house",
+      "relation": "xIntent",
+      "tail": "to stay home"
+    },
+    {
+      "score": 0.39746391773223877,
+      "head": "PersonX refuses to leave the house",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.3943243622779846,
+      "head": "PersonX refuses to come out of the house",
+      "relation": "xEffect",
+      "tail": "has to stay in the house"
+    },
+    {
+      "score": 0.39243900775909424,
+      "head": "PersonX was kicked out of the school",
+      "relation": "xAttr",
+      "tail": "mean"
+    },
+    {
+      "score": 0.39007794857025146,
+      "head": "PersonX gets kicked out of her apartment",
+      "relation": "xReact",
+      "tail": "scared"
+    },
+    {
+      "score": 0.3825962543487549,
+      "head": "PersonX gets thrown out of the house",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.38190019130706787,
+      "head": "PersonX goes out of the house",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.37977170944213867,
+      "head": "PersonX finally leaves his house",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.379100501537323,
+      "head": "PersonX went away on holidays",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    }
+  ],
+  "What got you so mad that you kicked her out of the house?": [
+    {
+      "score": 0.5120058655738831,
+      "head": "PersonX got kicked out of the house",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.5084035396575928,
+      "head": "PersonX made my wife angry",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.49753332138061523,
+      "head": "PersonX gets kicked out of her apartment",
+      "relation": "xReact",
+      "tail": "scared"
+    },
+    {
+      "score": 0.487743079662323,
+      "head": "PersonX was kicked out of the house",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.4614499807357788,
+      "head": "PersonX is kicked out of the house",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.42205703258514404,
+      "head": "PersonX lets go of her anger",
+      "relation": "xEffect",
+      "tail": "is less angry"
+    },
+    {
+      "score": 0.42205703258514404,
+      "head": "PersonX lets go of her anger",
+      "relation": "xWant",
+      "tail": "to forgive"
+    },
+    {
+      "score": 0.4218361973762512,
+      "head": "PersonX gets kicked out of his home",
+      "relation": "xWant",
+      "tail": "to get a new home"
+    },
+    {
+      "score": 0.4218361973762512,
+      "head": "PersonX gets kicked out of his home",
+      "relation": "xReact",
+      "tail": "alone"
+    },
+    {
+      "score": 0.4209054708480835,
+      "head": "PersonX lost her temper with PersonY",
+      "relation": "xAttr",
+      "tail": "mean"
+    },
+    {
+      "score": 0.41844016313552856,
+      "head": "PersonX gets kicked out of PersonY's house",
+      "relation": "xReact",
+      "tail": "rejected"
+    },
+    {
+      "score": 0.41745054721832275,
+      "head": "PersonX gets over her anger",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.417450487613678,
+      "head": "PersonX gets over her anger",
+      "relation": "xNeed",
+      "tail": "to have calmed down"
+    },
+    {
+      "score": 0.4120151400566101,
+      "head": "PersonX shows her anger",
+      "relation": "xIntent",
+      "tail": "to show her anger"
+    },
+    {
+      "score": 0.4120151400566101,
+      "head": "PersonX shows her anger",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.41200947761535645,
+      "head": "PersonX gets kicked out of home",
+      "relation": "xEffect",
+      "tail": "is homeless"
+    },
+    {
+      "score": 0.40617573261260986,
+      "head": "PersonX burned up her house",
+      "relation": "xWant",
+      "tail": "to rebuild"
+    },
+    {
+      "score": 0.4048490524291992,
+      "head": "PersonX is locked out of her house",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.40443187952041626,
+      "head": "PersonX is unable to control her anger",
+      "relation": "xAttr",
+      "tail": "moody"
+    },
+    {
+      "score": 0.40443187952041626,
+      "head": "PersonX is unable to control her anger",
+      "relation": "xEffect",
+      "tail": "loses her temper"
+    }
+  ],
+  "She kept bugging the dog and bothering him.": [
+    {
+      "score": 0.5314972400665283,
+      "head": "PersonX tells her dog to attack PersonY",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.4758080244064331,
+      "head": "PersonX accidentally hits the neighbour's dog",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.47580790519714355,
+      "head": "PersonX accidentally hits the neighbour's dog",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.46343886852264404,
+      "head": "PersonX talks with PersonY about her dog",
+      "relation": "xIntent",
+      "tail": "to spend time with PersonY"
+    },
+    {
+      "score": 0.4576026201248169,
+      "head": "PersonX runs her dog over",
+      "relation": "xAttr",
+      "tail": "a bad driver"
+    },
+    {
+      "score": 0.4564710855484009,
+      "head": "PersonX's dog goes crazy",
+      "relation": "xWant",
+      "tail": "to get a new dog"
+    },
+    {
+      "score": 0.4564710855484009,
+      "head": "PersonX's dog goes crazy",
+      "relation": "xEffect",
+      "tail": "'s dog gets tranquilized"
+    },
+    {
+      "score": 0.45576030015945435,
+      "head": "PersonX puts her dog in the kennel",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.45576030015945435,
+      "head": "PersonX puts her dog in the kennel",
+      "relation": "xIntent",
+      "tail": "to keep her dog safe"
+    },
+    {
+      "score": 0.45417630672454834,
+      "head": "PersonX's dog makes a mess",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.4416961073875427,
+      "head": "PersonX brought dog to a friend's house",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.43554455041885376,
+      "head": "PersonX snuggles with her dog",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.43554455041885376,
+      "head": "PersonX snuggles with her dog",
+      "relation": "xEffect",
+      "tail": "feels better"
+    },
+    {
+      "score": 0.43492722511291504,
+      "head": "PersonX bites the dog",
+      "relation": "xWant",
+      "tail": "to stop biting the dog"
+    },
+    {
+      "score": 0.4331102967262268,
+      "head": "PersonX accidentally runs over a dog",
+      "relation": "xReact",
+      "tail": "sorry"
+    },
+    {
+      "score": 0.429302453994751,
+      "head": "PersonX bites a dog",
+      "relation": "xAttr",
+      "tail": "mean"
+    },
+    {
+      "score": 0.4277917146682739,
+      "head": "PersonX accuses PersonY of acting like a dog",
+      "relation": "xIntent",
+      "tail": "to teach PersonY a lesson"
+    },
+    {
+      "score": 0.42534732818603516,
+      "head": "PersonX tells PersonY about her lost dog",
+      "relation": "xAttr",
+      "tail": "sympathetic"
+    },
+    {
+      "score": 0.42534732818603516,
+      "head": "PersonX tells PersonY about her lost dog",
+      "relation": "xEffect",
+      "tail": "is comforted by PersonY"
+    },
+    {
+      "score": 0.42374056577682495,
+      "head": "PersonX cries over the death of her dog",
+      "relation": "xAttr",
+      "tail": "sad"
+    }
+  ]
+}

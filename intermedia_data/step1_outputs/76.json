@@ -1,0 +1,114 @@
+{
+  "dialogue_id": "After several days of arguing with the boss, Bailey finally was exhausted. Bailey let it be.",
+  "zero_hop_nodes": [
+    "work",
+    "boss",
+    "subjective",
+    "wise",
+    "breath",
+    "job",
+    "line",
+    "worth",
+    "exhausted",
+    "boring",
+    "mediocre"
+  ],
+  "nodes": [
+    "job",
+    "page_employee",
+    "servant",
+    "wise",
+    "straight",
+    "work",
+    "computer",
+    "captain",
+    "breath",
+    "boss",
+    "computers",
+    "air",
+    "worth",
+    "interview",
+    "talk_to",
+    "coast",
+    "mediocre",
+    "live",
+    "chief",
+    "exhausted",
+    "verse",
+    "line",
+    "subjective",
+    "boring"
+  ],
+  "edges": [
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "interview",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "page_employee",
+      "target": "boss",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "straight",
+      "target": "line",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computers",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "breath",
+      "target": "talk_to",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "breath",
+      "target": "live",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "breath",
+      "target": "air",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boss",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boss",
+      "target": "captain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "verse",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

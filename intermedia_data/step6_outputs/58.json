@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I tried to start a fire in the pit last night .\nS2: Was it nice? You have such a great backyard.\nS1: Yeah. So warm on a cold night.",
+  "central_words": [
+    "fire",
+    "fire_pit",
+    "night",
+    "backyard",
+    "warmth",
+    "coldness"
+  ],
+  "selected_inference_edges": [
+    "fire ─[/r/HasReaction]→ helpless",
+    "fire ─[/r/LeadsTo]→ gets_scolded_by_his_mother",
+    "fire ─[/r/LeadsTo]→ is_punished"
+  ],
+  "hints": [
+    "Fire often makes people feel helpless.",
+    "Fire can lead to gets scolded by his mother.",
+    "Fire can lead to is punished."
+  ],
+  "response": "That sounds nice, but I hope it didn't cause any issues. Have you ever tried using the fire starter logs to make it easier?\n\n---\n\nReference:\nhttps://www.reddit.com/r/Chatbot/comments/v9802x/im_working_on_a_project_that_aims_to_help_people/\nhttps://www.reddit.com/r/Chatbot/comments/v9802x/im_working_on_a_project_that_aims_to_help_people/\nhttps://www.reddit.com/r/Chatbot/comments/v9802x/im_working_on_a_project_that_aims_to_help_people/\nhttps://www.reddit.com/r/Chatbot/comments/v9802x/im_working_on_a_project_that_aims_to_help_people/\nhttps://www.reddit.com/r/Chatbot/comments/v9802x/im_working_on_a_project_that_aims_to_help_people"
+}

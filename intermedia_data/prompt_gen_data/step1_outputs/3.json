@@ -1,0 +1,53 @@
+{
+  "dialogue_id": "example_03",
+  "zero_hop_nodes": [
+    "nature",
+    "work",
+    "busy",
+    "new"
+  ],
+  "nodes": [
+    "job",
+    "nature",
+    "cat",
+    "new",
+    "busy",
+    "find_outside",
+    "computers",
+    "outdoors",
+    "work",
+    "computer"
+  ],
+  "edges": [
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nature",
+      "target": "find_outside",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "nature",
+      "target": "outdoors",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nature",
+      "target": "cat",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

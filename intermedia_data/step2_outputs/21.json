@@ -1,0 +1,97 @@
+{
+  "dialogue_id": "Aubrey and Ted was on a fishing trip when a shark hit the boat and Aubrey fell out of it.",
+  "original_nodes": [
+    "god",
+    "boat",
+    "trip",
+    "sea",
+    "sick",
+    "shark",
+    "aubrey"
+  ],
+  "refined_nodes": [
+    "deity",
+    "boat",
+    "journey",
+    "ocean",
+    "illness",
+    "shark",
+    "Aubrey"
+  ],
+  "mapping": {
+    "god": "deity",
+    "boat": "boat",
+    "trip": "journey",
+    "sea": "ocean",
+    "sick": "illness",
+    "shark": "shark",
+    "aubrey": "Aubrey"
+  },
+  "edges": [
+    {
+      "source": "deity",
+      "target": "religion",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "deity",
+      "target": "concept",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "deity",
+      "target": "heaven",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "ocean",
+      "target": "ocean",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ocean",
+      "target": "water",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ocean",
+      "target": "shark",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "journey",
+      "target": "fall",
+      "label": "/r/HasPrerequisite"
+    },
+    {
+      "source": "journey",
+      "target": "walking",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "journey",
+      "target": "dance",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "ship",
+      "target": "boat",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boat",
+      "target": "water",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shark",
+      "target": "pacific_ocean",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shark",
+      "target": "sea_world",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

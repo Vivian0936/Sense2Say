@@ -1,0 +1,38 @@
+{
+  "dialogue_context": "S1: I've really been trying to eat eggs lately for breakfast.\nS2: How do you like to eat them?\nS1: On top of bread preferably.\nS2: Do you toast the bread or just leave it soft?\nS1: I like to toast the bread so it's nice and crispy.",
+  "central_words": [
+    "egg",
+    "breakfast",
+    "bread",
+    "soft_texture",
+    "crispy_texture"
+  ],
+  "final_edges": [
+    "breakfast ─[/r/HasReaction]→ content",
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/Desires]→ to_eat_a_lot_of_food",
+    "breakfast ─[/r/HasReaction]→ interested",
+    "egg ─[/r/Desires]→ to_get_enough_protein",
+    "egg ─[/r/Desires]→ to_eat_more_eggs",
+    "breakfast ─[/r/LeadsTo]→ is_very_energetic",
+    "breakfast ─[/r/LeadsTo]→ feels_good",
+    "egg ─[/r/Desires]→ to_have_an_energy_boost",
+    "breakfast ─[/r/LeadsTo]→ is_full",
+    "egg ─[/r/Desires]→ to_cook_eggs_all_the_time",
+    "egg ─[/r/LeadsTo]→ gets_better_at_cooking",
+    "breakfast ─[/r/HasReaction]→ happy",
+    "breakfast ─[/r/Desires]→ to_have_a_better_breakfast",
+    "breakfast ─[/r/LeadsTo]→ eats_less",
+    "breakfast ─[/r/Desires]→ to_make_sure_everyone_is_up_and_ready_for_the_day",
+    "breakfast ─[/r/HasProperty]→ considerate",
+    "breakfast ─[/r/Desires]→ to_help_PersonY",
+    "breakfast ─[/r/HasProperty]→ helpful",
+    "bread ─[/r/HasProperty]→ practical",
+    "bread ─[/r/Desires]→ to_help_his_mother",
+    "bread ─[/r/Desires]→ to_be_prepared_for_the_holidays",
+    "bread ─[/r/Desires]→ to_share_his_hobby_with_others",
+    "bread ─[/r/HasReaction]→ full",
+    "bread ─[/r/HasReaction]→ proud",
+    "bread ─[/r/HasProperty]→ skilled"
+  ]
+}

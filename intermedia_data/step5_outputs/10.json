@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I finally found out what was going on at my place!\nS2: What happened, what was it?\nS1: I caught a mouse that was the responsible for the gnawing sounds.",
+  "central_words": [
+    "mouse",
+    "responsibility",
+    "sound"
+  ],
+  "selected_inference_edges": [
+    "mouse ─[/r/LeadsTo]→ is_grossed_out",
+    "mouse ─[/r/HasProperty]→ kind",
+    "mouse ─[/r/HasReaction]→ delighted"
+  ]
+}

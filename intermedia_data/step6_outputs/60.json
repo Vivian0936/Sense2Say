@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: Macy and I went to a big New Year's Party at a bar downtown.  I decided to leave the car keys at home and take a taxi.",
+  "central_words": [
+    "Macy",
+    "new_party",
+    "party",
+    "bar",
+    "downtown",
+    "car",
+    "key",
+    "home",
+    "taxi"
+  ],
+  "selected_inference_edges": [
+    "taxi ─[/r/LeadsTo]→ gets_home_safely",
+    "bar ─[/r/HasProperty]→ friendly",
+    "party ─[/r/LeadsTo]→ gets_drunk"
+  ],
+  "hints": [
+    "Taxi can lead to gets home safely.",
+    "Bar shows you're friendly.",
+    "Party can lead to gets drunk."
+  ],
+  "response": "That sounds like a fun night out! It's great that you made it home safely by taking a taxi; keep being careful in those situations, though. Have you ever considered trying out other kinds of parties or events in the future?"
+}

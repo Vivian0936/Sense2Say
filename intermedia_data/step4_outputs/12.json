@@ -1,0 +1,27 @@
+{
+  "dialogue_context": "S1: I've been nervous and depressed all day.\nS2: What's wrong? You could have called me, when ever you need me\nS1: I know. Everything just seems to be going wrong.\nS2: I understand I have been there before. You know it's only a temporary thing.\nS1: It doesn't seem temporary. I've been just wringing my hands all day trying to think about anything else.",
+  "central_words": [
+    "nervous_state",
+    "depressed_state",
+    "temporary_state",
+    "hand"
+  ],
+  "final_edges": [
+    "depressed_state ─[/r/Desires]→ to_feel_better",
+    "depressed_state ─[/r/LeadsTo]→ takes_antidepressants",
+    "depressed_state ─[/r/HasReaction]→ sad",
+    "depressed_state ─[/r/Desires]→ to_be_happy",
+    "nervous_state ─[/r/Desires]→ to_feel_more_confident",
+    "nervous_state ─[/r/Desires]→ to_be_calm",
+    "nervous_state ─[/r/LeadsTo]→ is_relaxed",
+    "nervous_state ─[/r/HasPrerequisite]→ to_have_gotten_over_her_fear",
+    "depressed_state ─[/r/Desires]→ to_be_happy",
+    "depressed_state ─[/r/LeadsTo]→ seeks_help",
+    "depressed_state ─[/r/Desires]→ to_be_happy",
+    "depressed_state ─[/r/Desires]→ to_feel_better",
+    "depressed_state ─[/r/LeadsTo]→ is_happy",
+    "nervous_state ─[/r/HasProperty]→ nervous",
+    "depressed_state ─[/r/Desires]→ to_be_happy",
+    "depressed_state ─[/r/HasProperty]→ sad"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "dialogue_id": "Jan decided on Friday to light a fire under the brush in her pit in the backyard.",
+  "original_nodes": [
+    "fire",
+    "pit",
+    "night",
+    "backyard",
+    "warm",
+    "cold"
+  ],
+  "refined_nodes": [
+    "fire",
+    "fire_pit",
+    "night",
+    "backyard",
+    "warmth",
+    "coldness"
+  ],
+  "mapping": {
+    "fire": "fire",
+    "pit": "fire_pit",
+    "night": "night",
+    "backyard": "backyard",
+    "warm": "warmth",
+    "cold": "coldness"
+  },
+  "edges": [
+    {
+      "source": "snake",
+      "target": "garden",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "rosebush",
+      "target": "backyard",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "backyard",
+      "target": "apple_tree",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "backyard",
+      "target": "garden",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "burn_things",
+      "target": "fire",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "fire",
+      "target": "lighting_match",
+      "label": "/r/Causes"
+    },
+    {
+      "source": "fire",
+      "target": "smoke",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "peach",
+      "target": "fire_pit",
+      "label": "/r/HasA"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/HasSubevent"
+    },
+    {
+      "source": "evening",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fire_pit",
+      "target": "snake",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "fire_pit",
+      "target": "peach",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "night",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

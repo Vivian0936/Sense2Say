@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: I spent several hours playing with the puppies at the shelter yesterday.\nS2: Did you find one to adopt?\nS1: I did, but it turns out Mom is allergic to dogs. She flared up at the dog hair on my clothes.",
+  "central_words": [
+    "puppy",
+    "animal_shelter",
+    "mother",
+    "allergic_individual",
+    "dog",
+    "dog_hair",
+    "clothing"
+  ],
+  "selected_inference_edges": [
+    "dog_hair ─[/r/LeadsTo]→ triggers_allergy",
+    "dog_hair ─[/r/HasReaction]→ bothers_allergic_individual",
+    "dog_hair ─[/r/LeadsTo]→ is_washed_off"
+  ]
+}

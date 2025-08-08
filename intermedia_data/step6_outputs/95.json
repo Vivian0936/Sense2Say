@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I'll take these leftover bones outside.\nS2: What are you doing with them?\nS1: I'm tossing them out for the dog.",
+  "central_words": [
+    "leftover_food",
+    "bone",
+    "dog"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ needs_an_oil_change",
+    "car ─[/r/HasReaction]→ runs_smoothly",
+    "car ─[/r/HasReaction]→ runs_roughly"
+  ],
+  "hints": [
+    "Car often makes people feel needs an oil change.",
+    "Car often makes people feel runs smoothly.",
+    "Car often makes people feel runs roughly."
+  ],
+  "response": "Oh, that's great! Dogs will surely appreciate a tasty snack. By the way, have you checked the oil in your car lately? It might be time for an oil change to keep it running smoothly."
+}

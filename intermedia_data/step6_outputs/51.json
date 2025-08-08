@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I needed to get high grades on my exam.\nS2: So what happened?\nS1: I had to really study hard everyday, for many weeks.",
+  "central_words": [
+    "grade",
+    "exam",
+    "week"
+  ],
+  "selected_inference_edges": [
+    "exam ─[/r/LeadsTo]→ is_proud_of_his_grade",
+    "exam ─[/r/HasReaction]→ proud",
+    "exam ─[/r/HasReaction]→ pleased"
+  ],
+  "hints": [
+    "Exam can lead to is proud of his grade.",
+    "Exam often makes people feel proud.",
+    "Exam often makes people feel pleased."
+  ],
+  "response": "Wow, that sounds like a lot of hard work and dedication. You must be really proud of your grades—I'm sure they'll benefit you a lot!"
+}

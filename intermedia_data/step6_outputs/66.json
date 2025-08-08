@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I feel hungry.\nS2: Yea, its almost dinner time.\nS1: I haven't eaten in about 6 hours.\nS2: Me neither. Its time to eat.\nS1: Well my stomach is growling.",
+  "central_words": [
+    "hunger",
+    "meal",
+    "stomach"
+  ],
+  "selected_inference_edges": [
+    "sick ─[/r/HasReaction]→ worried",
+    "sick ─[/r/HasReaction]→ scared",
+    "sick ─[/r/HasReaction]→ anxious"
+  ],
+  "hints": [
+    "Sick often makes people feel worried.",
+    "Sick often makes people feel scared.",
+    "Sick often makes people feel anxious."
+  ],
+  "response": "Hearing your stomach growl can be really uncomfortable. Let's find something quick to eat so you can feel better—how about some crackers or a banana to hold you over until dinner?"
+}

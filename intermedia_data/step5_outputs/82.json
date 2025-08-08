@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: I was at the meeting and my partner on the program didn't show up, so I had to give Casey's interpretation of the situation to the guests on behalf of Casey.",
+  "central_words": [
+    "meeting",
+    "partner",
+    "program",
+    "Casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "representative_role"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ happy",
+    "car ─[/r/HasReaction]→ sad",
+    "car ─[/r/HasReaction]→ frustrated"
+  ]
+}

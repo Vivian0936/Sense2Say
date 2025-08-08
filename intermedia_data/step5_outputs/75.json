@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: It was so wonderful to see Aubrey driving by!\nS2: Why is that?\nS1: My car broke down and I had to pull over to the side of the road.\nS2: And Aubrey was driving by and spotted you?\nS1: That’s correct. She called an emergency number and drove me home.",
+  "central_words": [
+    "wonderful_thing",
+    "aubrey",
+    "car",
+    "road",
+    "correct_answer",
+    "emergency",
+    "emergency_number"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasProperty]→ caring",
+    "doctor ─[/r/HasProperty]→ compassionate",
+    "doctor ─[/r/HasReaction]→ concerned"
+  ]
+}

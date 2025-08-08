@@ -1,0 +1,69 @@
+{
+  "dialogue_id": "Quinn met his girlfriend for the first time and fell in love right when he saw her.",
+  "zero_hop_nodes": [
+    "love",
+    "sight",
+    "moment"
+  ],
+  "nodes": [
+    "feeling",
+    "sense",
+    "sight",
+    "second",
+    "propose_to_woman",
+    "view",
+    "spur_of_moment",
+    "eye",
+    "time",
+    "moment",
+    "kiss",
+    "love"
+  ],
+  "edges": [
+    {
+      "source": "feeling",
+      "target": "love",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "sight",
+      "target": "eye",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sight",
+      "target": "view",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sight",
+      "target": "sense",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "propose_to_woman",
+      "target": "love",
+      "label": "/r/CausesDesire"
+    },
+    {
+      "source": "moment",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "moment",
+      "target": "spur_of_moment",
+      "label": "/r/DerivedFrom"
+    },
+    {
+      "source": "moment",
+      "target": "second",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "kiss",
+      "target": "love",
+      "label": "/r/CausesDesire"
+    }
+  ]
+}

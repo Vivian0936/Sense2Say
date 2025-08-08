@@ -1,0 +1,29 @@
+{
+  "dialogue_context": "S1: Do you want to go the beach tomorrow?\nS2: Sure, but don't you have work tomorrow?\nS1: Not anymore. I got let go yesterday.\nS2: Seriously, why?\nS1: They said I was always leaving early and stealing company time.",
+  "central_words": [
+    "beach",
+    "work",
+    "company"
+  ],
+  "final_edges": [
+    "beach ─[/r/Desires]→ to_relax_and_PersonY_wants_to_swim",
+    "beach ─[/r/HasReaction]→ excited",
+    "beach ─[/r/Desires]→ to_be_in_the_sun",
+    "beach ─[/r/LeadsTo]→ has_a_good_time_at_the_beach",
+    "beach ─[/r/HasPrerequisite]→ to_be_in_the_mood_for_the_beach",
+    "beach ─[/r/Desires]→ to_relax",
+    "beach ─[/r/Desires]→ to_be_in_a_new_environment",
+    "beach ─[/r/HasProperty]→ a_beach_person",
+    "beach ─[/r/HasReaction]→ peaceful",
+    "beach ─[/r/HasReaction]→ excited",
+    "beach ─[/r/Desires]→ to_spend_time_with_his_friends",
+    "beach ─[/r/HasReaction]→ content",
+    "beach ─[/r/HasProperty]→ a_fun-loving_person",
+    "beach ─[/r/Desires]→ to_relax",
+    "beach ─[/r/LeadsTo]→ gets_sunburned",
+    "beach ─[/r/HasProperty]→ adventurous",
+    "beach ─[/r/HasPrerequisite]→ to_be_interested_in_PersonY",
+    "beach ─[/r/HasProperty]→ laid-back",
+    "beach ─[/r/HasProperty]→ romantic"
+  ]
+}

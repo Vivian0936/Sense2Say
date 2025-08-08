@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I needed to get high grades on my exam.\nS2: So what happened?\nS1: I had to really study hard everyday, for many weeks.",
+  "central_words": [
+    "grade",
+    "exam",
+    "week"
+  ],
+  "selected_inference_edges": [
+    "exam ─[/r/LeadsTo]→ is_proud_of_his_grade",
+    "exam ─[/r/HasReaction]→ proud",
+    "exam ─[/r/HasReaction]→ pleased"
+  ]
+}

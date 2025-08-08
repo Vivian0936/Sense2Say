@@ -1,0 +1,368 @@
+{
+  "I bought a bike for my daughter.": [
+    {
+      "score": 0.6210427284240723,
+      "head": "PersonX buys her a bike",
+      "relation": "xNeed",
+      "tail": "to be interested in bikes"
+    },
+    {
+      "score": 0.5692867040634155,
+      "head": "PersonX bought a bicycle",
+      "relation": "xAttr",
+      "tail": "energetic"
+    },
+    {
+      "score": 0.5459485650062561,
+      "head": "PersonX mends her bike",
+      "relation": "xWant",
+      "tail": "to ride her bike"
+    },
+    {
+      "score": 0.5459485650062561,
+      "head": "PersonX mends her bike",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.5459485650062561,
+      "head": "PersonX mends her bike",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.5400349497795105,
+      "head": "PersonX buys an expensive bike",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5387826561927795,
+      "head": "PersonX wants to buy a bicycle",
+      "relation": "xIntent",
+      "tail": "to get around"
+    },
+    {
+      "score": 0.5387826561927795,
+      "head": "PersonX wants to buy a bicycle",
+      "relation": "xAttr",
+      "tail": "practical"
+    },
+    {
+      "score": 0.5357340574264526,
+      "head": "PersonX buys a bike",
+      "relation": "xNeed",
+      "tail": "to have saved up enough money"
+    },
+    {
+      "score": 0.5323832035064697,
+      "head": "PersonX purchases a bike",
+      "relation": "xNeed",
+      "tail": "to have saved up enough money"
+    },
+    {
+      "score": 0.532383143901825,
+      "head": "PersonX purchases a bike",
+      "relation": "xIntent",
+      "tail": "to exercise"
+    },
+    {
+      "score": 0.5172129273414612,
+      "head": "PersonX gets a bike for PersonY",
+      "relation": "xIntent",
+      "tail": "to be close to PersonY"
+    },
+    {
+      "score": 0.5172129273414612,
+      "head": "PersonX gets a bike for PersonY",
+      "relation": "xReact",
+      "tail": "delighted"
+    },
+    {
+      "score": 0.5172129273414612,
+      "head": "PersonX gets a bike for PersonY",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.5159530639648438,
+      "head": "PersonX wants to buy a new bike",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.509226381778717,
+      "head": "PersonX and PersonY borrow a bike",
+      "relation": "xIntent",
+      "tail": "to get a bike"
+    },
+    {
+      "score": 0.5082050561904907,
+      "head": "PersonX buys a bicycle",
+      "relation": "xAttr",
+      "tail": "sporty"
+    },
+    {
+      "score": 0.5082050561904907,
+      "head": "PersonX buys a bicycle",
+      "relation": "xIntent",
+      "tail": "to exercise"
+    },
+    {
+      "score": 0.5082050561904907,
+      "head": "PersonX buys a bicycle",
+      "relation": "xIntent",
+      "tail": "to be more independent"
+    },
+    {
+      "score": 0.5081580877304077,
+      "head": "PersonX buys PersonY the bike",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    }
+  ],
+  "Oh that is lovely! Can she ride it well?": [
+    {
+      "score": 0.4556078314781189,
+      "head": "PersonX gives a girl a ride",
+      "relation": "xEffect",
+      "tail": "is thanked by the girl"
+    },
+    {
+      "score": 0.4556078314781189,
+      "head": "PersonX gives a girl a ride",
+      "relation": "xNeed",
+      "tail": "to be able to drive"
+    },
+    {
+      "score": 0.4430386424064636,
+      "head": "PersonX enjoys a scenic ride",
+      "relation": "xIntent",
+      "tail": "to see the sights"
+    },
+    {
+      "score": 0.4292260408401489,
+      "head": "PersonX mends her bike",
+      "relation": "xWant",
+      "tail": "to ride her bike"
+    },
+    {
+      "score": 0.4292260408401489,
+      "head": "PersonX mends her bike",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4292260408401489,
+      "head": "PersonX mends her bike",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.419467568397522,
+      "head": "PersonX is good at horseback riding",
+      "relation": "xEffect",
+      "tail": "gets better at riding"
+    },
+    {
+      "score": 0.41759806871414185,
+      "head": "PersonX enjoys riding a bicycle",
+      "relation": "xNeed",
+      "tail": "to be interested in riding a bicycle"
+    },
+    {
+      "score": 0.41759806871414185,
+      "head": "PersonX enjoys riding a bicycle",
+      "relation": "xEffect",
+      "tail": "gets exercise"
+    },
+    {
+      "score": 0.4067589044570923,
+      "head": "PersonX buys her a bike",
+      "relation": "xNeed",
+      "tail": "to be interested in bikes"
+    },
+    {
+      "score": 0.4001627564430237,
+      "head": "PersonX rides on the back of PersonY's motorcycle",
+      "relation": "xIntent",
+      "tail": "to experience freedom"
+    },
+    {
+      "score": 0.39755016565322876,
+      "head": "PersonX likes riding",
+      "relation": "xWant",
+      "tail": "to ride a bike"
+    },
+    {
+      "score": 0.38777339458465576,
+      "head": "PersonX learns how to ride",
+      "relation": "xEffect",
+      "tail": "is able to ride a bike"
+    },
+    {
+      "score": 0.38777321577072144,
+      "head": "PersonX learns how to ride",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.38555455207824707,
+      "head": "PersonX rides on a bike",
+      "relation": "xEffect",
+      "tail": "gains muscle mass"
+    },
+    {
+      "score": 0.3851364850997925,
+      "head": "PersonX asks about a ride",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3851364850997925,
+      "head": "PersonX asks about a ride",
+      "relation": "xIntent",
+      "tail": "to be picked up"
+    },
+    {
+      "score": 0.3838481903076172,
+      "head": "PersonX enjoys biking",
+      "relation": "xEffect",
+      "tail": "gains more stamina"
+    },
+    {
+      "score": 0.3838481903076172,
+      "head": "PersonX enjoys biking",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.38246995210647583,
+      "head": "PersonX rides bike and PersonY pulls along",
+      "relation": "xIntent",
+      "tail": "to exercise and PersonY wants to keep up"
+    }
+  ],
+  "No, I just taught her how to ride at my prior training time.": [
+    {
+      "score": 0.4922829270362854,
+      "head": "PersonX learns how to ride",
+      "relation": "xEffect",
+      "tail": "is able to ride a bike"
+    },
+    {
+      "score": 0.4922827482223511,
+      "head": "PersonX learns how to ride",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.49155521392822266,
+      "head": "PersonX teaches her child to drive",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.48989707231521606,
+      "head": "PersonX teaches PersonY to ride a bike",
+      "relation": "xEffect",
+      "tail": "gets to spend time with PersonY"
+    },
+    {
+      "score": 0.48989707231521606,
+      "head": "PersonX teaches PersonY to ride a bike",
+      "relation": "xAttr",
+      "tail": "patient"
+    },
+    {
+      "score": 0.48989707231521606,
+      "head": "PersonX teaches PersonY to ride a bike",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4897962808609009,
+      "head": "PersonX learns how to ride a bike",
+      "relation": "xAttr",
+      "tail": "athletic"
+    },
+    {
+      "score": 0.47937172651290894,
+      "head": "PersonX teaches PersonY to ride a bicycle",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.47584885358810425,
+      "head": "PersonX learns to ride a bike",
+      "relation": "xAttr",
+      "tail": "athletic"
+    },
+    {
+      "score": 0.4756186008453369,
+      "head": "PersonX teaches PersonY how to ride a motorcycle",
+      "relation": "xEffect",
+      "tail": "is thanked by PersonY"
+    },
+    {
+      "score": 0.47107768058776855,
+      "head": "PersonX learns to ride a motorcycle",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.47107768058776855,
+      "head": "PersonX learns to ride a motorcycle",
+      "relation": "xAttr",
+      "tail": "daring"
+    },
+    {
+      "score": 0.4597812294960022,
+      "head": "PersonX teaches PersonY how to ride a horse",
+      "relation": "xEffect",
+      "tail": "gets thanked by PersonY"
+    },
+    {
+      "score": 0.4459986090660095,
+      "head": "PersonX teaches her dog new tricks",
+      "relation": "xAttr",
+      "tail": "clever"
+    },
+    {
+      "score": 0.4451354742050171,
+      "head": "PersonX learns her lessons",
+      "relation": "xWant",
+      "tail": "to go to school"
+    },
+    {
+      "score": 0.4451354742050171,
+      "head": "PersonX learns her lessons",
+      "relation": "xIntent",
+      "tail": "to improve her life"
+    },
+    {
+      "score": 0.4451354742050171,
+      "head": "PersonX learns her lessons",
+      "relation": "xWant",
+      "tail": "to be a good student"
+    },
+    {
+      "score": 0.4384491443634033,
+      "head": "PersonX is trained to ride a bicycle",
+      "relation": "xEffect",
+      "tail": "rides a bicycle"
+    },
+    {
+      "score": 0.437389612197876,
+      "head": "PersonX learns to ride a horse",
+      "relation": "xEffect",
+      "tail": "is a good rider"
+    },
+    {
+      "score": 0.437389612197876,
+      "head": "PersonX learns to ride a horse",
+      "relation": "xReact",
+      "tail": "confident"
+    }
+  ]
+}

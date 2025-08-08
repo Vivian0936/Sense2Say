@@ -1,0 +1,88 @@
+{
+  "dialogue_id": "Sasha went higher. in the big house her friend.",
+  "original_nodes": [
+    "glass",
+    "hallway",
+    "bathroom",
+    "staircase"
+  ],
+  "refined_nodes": [
+    "glass",
+    "hallway",
+    "bathroom",
+    "staircase"
+  ],
+  "mapping": {
+    "glass": "glass",
+    "hallway": "hallway",
+    "bathroom": "bathroom",
+    "staircase": "staircase"
+  },
+  "edges": [
+    {
+      "source": "toilet",
+      "target": "bathroom",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bathroom",
+      "target": "toilet_paper",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bathroom",
+      "target": "towel_rack",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "going_upstairs",
+      "target": "staircase",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "staircase",
+      "target": "building",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "staircase",
+      "target": "mansion",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "mansion",
+      "target": "house",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "window",
+      "target": "glass",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "glass",
+      "target": "drinking",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "hallway",
+      "target": "building",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "hallway",
+      "target": "linen_closet",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "hallway",
+      "target": "house",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "building",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

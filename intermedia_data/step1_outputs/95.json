@@ -1,0 +1,61 @@
+{
+  "dialogue_id": "ash tossed the leftover bones aside for the dog so that the dog could have a treat.",
+  "zero_hop_nodes": [
+    "leftover",
+    "bone",
+    "dog"
+  ],
+  "nodes": [
+    "part",
+    "bone",
+    "body",
+    "skeleton",
+    "dog",
+    "bark",
+    "leftover",
+    "guard_house",
+    "pet"
+  ],
+  "edges": [
+    {
+      "source": "bone",
+      "target": "skeleton",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bone",
+      "target": "body",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bone",
+      "target": "part",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dog",
+      "target": "bark",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "guard_house",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "pet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "guard_house",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pet",
+      "target": "dog",
+      "label": "/r/CapableOf"
+    }
+  ]
+}

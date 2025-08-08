@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: Hey there! Thanks for taking the time to talk with me. It's really nice out here, isn't it?\nS2: Yeah, it is. I love coming to this lake to relax and clear my head. There's something about being surrounded by nature that just makes me feel at peace.\nS1: I know what you mean. I came out here today specifically to try and de-stress a bit. Work has been hectic lately and I just needed a break.",
+  "central_words": [
+    "lake",
+    "head",
+    "nature",
+    "peace",
+    "work",
+    "hectic_work",
+    "break"
+  ],
+  "final_edges": [
+    "lake ─[/r/Desires]→ to_go_to_a_lake",
+    "lake ─[/r/LeadsTo]→ enjoys_the_lake",
+    "lake ─[/r/Desires]→ to_go_swimming",
+    "lake ─[/r/Desires]→ to_relax",
+    "lake ─[/r/HasReaction]→ relaxed",
+    "peace ─[/r/HasPrerequisite]→ to_feel_relaxed",
+    "peace ─[/r/HasPrerequisite]→ to_feel_peaceful"
+  ]
+}

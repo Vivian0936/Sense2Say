@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: You know that I have a huge crush on Kendall.  I got her to go to the movies with me.",
+  "central_words": [
+    "size",
+    "crush",
+    "person_named_kendall",
+    "movie"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ broken",
+    "car ─[/r/HasReaction]→ fixed"
+  ],
+  "hints": [
+    "Car often makes people feel broken.",
+    "Car often makes people feel fixed."
+  ],
+  "response": "That's awesome! Going to the movies is a great way to get to know someone better. Hope your car starts, so you can both get there without any trouble."
+}

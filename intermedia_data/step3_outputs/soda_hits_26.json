@@ -1,0 +1,260 @@
+{
+  "I just got my paycheque!": [
+    {
+      "score": 0.5195391178131104,
+      "head": "PersonX gets another paycheck",
+      "relation": "xAttr",
+      "tail": "hardworking"
+    },
+    {
+      "score": 0.4965258836746216,
+      "head": "PersonX receives a paycheck",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.49144381284713745,
+      "head": "PersonX starts receiving paychecks",
+      "relation": "xAttr",
+      "tail": "reliable"
+    },
+    {
+      "score": 0.4578707218170166,
+      "head": "PersonX earns a paycheck",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.4578707218170166,
+      "head": "PersonX earns a paycheck",
+      "relation": "xReact",
+      "tail": "rewarded"
+    },
+    {
+      "score": 0.4578707218170166,
+      "head": "PersonX earns a paycheck",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.45248425006866455,
+      "head": "PersonX receives a paycheck from PersonY",
+      "relation": "xAttr",
+      "tail": "dependable"
+    },
+    {
+      "score": 0.44427692890167236,
+      "head": "PersonX loses her paycheck",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.43814241886138916,
+      "head": "PersonX pays with check",
+      "relation": "xAttr",
+      "tail": "thrifty"
+    },
+    {
+      "score": 0.4246392250061035,
+      "head": "PersonX pays by check",
+      "relation": "xAttr",
+      "tail": "honest"
+    },
+    {
+      "score": 0.3959401845932007,
+      "head": "PersonX got a raise in pay",
+      "relation": "xIntent",
+      "tail": "to make more money"
+    },
+    {
+      "score": 0.3959401845932007,
+      "head": "PersonX got a raise in pay",
+      "relation": "xIntent",
+      "tail": "to earn more money"
+    },
+    {
+      "score": 0.37644529342651367,
+      "head": "PersonX pays in full",
+      "relation": "xIntent",
+      "tail": "to be able to pay for his future"
+    },
+    {
+      "score": 0.3698277473449707,
+      "head": "PersonX has already received a check",
+      "relation": "xEffect",
+      "tail": "is paid by his boss"
+    },
+    {
+      "score": 0.3698277473449707,
+      "head": "PersonX has already received a check",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.36581283807754517,
+      "head": "PersonX finally gets a pay rise",
+      "relation": "xIntent",
+      "tail": "to be paid fairly"
+    },
+    {
+      "score": 0.36581283807754517,
+      "head": "PersonX finally gets a pay rise",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.36581283807754517,
+      "head": "PersonX finally gets a pay rise",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3589317798614502,
+      "head": "PersonX finally gets paid",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.3589317798614502,
+      "head": "PersonX finally gets paid",
+      "relation": "xEffect",
+      "tail": "is happy"
+    }
+  ],
+  "You deserve it after a month of hard work.": [
+    {
+      "score": 0.3588075041770935,
+      "head": "PersonX regrets having to go to work",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.35124945640563965,
+      "head": "PersonX takes two weeks off work",
+      "relation": "xEffect",
+      "tail": "is happy"
+    }
+  ],
+  "Yes! I have decided to buy my friend's food including you.": [
+    {
+      "score": 0.4499815106391907,
+      "head": "PersonX has a meal with a friend",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.44755011796951294,
+      "head": "PersonX wants to share some food",
+      "relation": "xEffect",
+      "tail": "shares his food with a stranger"
+    },
+    {
+      "score": 0.4461415410041809,
+      "head": "PersonX and PersonY buy food",
+      "relation": "xIntent",
+      "tail": "to feed his family"
+    },
+    {
+      "score": 0.4461415410041809,
+      "head": "PersonX and PersonY buy food",
+      "relation": "xIntent",
+      "tail": "to have food"
+    },
+    {
+      "score": 0.4457319974899292,
+      "head": "PersonX wants to buy food",
+      "relation": "xReact",
+      "tail": "hungry"
+    },
+    {
+      "score": 0.4388890266418457,
+      "head": "PersonX buys the food",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.43411046266555786,
+      "head": "PersonX buys food",
+      "relation": "xIntent",
+      "tail": "to be prepared for the future"
+    },
+    {
+      "score": 0.43411046266555786,
+      "head": "PersonX buys food",
+      "relation": "xIntent",
+      "tail": "to be able to eat"
+    },
+    {
+      "score": 0.43017661571502686,
+      "head": "PersonX offers to share food",
+      "relation": "xIntent",
+      "tail": "to help his friend"
+    },
+    {
+      "score": 0.42975354194641113,
+      "head": "PersonX buys food for himself",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4296077489852905,
+      "head": "PersonX asks a food vendor for advice",
+      "relation": "xIntent",
+      "tail": "to learn about the food industry"
+    },
+    {
+      "score": 0.42960768938064575,
+      "head": "PersonX asks a food vendor for advice",
+      "relation": "xReact",
+      "tail": "trusted"
+    },
+    {
+      "score": 0.42952919006347656,
+      "head": "PersonX offers the food",
+      "relation": "xIntent",
+      "tail": "to be generous"
+    },
+    {
+      "score": 0.42952919006347656,
+      "head": "PersonX offers the food",
+      "relation": "xEffect",
+      "tail": "is thanked by the guest"
+    },
+    {
+      "score": 0.42792844772338867,
+      "head": "PersonX has already ordered dinner",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.42378997802734375,
+      "head": "PersonX buys food in bulk",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4195265769958496,
+      "head": "PersonX buys meat and fruit",
+      "relation": "xAttr",
+      "tail": "frugal"
+    },
+    {
+      "score": 0.4173426628112793,
+      "head": "PersonX wonders if they have any food",
+      "relation": "xEffect",
+      "tail": "gets hungry"
+    },
+    {
+      "score": 0.4153549075126648,
+      "head": "PersonX is pleased with the food",
+      "relation": "xIntent",
+      "tail": "to eat well"
+    },
+    {
+      "score": 0.412322461605072,
+      "head": "PersonX shares his food with PersonY",
+      "relation": "xAttr",
+      "tail": "generous"
+    }
+  ]
+}

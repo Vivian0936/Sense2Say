@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: Man that party last weekend was awesome.\nS2: Dude I did so much cocaine that night.\nS1: My parents totally flipped when they saw the mess that was left.",
+  "central_words": [
+    "party",
+    "weekend",
+    "positive_experience",
+    "illegal_substance",
+    "night",
+    "parent",
+    "messy_situation"
+  ],
+  "selected_inference_edges": [
+    "party ─[/r/HasReaction]→ good",
+    "party ─[/r/HasProperty]→ sociable",
+    "party ─[/r/LeadsTo]→ gets_drunk"
+  ],
+  "hints": [
+    "Party often makes people feel good.",
+    "Party shows you're sociable.",
+    "Party can lead to gets drunk."
+  ],
+  "response": "It sounds like that party was wild, but maybe try to be more mindful of your actions next time. You don't want to put yourself or others in a bad situation."
+}

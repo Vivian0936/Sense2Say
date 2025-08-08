@@ -1,0 +1,124 @@
+{
+  "So a part of my tooth fell out and Kendall as a joke put money under my pillow.": [
+    {
+      "score": 0.49323034286499023,
+      "head": "PersonX loses his other tooth",
+      "relation": "xAttr",
+      "tail": "accident-prone"
+    },
+    {
+      "score": 0.48680293560028076,
+      "head": "PersonX's pet loses a tooth",
+      "relation": "xWant",
+      "tail": "to get a new pet"
+    },
+    {
+      "score": 0.486802875995636,
+      "head": "PersonX's pet loses a tooth",
+      "relation": "xWant",
+      "tail": "to buy a new pet"
+    },
+    {
+      "score": 0.46878182888031006,
+      "head": "PersonX gets his tooth pulled",
+      "relation": "xReact",
+      "tail": "pain"
+    },
+    {
+      "score": 0.46878182888031006,
+      "head": "PersonX gets his tooth pulled",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.4683663845062256,
+      "head": "PersonX's tooth hurts",
+      "relation": "xReact",
+      "tail": "pain"
+    },
+    {
+      "score": 0.4683663845062256,
+      "head": "PersonX's tooth hurts",
+      "relation": "xEffect",
+      "tail": "goes to the dentist"
+    },
+    {
+      "score": 0.4683663845062256,
+      "head": "PersonX's tooth hurts",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.46445417404174805,
+      "head": "PersonX breaks his tooth",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4556366801261902,
+      "head": "PersonX thinks about a toothache",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.45206451416015625,
+      "head": "PersonX pulls out the tooth",
+      "relation": "xIntent",
+      "tail": "to get rid of the pain"
+    },
+    {
+      "score": 0.45197200775146484,
+      "head": "PersonX has a tooth pulled",
+      "relation": "xEffect",
+      "tail": "has a toothache"
+    },
+    {
+      "score": 0.44582533836364746,
+      "head": "PersonX breaks a tooth while eating",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.44582533836364746,
+      "head": "PersonX breaks a tooth while eating",
+      "relation": "xEffect",
+      "tail": "has a toothache"
+    },
+    {
+      "score": 0.44582533836364746,
+      "head": "PersonX breaks a tooth while eating",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.443575382232666,
+      "head": "PersonX wanted to go to the dentist",
+      "relation": "xAttr",
+      "tail": "concerned"
+    },
+    {
+      "score": 0.44061583280563354,
+      "head": "PersonX has her teeth fixed",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.43286335468292236,
+      "head": "PersonX breaks the pillow",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4292377829551697,
+      "head": "PersonX hates the dentist",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.4278526306152344,
+      "head": "PersonX has a sore tooth",
+      "relation": "xWant",
+      "tail": "to go to the dentist"
+    }
+  ]
+}
