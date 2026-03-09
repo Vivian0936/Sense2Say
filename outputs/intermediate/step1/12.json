@@ -1,0 +1,35 @@
+{
+  "dialogue_id": "Sasha layered his hands on each other, to keep himself busy and not think about their troubles.",
+  "zero_hop_nodes": [
+    "nervous",
+    "depressed",
+    "temporary",
+    "hand"
+  ],
+  "nodes": [
+    "hand",
+    "depressed",
+    "fingers",
+    "finger",
+    "nervous",
+    "arm",
+    "temporary"
+  ],
+  "edges": [
+    {
+      "source": "hand",
+      "target": "fingers",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "arm",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "finger",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

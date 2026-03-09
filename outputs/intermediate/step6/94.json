@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I love to gossip.\nS2: That's fine as long you are not talking about me.\nS1: I wasn't talking about you but I had something that I wanted to tell Lee.\nS2: Something confidential?\nS1: I leaned towards Lee with a secret that we were not supposed to tell.",
+  "central_words": [
+    "fine",
+    "Lee",
+    "confidential_information",
+    "secret_information"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/Desires]→ to_help_the_patient",
+    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+  ],
+  "hints": [
+    "Doctor often makes people feel concerned.",
+    "Doctor often comes from a desire to to help the patient."
+  ],
+  "response": "I hope you know that sharing confidential information can cause harm. If it was about something serious, I would recommend talking to a doctor or a trusted professional instead."
+}

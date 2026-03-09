@@ -1,0 +1,33 @@
+{
+  "dialogue_id": "Sasha was on a stand up comedy show and she thinks it was really funny and amusing.",
+  "original_nodes": [
+    "stand",
+    "true",
+    "amazing",
+    "funny"
+  ],
+  "refined_nodes": [
+    "stand",
+    "truth",
+    "amazing_quality",
+    "funny_quality"
+  ],
+  "mapping": {
+    "stand": "stand",
+    "true": "truth",
+    "amazing": "amazing_quality",
+    "funny": "funny_quality"
+  },
+  "edges": [
+    {
+      "source": "booth",
+      "target": "stand",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "stand",
+      "target": "leg",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

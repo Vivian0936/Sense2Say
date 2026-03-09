@@ -1,0 +1,124 @@
+{
+  "Macy and I went to a big New Year's Party at a bar downtown.  I decided to leave the car keys at home and take a taxi.": [
+    {
+      "score": 0.3849935531616211,
+      "head": "PersonX gave a wonderful dinner party",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.38484668731689453,
+      "head": "PersonX goes home by taxi",
+      "relation": "xIntent",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.3796490430831909,
+      "head": "PersonX goes to a restaurant with her friends",
+      "relation": "xEffect",
+      "tail": "enjoys her evening"
+    },
+    {
+      "score": 0.3796490430831909,
+      "head": "PersonX goes to a restaurant with her friends",
+      "relation": "xIntent",
+      "tail": "to be with her friends"
+    },
+    {
+      "score": 0.3684644103050232,
+      "head": "PersonX takes the taxi home",
+      "relation": "xEffect",
+      "tail": "gets home safely"
+    },
+    {
+      "score": 0.36510926485061646,
+      "head": "PersonX goes to a bar with friends",
+      "relation": "xWant",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.36510926485061646,
+      "head": "PersonX goes to a bar with friends",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3651092052459717,
+      "head": "PersonX goes to a bar with friends",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.3589498996734619,
+      "head": "PersonX went to a party with PersonY",
+      "relation": "xEffect",
+      "tail": "gets drunk"
+    },
+    {
+      "score": 0.3589498996734619,
+      "head": "PersonX went to a party with PersonY",
+      "relation": "xIntent",
+      "tail": "to have fun"
+    },
+    {
+      "score": 0.3589498996734619,
+      "head": "PersonX went to a party with PersonY",
+      "relation": "xIntent",
+      "tail": "to spend time with PersonY"
+    },
+    {
+      "score": 0.35849541425704956,
+      "head": "PersonX attends a New Year’s Eve party",
+      "relation": "xIntent",
+      "tail": "to be social"
+    },
+    {
+      "score": 0.35849541425704956,
+      "head": "PersonX attends a New Year’s Eve party",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.358296275138855,
+      "head": "PersonX had a couple of drinks",
+      "relation": "xReact",
+      "tail": "in control"
+    },
+    {
+      "score": 0.35749906301498413,
+      "head": "PersonX went to the party",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    },
+    {
+      "score": 0.3570486903190613,
+      "head": "PersonX decides to take a taxi",
+      "relation": "xIntent",
+      "tail": "to avoid the subway"
+    },
+    {
+      "score": 0.35680168867111206,
+      "head": "PersonX gets in a taxi",
+      "relation": "xEffect",
+      "tail": "is driven to the airport"
+    },
+    {
+      "score": 0.3546217679977417,
+      "head": "PersonX and PersonY go to a dinner party",
+      "relation": "xEffect",
+      "tail": "and PersonY become friends"
+    },
+    {
+      "score": 0.3546217679977417,
+      "head": "PersonX and PersonY go to a dinner party",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.35194796323776245,
+      "head": "PersonX and PersonY drink at a bar",
+      "relation": "xReact",
+      "tail": "intoxicated"
+    }
+  ]
+}

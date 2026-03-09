@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I bought a bike for my daughter.\nS2: Oh that is lovely! Can she ride it well?\nS1: No, I just taught her how to ride at my prior training time.",
+  "central_words": [
+    "bicycle",
+    "daughter",
+    "lovely_quality",
+    "previous",
+    "training"
+  ],
+  "selected_inference_edges": [
+    "computer ─[/r/HasReaction]→ frustrated",
+    "computer ─[/r/HasPrerequisite]→ to_have_a_virus_scan",
+    "computer ─[/r/Desires]→ to_be_fixed"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "I didn't really think love at first sight happened.": [
+    {
+      "score": 0.6087850332260132,
+      "head": "PersonX finds love at first sight",
+      "relation": "xWant",
+      "tail": "to find a boyfriend"
+    },
+    {
+      "score": 0.4713010787963867,
+      "head": "PersonX's first love",
+      "relation": "xWant",
+      "tail": "to be in love"
+    },
+    {
+      "score": 0.44649624824523926,
+      "head": "PersonX and PersonY suddenly fall in love",
+      "relation": "xWant",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.4446018934249878,
+      "head": "PersonX was falling in love",
+      "relation": "xEffect",
+      "tail": "was happy"
+    },
+    {
+      "score": 0.4444296956062317,
+      "head": "PersonX meets his first love",
+      "relation": "xWant",
+      "tail": "to get married"
+    },
+    {
+      "score": 0.43778085708618164,
+      "head": "PersonX did not fall in love",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4074268937110901,
+      "head": "PersonX imagines a new love",
+      "relation": "xEffect",
+      "tail": "falls in love"
+    },
+    {
+      "score": 0.4047524929046631,
+      "head": "PersonX sees a woman he used to love",
+      "relation": "xIntent",
+      "tail": "to remember his past"
+    },
+    {
+      "score": 0.4046313762664795,
+      "head": "PersonX lost a love",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.40388357639312744,
+      "head": "PersonX misses his true love",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.40091264247894287,
+      "head": "PersonX begins to fall in love",
+      "relation": "xIntent",
+      "tail": "to have a relationship"
+    },
+    {
+      "score": 0.40091264247894287,
+      "head": "PersonX begins to fall in love",
+      "relation": "xEffect",
+      "tail": "gets married"
+    },
+    {
+      "score": 0.3992641568183899,
+      "head": "PersonX explains how he fell in love",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.39555615186691284,
+      "head": "PersonX realizes that she was in love with PersonY",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3875797986984253,
+      "head": "PersonX realizes that he or she is in love",
+      "relation": "xReact",
+      "tail": "elated"
+    },
+    {
+      "score": 0.386804461479187,
+      "head": "PersonX thinks about love",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.38084012269973755,
+      "head": "PersonX finds new love",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.3808400630950928,
+      "head": "PersonX finds new love",
+      "relation": "xNeed",
+      "tail": "to find someone new"
+    },
+    {
+      "score": 0.3805081844329834,
+      "head": "PersonX met someone for the first time",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.3805081844329834,
+      "head": "PersonX met someone for the first time",
+      "relation": "xWant",
+      "tail": "to meet more people"
+    }
+  ],
+  "Now your telling me it did?": [],
+  "Yes, I knew the moment I saw here that I loved her.": [
+    {
+      "score": 0.43290042877197266,
+      "head": "PersonX thinks I love her",
+      "relation": "xReact",
+      "tail": "loved"
+    },
+    {
+      "score": 0.4120931625366211,
+      "head": "PersonX remembers her past",
+      "relation": "xAttr",
+      "tail": "sentimental"
+    },
+    {
+      "score": 0.4061875343322754,
+      "head": "PersonX says she loves her",
+      "relation": "xAttr",
+      "tail": "passionate"
+    },
+    {
+      "score": 0.39541125297546387,
+      "head": "PersonX wonders whether PersonY loves her",
+      "relation": "xReact",
+      "tail": "confused"
+    },
+    {
+      "score": 0.3933786153793335,
+      "head": "PersonX remembers her anniversary",
+      "relation": "xWant",
+      "tail": "to celebrate"
+    },
+    {
+      "score": 0.3933786153793335,
+      "head": "PersonX remembers her anniversary",
+      "relation": "xWant",
+      "tail": "to get a gift"
+    },
+    {
+      "score": 0.3923952579498291,
+      "head": "PersonX watched her drive away",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3911578059196472,
+      "head": "PersonX knew where she could go",
+      "relation": "xAttr",
+      "tail": "clever"
+    },
+    {
+      "score": 0.38745975494384766,
+      "head": "PersonX loved PersonY more than anyone else ever did",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.38518208265304565,
+      "head": "PersonX knew she was out of it",
+      "relation": "xReact",
+      "tail": "discouraged"
+    },
+    {
+      "score": 0.385168194770813,
+      "head": "PersonX realizes that she was in love with PersonY",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38279300928115845,
+      "head": "PersonX regrets her past",
+      "relation": "xIntent",
+      "tail": "to be more positive"
+    },
+    {
+      "score": 0.380703330039978,
+      "head": "PersonX tells PersonY that she loves her",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.380703330039978,
+      "head": "PersonX tells PersonY that she loves her",
+      "relation": "xIntent",
+      "tail": "to show PersonY that she loves her"
+    },
+    {
+      "score": 0.38012826442718506,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xReact",
+      "tail": "understood"
+    },
+    {
+      "score": 0.38012826442718506,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xAttr",
+      "tail": "insightful"
+    },
+    {
+      "score": 0.38012826442718506,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xWant",
+      "tail": "to marry PersonY"
+    },
+    {
+      "score": 0.3797484040260315,
+      "head": "PersonX sees a woman he used to love",
+      "relation": "xIntent",
+      "tail": "to remember his past"
+    },
+    {
+      "score": 0.37229299545288086,
+      "head": "PersonX understands her heart",
+      "relation": "xReact",
+      "tail": "free"
+    },
+    {
+      "score": 0.3719692826271057,
+      "head": "PersonX shows her what love looks like",
+      "relation": "xAttr",
+      "tail": "caring"
+    }
+  ]
+}

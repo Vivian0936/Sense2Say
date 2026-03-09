@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I really hate your girlfriend! She is so controlling and mean\nS2: Please stop! Even if you feel that way she is still my girlfriend and I can't stand hearing people talk bad about her.\nS1: I'm so sorry! I just thought with you venting to me about how she wouldn't let you go out, you'd like to hear agreeance.\nS2: I get that, but I still lover her and I want you to accept her as well.\nS1: Totally understood, I meant no offense.",
+  "central_words": [
+    "girlfriend",
+    "controlling_behavior",
+    "apology",
+    "agreement",
+    "offensive_action"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/Desires]→ to_order_pizza",
+    "pizza ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Pizza often comes from a desire to to eat pizza.",
+    "Pizza often comes from a desire to to order pizza.",
+    "Pizza often makes people feel happy."
+  ],
+  "response": "I'm glad we can still talk. Let's grab a pizza together soon and catch up. It'll be a nice way to put this behind us. How about it?"
+}

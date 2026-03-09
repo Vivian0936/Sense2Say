@@ -1,0 +1,364 @@
+{
+  "I really hate your girlfriend! She is so controlling and mean": [
+    {
+      "score": 0.39904266595840454,
+      "head": "PersonX can't control her temper",
+      "relation": "xAttr",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3962385654449463,
+      "head": "PersonX is unable to control her anger",
+      "relation": "xEffect",
+      "tail": "loses her temper"
+    },
+    {
+      "score": 0.3962385654449463,
+      "head": "PersonX is unable to control her anger",
+      "relation": "xAttr",
+      "tail": "moody"
+    },
+    {
+      "score": 0.39527541399002075,
+      "head": "PersonX cheats on a girlfriend",
+      "relation": "xAttr",
+      "tail": "selfish"
+    },
+    {
+      "score": 0.38815534114837646,
+      "head": "PersonX is unable to control her temper",
+      "relation": "xWant",
+      "tail": "to control her temper"
+    },
+    {
+      "score": 0.38815534114837646,
+      "head": "PersonX is unable to control her temper",
+      "relation": "xEffect",
+      "tail": "is scolded by her mother"
+    },
+    {
+      "score": 0.3775404095649719,
+      "head": "PersonX is mad at her friends",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.364901065826416,
+      "head": "PersonX worries about her relationship",
+      "relation": "xWant",
+      "tail": "to talk to her boyfriend"
+    },
+    {
+      "score": 0.36221981048583984,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.36221981048583984,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xWant",
+      "tail": "to go out with her boyfriend"
+    },
+    {
+      "score": 0.36221981048583984,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xIntent",
+      "tail": "to be a good girlfriend"
+    },
+    {
+      "score": 0.36192774772644043,
+      "head": "PersonX finds that she is disliked",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3595227599143982,
+      "head": "PersonX made my wife angry",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.35912585258483887,
+      "head": "PersonX explains to PersonY why she is angry",
+      "relation": "xIntent",
+      "tail": "to be understood"
+    },
+    {
+      "score": 0.3581736087799072,
+      "head": "PersonX feels she is going to lose control",
+      "relation": "xIntent",
+      "tail": "to avoid a meltdown"
+    },
+    {
+      "score": 0.3581736087799072,
+      "head": "PersonX feels she is going to lose control",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.35802412033081055,
+      "head": "PersonX hates her house",
+      "relation": "xIntent",
+      "tail": "to live in a new house"
+    },
+    {
+      "score": 0.3524831533432007,
+      "head": "PersonX fears that PersonY will hate her",
+      "relation": "xAttr",
+      "tail": "insecure"
+    },
+    {
+      "score": 0.3524831533432007,
+      "head": "PersonX fears that PersonY will hate her",
+      "relation": "xReact",
+      "tail": "sad"
+    }
+  ],
+  "Please stop! Even if you feel that way she is still my girlfriend and I can't stand hearing people talk bad about her.": [
+    {
+      "score": 0.4184919595718384,
+      "head": "PersonX finds that she is disliked",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4173121452331543,
+      "head": "PersonX worries about her relationship",
+      "relation": "xWant",
+      "tail": "to talk to her boyfriend"
+    },
+    {
+      "score": 0.4154435396194458,
+      "head": "PersonX cheats on a girlfriend",
+      "relation": "xAttr",
+      "tail": "selfish"
+    },
+    {
+      "score": 0.40792322158813477,
+      "head": "PersonX tells PersonY she's okay",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4017406702041626,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xIntent",
+      "tail": "to be a good girlfriend"
+    },
+    {
+      "score": 0.4017406702041626,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.40174055099487305,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xWant",
+      "tail": "to go out with her boyfriend"
+    },
+    {
+      "score": 0.40069693326950073,
+      "head": "PersonX thinks I love her",
+      "relation": "xReact",
+      "tail": "loved"
+    },
+    {
+      "score": 0.3989678621292114,
+      "head": "PersonX is ashamed of her best friend",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.3989678621292114,
+      "head": "PersonX is ashamed of her best friend",
+      "relation": "xEffect",
+      "tail": "is no longer friends with her best friend"
+    },
+    {
+      "score": 0.3989678621292114,
+      "head": "PersonX is ashamed of her best friend",
+      "relation": "xEffect",
+      "tail": "tells her best friend she is ashamed"
+    },
+    {
+      "score": 0.39709925651550293,
+      "head": "PersonX is disgusted by her sister's behaviour",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.39709925651550293,
+      "head": "PersonX is disgusted by her sister's behaviour",
+      "relation": "xIntent",
+      "tail": "to show her sister that she disapproves"
+    },
+    {
+      "score": 0.39703911542892456,
+      "head": "PersonX has second thoughts about his girlfriend",
+      "relation": "xReact",
+      "tail": "regretful"
+    },
+    {
+      "score": 0.3935711979866028,
+      "head": "PersonX believes that PersonY does not like her",
+      "relation": "xEffect",
+      "tail": "does not speak to PersonY"
+    },
+    {
+      "score": 0.3866027593612671,
+      "head": "PersonX thinks about her ex",
+      "relation": "xEffect",
+      "tail": "gets upset"
+    },
+    {
+      "score": 0.3857569694519043,
+      "head": "PersonX is beginning to think that she has a problem",
+      "relation": "xIntent",
+      "tail": "to be aware of her problem"
+    },
+    {
+      "score": 0.3854740858078003,
+      "head": "PersonX overhears PersonY talking about her",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3854740858078003,
+      "head": "PersonX overhears PersonY talking about her",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.3854740858078003,
+      "head": "PersonX overhears PersonY talking about her",
+      "relation": "xReact",
+      "tail": "hurt"
+    }
+  ],
+  "I'm so sorry! I just thought with you venting to me about how she wouldn't let you go out, you'd like to hear agreeance.": [],
+  "I get that, but I still lover her and I want you to accept her as well.": [
+    {
+      "score": 0.4634459614753723,
+      "head": "PersonX questions why PersonY cannot love her",
+      "relation": "xEffect",
+      "tail": "is hurt by PersonY’s indifference"
+    },
+    {
+      "score": 0.4609593152999878,
+      "head": "PersonX realizes that she might as well accept it",
+      "relation": "xIntent",
+      "tail": "to move on"
+    },
+    {
+      "score": 0.4609593152999878,
+      "head": "PersonX realizes that she might as well accept it",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.4609593152999878,
+      "head": "PersonX realizes that she might as well accept it",
+      "relation": "xIntent",
+      "tail": "to be able to go on with her life"
+    },
+    {
+      "score": 0.4609593152999878,
+      "head": "PersonX realizes that she might as well accept it",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.45211541652679443,
+      "head": "PersonX waits for her lover",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.43409907817840576,
+      "head": "PersonX struggles with accepting PersonY's love",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4323314428329468,
+      "head": "PersonX doubts her feelings for PersonY",
+      "relation": "xIntent",
+      "tail": "to make sure she is not in love with PersonY.\n"
+    },
+    {
+      "score": 0.4323314428329468,
+      "head": "PersonX doubts her feelings for PersonY",
+      "relation": "xAttr",
+      "tail": "unsure"
+    },
+    {
+      "score": 0.4318540692329407,
+      "head": "PersonX is jilted by her love",
+      "relation": "xEffect",
+      "tail": "is depressed"
+    },
+    {
+      "score": 0.4285534620285034,
+      "head": "PersonX thinks I love her",
+      "relation": "xReact",
+      "tail": "loved"
+    },
+    {
+      "score": 0.42787081003189087,
+      "head": "PersonX sleeps with her lover",
+      "relation": "xEffect",
+      "tail": "gets pregnant"
+    },
+    {
+      "score": 0.42686188220977783,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xWant",
+      "tail": "to marry PersonY"
+    },
+    {
+      "score": 0.42686188220977783,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xAttr",
+      "tail": "insightful"
+    },
+    {
+      "score": 0.42686188220977783,
+      "head": "PersonX explains why she fell in love with PersonY",
+      "relation": "xReact",
+      "tail": "understood"
+    },
+    {
+      "score": 0.4234318137168884,
+      "head": "PersonX admits her love for PersonY",
+      "relation": "xAttr",
+      "tail": "romantic"
+    },
+    {
+      "score": 0.42343175411224365,
+      "head": "PersonX admits her love for PersonY",
+      "relation": "xWant",
+      "tail": "to tell PersonY how she feels"
+    },
+    {
+      "score": 0.42343175411224365,
+      "head": "PersonX admits her love for PersonY",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.42257046699523926,
+      "head": "PersonX and PersonY change from lovers to friends",
+      "relation": "xEffect",
+      "tail": "and PersonY remain friends"
+    },
+    {
+      "score": 0.4170687198638916,
+      "head": "PersonX holds back her feelings",
+      "relation": "xEffect",
+      "tail": "does not cry"
+    }
+  ],
+  "Totally understood, I meant no offense.": []
+}

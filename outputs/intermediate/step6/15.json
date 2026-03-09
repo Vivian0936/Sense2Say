@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: Do you want a Mimosa with breakfast?\nS2: No way, I feel sick from drinking so much last night.\nS1: Sometimes, a little alcohol can actually cure a hangover!",
+  "central_words": [
+    "mimosa",
+    "breakfast",
+    "illness",
+    "night",
+    "alcoholic_beverage",
+    "hangover"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ focused"
+  ],
+  "hints": [
+    "Coffee often makes people feel energized.",
+    "Coffee often makes people feel alert.",
+    "Coffee often makes people feel focused."
+  ],
+  "response": "I totally get that—I'm usually the same way after a night of drinking. How about we switch out the Mimosa for a cup of coffee? It might help you feel more energized and focused."
+}

@@ -1,0 +1,450 @@
+{
+  "Hi, I would like to apply for a job.": [
+    {
+      "score": 0.5081386566162109,
+      "head": "PersonX wants to apply for the job",
+      "relation": "xIntent",
+      "tail": "to make a change"
+    },
+    {
+      "score": 0.5081385374069214,
+      "head": "PersonX wants to apply for the job",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4767972230911255,
+      "head": "PersonX does apply for the job",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.4767972230911255,
+      "head": "PersonX does apply for the job",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.4398890733718872,
+      "head": "PersonX wants to help PersonY find employment",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.4398890733718872,
+      "head": "PersonX wants to help PersonY find employment",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.4398890733718872,
+      "head": "PersonX wants to help PersonY find employment",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.4343641996383667,
+      "head": "PersonX is seeking a job",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.4300842881202698,
+      "head": "PersonX is looking for job",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4300842881202698,
+      "head": "PersonX is looking for job",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.4273761510848999,
+      "head": "PersonX has been looking for a job",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.42647767066955566,
+      "head": "PersonX wants PersonY to find a job",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.4261952042579651,
+      "head": "PersonX wants to find a job",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.4261952042579651,
+      "head": "PersonX wants to find a job",
+      "relation": "xIntent",
+      "tail": "to support himself"
+    },
+    {
+      "score": 0.4261952042579651,
+      "head": "PersonX wants to find a job",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4261952042579651,
+      "head": "PersonX wants to find a job",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.42299896478652954,
+      "head": "PersonX filled out a job application",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.41185545921325684,
+      "head": "PersonX is looking for a new job",
+      "relation": "xIntent",
+      "tail": "to be more independent"
+    },
+    {
+      "score": 0.41185545921325684,
+      "head": "PersonX is looking for a new job",
+      "relation": "xIntent",
+      "tail": "to earn more money"
+    },
+    {
+      "score": 0.4117387533187866,
+      "head": "PersonX applied for a job",
+      "relation": "xWant",
+      "tail": "to get the job"
+    }
+  ],
+  "Great, we are actually hiring for a dishwasher position right now. It is yours if you want it.": [
+    {
+      "score": 0.4384901523590088,
+      "head": "PersonX buys a new dishwasher",
+      "relation": "xIntent",
+      "tail": "to make her house cleaner"
+    },
+    {
+      "score": 0.42144906520843506,
+      "head": "PersonX has the dishwasher on",
+      "relation": "xIntent",
+      "tail": "to clean the dishes"
+    },
+    {
+      "score": 0.3899970054626465,
+      "head": "PersonX loads the dishwasher",
+      "relation": "xIntent",
+      "tail": "to help out"
+    },
+    {
+      "score": 0.3899970054626465,
+      "head": "PersonX loads the dishwasher",
+      "relation": "xIntent",
+      "tail": "to be efficient"
+    },
+    {
+      "score": 0.38879597187042236,
+      "head": "PersonX volunteers to wash the dishes",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.3812258839607239,
+      "head": "PersonX puts the dishes in the dishwasher",
+      "relation": "xIntent",
+      "tail": "to keep the house clean"
+    },
+    {
+      "score": 0.37589508295059204,
+      "head": "PersonX volunteers to wash the dirty dishes",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.37589508295059204,
+      "head": "PersonX volunteers to wash the dirty dishes",
+      "relation": "xNeed",
+      "tail": "to be able to wash dishes"
+    },
+    {
+      "score": 0.3739382028579712,
+      "head": "PersonX shows up to fix the dishwasher",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.37370622158050537,
+      "head": "PersonX is interested in a new job",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3733120560646057,
+      "head": "PersonX fixes the dishwasher",
+      "relation": "xIntent",
+      "tail": "to help his family"
+    },
+    {
+      "score": 0.37008655071258545,
+      "head": "PersonX is looking for a new job",
+      "relation": "xIntent",
+      "tail": "to be more independent"
+    },
+    {
+      "score": 0.37008655071258545,
+      "head": "PersonX is looking for a new job",
+      "relation": "xIntent",
+      "tail": "to earn more money"
+    },
+    {
+      "score": 0.360093355178833,
+      "head": "PersonX has been looking for a job",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.35603946447372437,
+      "head": "PersonX is seeking a job",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.35306471586227417,
+      "head": "PersonX washes dishes for five minutes",
+      "relation": "xIntent",
+      "tail": "to help"
+    },
+    {
+      "score": 0.35155850648880005,
+      "head": "PersonX finds a part-time job",
+      "relation": "xEffect",
+      "tail": "is able to pay his bills"
+    },
+    {
+      "score": 0.35155850648880005,
+      "head": "PersonX finds a part-time job",
+      "relation": "xIntent",
+      "tail": "to earn money"
+    },
+    {
+      "score": 0.35155850648880005,
+      "head": "PersonX finds a part-time job",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ],
+  "That would be great! When do I start?": [
+    {
+      "score": 0.3716684579849243,
+      "head": "PersonX starts on Monday",
+      "relation": "xIntent",
+      "tail": "to start a new job"
+    }
+  ],
+  "Tomorrow at noon!": [
+    {
+      "score": 0.5109130144119263,
+      "head": "PersonX thinks it should be tomorrow",
+      "relation": "xIntent",
+      "tail": "to be prepared for the next day"
+    },
+    {
+      "score": 0.43916940689086914,
+      "head": "PersonX finishes the job before noon",
+      "relation": "xNeed",
+      "tail": "to be on time"
+    },
+    {
+      "score": 0.4036266803741455,
+      "head": "PersonX wonders what will happen tomorrow",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.3973797559738159,
+      "head": "PersonX tells himself he'll do it tomorrow",
+      "relation": "xEffect",
+      "tail": "does it the next day"
+    },
+    {
+      "score": 0.3973797559738159,
+      "head": "PersonX tells himself he'll do it tomorrow",
+      "relation": "xNeed",
+      "tail": "to think about it"
+    },
+    {
+      "score": 0.3798927068710327,
+      "head": "PersonX thinks about tomorrow",
+      "relation": "xIntent",
+      "tail": "to prepare for the future"
+    },
+    {
+      "score": 0.3777564764022827,
+      "head": "PersonX looks forward to tomorrow",
+      "relation": "xEffect",
+      "tail": "feels better"
+    },
+    {
+      "score": 0.3735993504524231,
+      "head": "PersonX promises to come tomorrow",
+      "relation": "xIntent",
+      "tail": "to be in time for a meeting"
+    },
+    {
+      "score": 0.3700670003890991,
+      "head": "PersonX decides that today is the day",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3663528561592102,
+      "head": "PersonX has plans for tomorrow",
+      "relation": "xIntent",
+      "tail": "to be organized"
+    },
+    {
+      "score": 0.36075615882873535,
+      "head": "PersonX wonders if PersonY will be here tomorrow",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.3604433536529541,
+      "head": "PersonX makes plans for tomorrow",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.35639894008636475,
+      "head": "PersonX imagines tomorrow",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.35639894008636475,
+      "head": "PersonX imagines tomorrow",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.35315197706222534,
+      "head": "PersonX must work tomorrow",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.35315197706222534,
+      "head": "PersonX must work tomorrow",
+      "relation": "xNeed",
+      "tail": "to be scheduled to work tomorrow"
+    },
+    {
+      "score": 0.3531518578529358,
+      "head": "PersonX must work tomorrow",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.3501718044281006,
+      "head": "PersonX plans for tomorrow",
+      "relation": "xReact",
+      "tail": "confident"
+    }
+  ],
+  "Excellent, I will be here. What is the pay?": [
+    {
+      "score": 0.3817487955093384,
+      "head": "PersonX pays PersonY to visit",
+      "relation": "xNeed",
+      "tail": "to have money"
+    },
+    {
+      "score": 0.3789815902709961,
+      "head": "PersonX gets paid a visit",
+      "relation": "xWant",
+      "tail": "to spend time with his family"
+    },
+    {
+      "score": 0.3741128444671631,
+      "head": "PersonX pays in full",
+      "relation": "xIntent",
+      "tail": "to be able to pay for his future"
+    },
+    {
+      "score": 0.3724561929702759,
+      "head": "PersonX earns more than $7 an hour",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.36540114879608154,
+      "head": "PersonX pays for a course",
+      "relation": "xEffect",
+      "tail": "earns a qualification"
+    },
+    {
+      "score": 0.36540114879608154,
+      "head": "PersonX pays for a course",
+      "relation": "xNeed",
+      "tail": "to be studying"
+    },
+    {
+      "score": 0.36330950260162354,
+      "head": "PersonX is well paid",
+      "relation": "xIntent",
+      "tail": "to make money"
+    },
+    {
+      "score": 0.3554720878601074,
+      "head": "PersonX is offered a high-paying job",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3549988269805908,
+      "head": "PersonX pays PersonY a visit",
+      "relation": "xAttr",
+      "tail": "a nice guy"
+    },
+    {
+      "score": 0.3549988269805908,
+      "head": "PersonX pays PersonY a visit",
+      "relation": "xWant",
+      "tail": "to make amends"
+    },
+    {
+      "score": 0.3549988269805908,
+      "head": "PersonX pays PersonY a visit",
+      "relation": "xReact",
+      "tail": "appreciated"
+    },
+    {
+      "score": 0.35210633277893066,
+      "head": "PersonX is prepared to pay",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.35210633277893066,
+      "head": "PersonX is prepared to pay",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.3518128991127014,
+      "head": "PersonX asks for a higher wage",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.3518128991127014,
+      "head": "PersonX asks for a higher wage",
+      "relation": "xReact",
+      "tail": "valued"
+    }
+  ]
+}

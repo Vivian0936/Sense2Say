@@ -1,0 +1,104 @@
+{
+  "dialogue_id": "Robin and their friends shop around a busy store. Robin takes all the items they want to the counter and waits in line.",
+  "original_nodes": [
+    "walmart",
+    "friend",
+    "cart",
+    "item",
+    "counter",
+    "line"
+  ],
+  "refined_nodes": [
+    "Walmart",
+    "friend",
+    "shopping_cart",
+    "shopping_item",
+    "checkout_counter",
+    "checkout_line"
+  ],
+  "mapping": {
+    "walmart": "Walmart",
+    "friend": "friend",
+    "cart": "shopping_cart",
+    "item": "shopping_item",
+    "counter": "checkout_counter",
+    "line": "checkout_line"
+  },
+  "edges": [
+    {
+      "source": "confiding",
+      "target": "friend",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "checkout_line",
+      "target": "straight",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "checkout_line",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "checkout_line",
+      "target": "verse",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "checkout_counter",
+      "target": "kitchen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "checkout_counter",
+      "target": "counting",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "checkout_counter",
+      "target": "working_on",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "talk",
+      "target": "friend",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "shopping_item",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping_item",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping_item",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cartwright/n",
+      "target": "shopping_cart",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping_cart",
+      "target": "supermarket",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shopping_cart",
+      "target": "vehicle",
+      "label": "/r/IsA"
+    }
+  ]
+}

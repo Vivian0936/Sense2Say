@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: Wow that storm did a lot of damage last night! There's so much debris on this road.\nS2: I know right? I would have been freaked out if I was the one driving.\nS1: It was scary, going slow and steady was definitely a good idea.",
+  "central_words": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary_situation",
+    "slow_speed",
+    "steady_progress"
+  ],
+  "selected_inference_edges": [
+    "storm ─[/r/Desires]→ to_be_prepared_for_a_storm",
+    "storm ─[/r/HasReaction]→ scared",
+    "storm ─[/r/HasReaction]→ anxious"
+  ],
+  "hints": [
+    "Storm often comes from a desire to to be prepared for a storm.",
+    "Storm often makes people feel scared.",
+    "Storm often makes people feel anxious."
+  ],
+  "response": "You're right, it can be pretty nerve-wracking driving in a storm. Maybe consider getting a roadside emergency kit to help you feel more prepared next time; How about checking out this one on Amazon? (Link: https://www.amazon.com/Roadside-Emergency-Preparedness-Kit-Safety/dp/B078K1FVX4/ref=sr_1_1_sspa?keywords=roadside+emergency+kit&qid=1663588484&sr=8-1-spons&spla=JW-YS1.1.2.1_YX1.9.1.1.3&psc=1)"
+}

@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I had to give them all money for lunch, cost a me a fortune!",
+  "central_words": [
+    "money",
+    "lunch",
+    "fortune"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_be_adopted",
+    "dog ─[/r/HasReaction]→ happy",
+    "dog ─[/r/HasReaction]→ excited"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "dialogue_context": "S1: I have to turn the page now\nS2: I am not done reading yet.\nS1: The narrator just turned the page too.",
+  "central_words": [
+    "page",
+    "narrator"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/HasReaction]→ delicious",
+    "pizza ─[/r/Desires]→ to_eat_a_good_pizza"
+  ]
+}

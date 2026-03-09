@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Hey Austin, opened the door!\nS2: Why what do you need?\nS1: We left our toys in your room, can we get it now please?",
+  "central_words": [
+    "Austin",
+    "door",
+    "toy",
+    "room"
+  ],
+  "selected_inference_edges": [
+    "snowball ─[/r/Desires]→ to_make_a_snowball",
+    "snowball ─[/r/Desires]→ to_throw_a_snowball",
+    "snowball ─[/r/HasReaction]→ fun"
+  ],
+  "hints": [
+    "Snowball often comes from a desire to to make a snowball.",
+    "Snowball often comes from a desire to to throw a snowball.",
+    "Snowball often makes people feel fun."
+  ],
+  "response": "Of course! I'd be happy to help you find your toys. Let's have some fun while we're at it and make a snowball or two before we go.\n\n(Hints used: \"Snowball often comes from a desire to make a snowball\", \"Snowball often comes from a desire to throw a snowball\", \"Snowball often makes people feel fun.\")"
+}

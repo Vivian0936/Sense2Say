@@ -1,0 +1,48 @@
+{
+  "dialogue_id": "Quinn's brothers begged to play with Quinn's new ball. Quinn let them have it.",
+  "zero_hop_nodes": [
+    "ball",
+    "brother"
+  ],
+  "nodes": [
+    "ball",
+    "toy",
+    "round",
+    "brother",
+    "sibling",
+    "male",
+    "sister"
+  ],
+  "edges": [
+    {
+      "source": "ball",
+      "target": "round",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ball",
+      "target": "toy",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "brother",
+      "target": "sibling",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "male",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sibling",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

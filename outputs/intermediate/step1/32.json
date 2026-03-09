@@ -1,0 +1,111 @@
+{
+  "dialogue_id": "Remy invited friends over and made a small party without  his parents permission last weekend. Remy parents punished him for a week.",
+  "zero_hop_nodes": [
+    "party",
+    "weekend",
+    "awesome",
+    "cocaine",
+    "night",
+    "parent",
+    "mess"
+  ],
+  "nodes": [
+    "cocaine",
+    "sleep",
+    "dream",
+    "gathering",
+    "night",
+    "dad",
+    "celebration",
+    "chemical",
+    "weekend",
+    "party",
+    "addictive",
+    "mother",
+    "evening",
+    "mess",
+    "birthday",
+    "parent",
+    "crack",
+    "name_baby",
+    "awesome",
+    "desk"
+  ],
+  "edges": [
+    {
+      "source": "cocaine",
+      "target": "addictive",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "cocaine",
+      "target": "chemical",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "cocaine",
+      "target": "crack",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "gathering",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dad",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mother",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mess",
+      "target": "desk",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "parent",
+      "target": "name_baby",
+      "label": "/r/CapableOf"
+    }
+  ]
+}

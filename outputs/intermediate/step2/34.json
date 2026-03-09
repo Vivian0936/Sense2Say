@@ -1,0 +1,113 @@
+{
+  "dialogue_id": "Ash was driving slow and looking for obstacles. Ash ensured their safety.",
+  "original_nodes": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary",
+    "slow",
+    "steady"
+  ],
+  "refined_nodes": [
+    "storm",
+    "damage",
+    "night",
+    "debris",
+    "road",
+    "driving",
+    "scary_situation",
+    "slow_speed",
+    "steady_progress"
+  ],
+  "mapping": {
+    "storm": "storm",
+    "damage": "damage",
+    "night": "night",
+    "debris": "debris",
+    "road": "road",
+    "driving": "driving",
+    "scary": "scary_situation",
+    "slow": "slow_speed",
+    "steady": "steady_progress"
+  },
+  "edges": [
+    {
+      "source": "street",
+      "target": "road",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "damaged/a",
+      "target": "damage",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "turnpike",
+      "target": "driving",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "dangerous",
+      "target": "driving",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "road",
+      "target": "highway",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "thunderstorm",
+      "target": "storm",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "storm",
+      "target": "thunder",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "storm",
+      "target": "hurricane",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "damage",
+      "target": "break",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "driving",
+      "target": "road",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "debris",
+      "target": "orbit",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

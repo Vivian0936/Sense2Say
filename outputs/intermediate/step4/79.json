@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I have to turn the page now\nS2: I am not done reading yet.\nS1: The narrator just turned the page too.",
+  "central_words": [
+    "page",
+    "narrator"
+  ],
+  "final_edges": [
+    "page ─[/r/Desires]→ to_keep_writing",
+    "page ─[/r/LeadsTo]→ reads_the_book",
+    "page ─[/r/LeadsTo]→ reads_the_last_page",
+    "page ─[/r/Desires]→ to_be_ready_for_a_new_task",
+    "page ─[/r/Desires]→ to_read_the_newspaper",
+    "page ─[/r/Desires]→ to_be_ready_for_a_new_task",
+    "page ─[/r/Desires]→ to_read_the_newspaper",
+    "page ─[/r/LeadsTo]→ reads_the_book",
+    "page ─[/r/Desires]→ to_keep_writing",
+    "page ─[/r/HasReaction]→ absorbed",
+    "page ─[/r/LeadsTo]→ reads_the_last_page"
+  ]
+}

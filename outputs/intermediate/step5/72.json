@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I think we have come far already. Let's get back to the base.\nS2: No way. We are close to the top of the mountain.\nS1: You know that I am scared of heights.",
+  "central_words": [
+    "base",
+    "close_proximity",
+    "mountain",
+    "fear",
+    "height"
+  ],
+  "selected_inference_edges": [
+    "camping ─[/r/Desires]→ to_go_camping",
+    "camping ─[/r/HasPrerequisite]→ to_have_a_tent",
+    "camping ─[/r/HasPrerequisite]→ to_have_a_campfire"
+  ]
+}

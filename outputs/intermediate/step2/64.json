@@ -1,0 +1,61 @@
+{
+  "dialogue_id": "Addison heard Sydney's parents arguing about a divorce, and was afraid to tell Sydney.",
+  "original_nodes": [
+    "sydney",
+    "parent",
+    "divorce",
+    "afraid",
+    "upset"
+  ],
+  "refined_nodes": [
+    "Sydney",
+    "parent",
+    "divorce",
+    "fear",
+    "upset_emotion"
+  ],
+  "mapping": {
+    "sydney": "Sydney",
+    "parent": "parent",
+    "divorce": "divorce",
+    "afraid": "fear",
+    "upset": "upset_emotion"
+  },
+  "edges": [
+    {
+      "source": "name_baby",
+      "target": "parent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dad",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "separation",
+      "target": "divorce",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "divorce",
+      "target": "marriage",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "curl_curl",
+      "target": "Sydney",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "Sydney",
+      "target": "eastie/n",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

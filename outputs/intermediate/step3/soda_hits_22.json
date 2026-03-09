@@ -1,0 +1,368 @@
+{
+  "I decided to go to the outlet mall yesterday and they had a lot of sales.": [
+    {
+      "score": 0.4910687208175659,
+      "head": "PersonX and PersonY shop at the mall",
+      "relation": "xEffect",
+      "tail": "and PersonY buy something"
+    },
+    {
+      "score": 0.4910687208175659,
+      "head": "PersonX and PersonY shop at the mall",
+      "relation": "xEffect",
+      "tail": "and PersonY are seen by other shoppers"
+    },
+    {
+      "score": 0.4910687208175659,
+      "head": "PersonX and PersonY shop at the mall",
+      "relation": "xIntent",
+      "tail": "to be a part of the shopping experience"
+    },
+    {
+      "score": 0.46227729320526123,
+      "head": "PersonX goes shopping at the shopping mall",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.46198582649230957,
+      "head": "PersonX catches a sale item at the store",
+      "relation": "xIntent",
+      "tail": "to save money"
+    },
+    {
+      "score": 0.46198582649230957,
+      "head": "PersonX catches a sale item at the store",
+      "relation": "xWant",
+      "tail": "to buy the item"
+    },
+    {
+      "score": 0.45606499910354614,
+      "head": "PersonX shops at a supermarket",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.45606499910354614,
+      "head": "PersonX shops at a supermarket",
+      "relation": "xAttr",
+      "tail": "a good shopper"
+    },
+    {
+      "score": 0.4525405764579773,
+      "head": "PersonX shops at a discount",
+      "relation": "xAttr",
+      "tail": "thrifty"
+    },
+    {
+      "score": 0.4510672688484192,
+      "head": "PersonX shops in a small shop",
+      "relation": "xEffect",
+      "tail": "is impressed by the quality of the goods"
+    },
+    {
+      "score": 0.446769118309021,
+      "head": "PersonX goes shopping at Best Buy",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4435701370239258,
+      "head": "PersonX buys some items at the store",
+      "relation": "xEffect",
+      "tail": "gets a discount"
+    },
+    {
+      "score": 0.44062018394470215,
+      "head": "PersonX shops at a store",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4404414892196655,
+      "head": "PersonX was at the mall",
+      "relation": "xIntent",
+      "tail": "to go shopping"
+    },
+    {
+      "score": 0.44037288427352905,
+      "head": "PersonX shops in another store",
+      "relation": "xIntent",
+      "tail": "to try something new"
+    },
+    {
+      "score": 0.43243545293807983,
+      "head": "PersonX bought something at the store",
+      "relation": "xIntent",
+      "tail": "to be prepared for the future"
+    },
+    {
+      "score": 0.4306407570838928,
+      "head": "PersonX is in a shopping mall",
+      "relation": "xIntent",
+      "tail": "to buy a gift for his mother"
+    },
+    {
+      "score": 0.4306407570838928,
+      "head": "PersonX is in a shopping mall",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4271124601364136,
+      "head": "PersonX and PersonY in the mall",
+      "relation": "xEffect",
+      "tail": "and PersonY shop"
+    },
+    {
+      "score": 0.4265822172164917,
+      "head": "PersonX makes a good sale",
+      "relation": "xReact",
+      "tail": "successful"
+    }
+  ],
+  "Did you buy anything?": [
+    {
+      "score": 0.4069080948829651,
+      "head": "PersonX buys nothing",
+      "relation": "xIntent",
+      "tail": "to be free of material possessions"
+    },
+    {
+      "score": 0.3978468179702759,
+      "head": "PersonX bought something at the store",
+      "relation": "xIntent",
+      "tail": "to be prepared for the future"
+    },
+    {
+      "score": 0.39478814601898193,
+      "head": "PersonX regrets buying",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.39478814601898193,
+      "head": "PersonX regrets buying",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.38398444652557373,
+      "head": "PersonX has sold old things",
+      "relation": "xIntent",
+      "tail": "to start a new life"
+    },
+    {
+      "score": 0.38398444652557373,
+      "head": "PersonX has sold old things",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.37947338819503784,
+      "head": "PersonX buys new items",
+      "relation": "xEffect",
+      "tail": "has more money"
+    },
+    {
+      "score": 0.3794732689857483,
+      "head": "PersonX buys new items",
+      "relation": "xIntent",
+      "tail": "to improve his wardrobe"
+    },
+    {
+      "score": 0.37613964080810547,
+      "head": "PersonX sells everything",
+      "relation": "xIntent",
+      "tail": "to get rid of his possessions"
+    },
+    {
+      "score": 0.3728102445602417,
+      "head": "PersonX does not do any shopping",
+      "relation": "xIntent",
+      "tail": "to save money"
+    },
+    {
+      "score": 0.3671802878379822,
+      "head": "PersonX bought it at the store",
+      "relation": "xIntent",
+      "tail": "to have it"
+    },
+    {
+      "score": 0.3671802878379822,
+      "head": "PersonX bought it at the store",
+      "relation": "xEffect",
+      "tail": "has a receipt"
+    },
+    {
+      "score": 0.3663111925125122,
+      "head": "PersonX went shopping",
+      "relation": "xIntent",
+      "tail": "to buy something"
+    },
+    {
+      "score": 0.36586135625839233,
+      "head": "PersonX buys things",
+      "relation": "xIntent",
+      "tail": "to be comfortable"
+    },
+    {
+      "score": 0.36474502086639404,
+      "head": "PersonX buys expensive items",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.361519992351532,
+      "head": "PersonX buys a bunch of stuff",
+      "relation": "xIntent",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.3615199327468872,
+      "head": "PersonX buys a bunch of stuff",
+      "relation": "xIntent",
+      "tail": "to have fun"
+    },
+    {
+      "score": 0.36151301860809326,
+      "head": "PersonX buys some items at the store",
+      "relation": "xEffect",
+      "tail": "gets a discount"
+    },
+    {
+      "score": 0.3611510396003723,
+      "head": "PersonX makes no purchase",
+      "relation": "xReact",
+      "tail": "empty"
+    },
+    {
+      "score": 0.3584998846054077,
+      "head": "PersonX goes shopping at Best Buy",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ],
+  "We were walking by American Eagle Outfitters when we saw the cutest dress on a mannequin in the window.": [
+    {
+      "score": 0.4945356845855713,
+      "head": "PersonX finds a wonderful dress",
+      "relation": "xAttr",
+      "tail": "fashion-conscious"
+    },
+    {
+      "score": 0.4945356845855713,
+      "head": "PersonX finds a wonderful dress",
+      "relation": "xNeed",
+      "tail": "to be in the mood for a dress"
+    },
+    {
+      "score": 0.48516833782196045,
+      "head": "PersonX dresses oddly",
+      "relation": "xNeed",
+      "tail": "to be wearing something weird"
+    },
+    {
+      "score": 0.4661490321159363,
+      "head": "PersonX dresses in the classic clothing",
+      "relation": "xIntent",
+      "tail": "to look like a classic character"
+    },
+    {
+      "score": 0.4661490321159363,
+      "head": "PersonX dresses in the classic clothing",
+      "relation": "xAttr",
+      "tail": "conservative"
+    },
+    {
+      "score": 0.4661489725112915,
+      "head": "PersonX dresses in the classic clothing",
+      "relation": "xIntent",
+      "tail": "to be more classic"
+    },
+    {
+      "score": 0.4661489725112915,
+      "head": "PersonX dresses in the classic clothing",
+      "relation": "xIntent",
+      "tail": "to fit in"
+    },
+    {
+      "score": 0.4594956636428833,
+      "head": "PersonX dresses in weird clothes",
+      "relation": "xReact",
+      "tail": "weird"
+    },
+    {
+      "score": 0.4594956636428833,
+      "head": "PersonX dresses in weird clothes",
+      "relation": "xWant",
+      "tail": "to dress more appropriately"
+    },
+    {
+      "score": 0.4565339684486389,
+      "head": "PersonX compliments PersonY’s dress",
+      "relation": "xNeed",
+      "tail": "to have seen PersonY’s dress"
+    },
+    {
+      "score": 0.45653390884399414,
+      "head": "PersonX compliments PersonY’s dress",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.4516902565956116,
+      "head": "PersonX mends PersonY's dress",
+      "relation": "xIntent",
+      "tail": "to be a good friend"
+    },
+    {
+      "score": 0.45022493600845337,
+      "head": "PersonX dresses in a special outfit",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.45022493600845337,
+      "head": "PersonX dresses in a special outfit",
+      "relation": "xReact",
+      "tail": "special"
+    },
+    {
+      "score": 0.4472459554672241,
+      "head": "PersonX wears a fancy dress",
+      "relation": "xAttr",
+      "tail": "sophisticated"
+    },
+    {
+      "score": 0.4471965432167053,
+      "head": "PersonX dresses very up-to-date",
+      "relation": "xIntent",
+      "tail": "to impress people"
+    },
+    {
+      "score": 0.4471965432167053,
+      "head": "PersonX dresses very up-to-date",
+      "relation": "xNeed",
+      "tail": "to have the clothes"
+    },
+    {
+      "score": 0.4409382939338684,
+      "head": "PersonX wears a flashy dress",
+      "relation": "xIntent",
+      "tail": "to be noticed"
+    },
+    {
+      "score": 0.4383905529975891,
+      "head": "PersonX dresses in fashionable clothes",
+      "relation": "xNeed",
+      "tail": "to be interested in fashion"
+    },
+    {
+      "score": 0.4383905529975891,
+      "head": "PersonX dresses in fashionable clothes",
+      "relation": "xNeed",
+      "tail": "to have a wardrobe"
+    }
+  ]
+}

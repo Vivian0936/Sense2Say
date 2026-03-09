@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I decided to go to the outlet mall yesterday and they had a lot of sales.\nS2: Did you buy anything?\nS1: We were walking by American Eagle Outfitters when we saw the cutest dress on a mannequin in the window.",
+  "central_words": [
+    "outlet_store",
+    "shopping_mall",
+    "sale_event",
+    "American_brand",
+    "American_Eagle_Outfitters",
+    "clothing_store",
+    "attractive",
+    "dress",
+    "mannequin",
+    "store_window"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/Desires]→ to_get_fixed",
+    "car ─[/r/HasPrerequisite]→ to_have_a_mechanic_check_it"
+  ]
+}

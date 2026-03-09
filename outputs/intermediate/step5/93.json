@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: You should have these tickets Skylar.\nS2: Thank you Sasha you are such a good friend.\nS1: I just hope you and your family can enjoy the show from a good seat.",
+  "central_words": [
+    "ticket",
+    "Skylar",
+    "Sasha",
+    "friend",
+    "family",
+    "seat"
+  ],
+  "selected_inference_edges": [
+    "caffeine ─[/r/HasReaction]→ alert",
+    "caffeine ─[/r/HasReaction]→ awake",
+    "caffeine ─[/r/HasReaction]→ jittery"
+  ]
+}

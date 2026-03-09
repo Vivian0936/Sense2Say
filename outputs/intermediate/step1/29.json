@@ -1,0 +1,41 @@
+{
+  "dialogue_id": "Kendall rubbed Sydney's chin for good luck, which Sydney thought was a very odd gesture.",
+  "zero_hop_nodes": [
+    "kendall",
+    "chin",
+    "luck",
+    "weird"
+  ],
+  "nodes": [
+    "weird",
+    "unpredictable",
+    "chin",
+    "neck",
+    "fortune",
+    "chance",
+    "luck",
+    "kendall"
+  ],
+  "edges": [
+    {
+      "source": "unpredictable",
+      "target": "luck",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "chin",
+      "target": "neck",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fortune",
+      "target": "luck",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "chance",
+      "target": "luck",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

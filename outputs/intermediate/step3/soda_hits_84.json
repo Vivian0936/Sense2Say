@@ -1,0 +1,396 @@
+{
+  "I'd like to run as class president.": [
+    {
+      "score": 0.6025390625,
+      "head": "PersonX runs for class president",
+      "relation": "xIntent",
+      "tail": "to make a difference"
+    },
+    {
+      "score": 0.6025390625,
+      "head": "PersonX runs for class president",
+      "relation": "xWant",
+      "tail": "to win"
+    },
+    {
+      "score": 0.6025390625,
+      "head": "PersonX runs for class president",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.5924391746520996,
+      "head": "PersonX runs for the class president",
+      "relation": "xWant",
+      "tail": "to be a good student"
+    },
+    {
+      "score": 0.5889801979064941,
+      "head": "PersonX decides to run for class president",
+      "relation": "xReact",
+      "tail": "powerful"
+    },
+    {
+      "score": 0.5889801979064941,
+      "head": "PersonX decides to run for class president",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.5889801979064941,
+      "head": "PersonX decides to run for class president",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.560160219669342,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.5601601600646973,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "powerful"
+    },
+    {
+      "score": 0.5601601004600525,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5488666296005249,
+      "head": "PersonX wants to become president",
+      "relation": "xIntent",
+      "tail": "to make a difference"
+    },
+    {
+      "score": 0.5449411869049072,
+      "head": "PersonX is elected class president",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.5146539211273193,
+      "head": "PersonX wants to run for president",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.501898467540741,
+      "head": "PersonX runs for school president",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.501898467540741,
+      "head": "PersonX runs for school president",
+      "relation": "xIntent",
+      "tail": "to make a difference"
+    },
+    {
+      "score": 0.5018984079360962,
+      "head": "PersonX runs for school president",
+      "relation": "xIntent",
+      "tail": "to be the leader of the school"
+    },
+    {
+      "score": 0.4601284861564636,
+      "head": "PersonX becomes the president",
+      "relation": "xIntent",
+      "tail": "to be the leader"
+    },
+    {
+      "score": 0.4598342776298523,
+      "head": "PersonX will run for president",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.4474676847457886,
+      "head": "PersonX becomes President",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4457509517669678,
+      "head": "PersonX prepares to run for president",
+      "relation": "xReact",
+      "tail": "confident"
+    }
+  ],
+  "That is a hard job. Are you sure you can handle it?": [
+    {
+      "score": 0.39643287658691406,
+      "head": "PersonX can't hold down a job",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.3888533115386963,
+      "head": "PersonX needs a part-time job",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.3888533115386963,
+      "head": "PersonX needs a part-time job",
+      "relation": "xNeed",
+      "tail": "to apply for a job"
+    },
+    {
+      "score": 0.3870965242385864,
+      "head": "PersonX takes a job as a shopkeeper",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3870965242385864,
+      "head": "PersonX takes a job as a shopkeeper",
+      "relation": "xAttr",
+      "tail": "good at business"
+    },
+    {
+      "score": 0.3868957757949829,
+      "head": "PersonX considers taking up the job",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.3868955969810486,
+      "head": "PersonX considers taking up the job",
+      "relation": "xNeed",
+      "tail": "to be thinking about it"
+    },
+    {
+      "score": 0.37891316413879395,
+      "head": "PersonX is concerned about the job",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.37830454111099243,
+      "head": "PersonX get the job",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.37830454111099243,
+      "head": "PersonX get the job",
+      "relation": "xIntent",
+      "tail": "to work in a new environment"
+    },
+    {
+      "score": 0.3781459927558899,
+      "head": "PersonX worries about a job",
+      "relation": "xIntent",
+      "tail": "to be able to pay the bills"
+    },
+    {
+      "score": 0.3745374083518982,
+      "head": "PersonX is worried about the job",
+      "relation": "xIntent",
+      "tail": "to do a good job"
+    },
+    {
+      "score": 0.3743376135826111,
+      "head": "PersonX holds down a job",
+      "relation": "xIntent",
+      "tail": "to be a responsible adult"
+    },
+    {
+      "score": 0.3739861249923706,
+      "head": "PersonX works a part-time job",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.3731977939605713,
+      "head": "PersonX works a factory job",
+      "relation": "xAttr",
+      "tail": "hardworking"
+    },
+    {
+      "score": 0.3729383945465088,
+      "head": "PersonX says yes to the job",
+      "relation": "xNeed",
+      "tail": "to have a job"
+    },
+    {
+      "score": 0.37284624576568604,
+      "head": "PersonX is very upset about the job",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.37284624576568604,
+      "head": "PersonX is very upset about the job",
+      "relation": "xAttr",
+      "tail": "moody"
+    },
+    {
+      "score": 0.37133562564849854,
+      "head": "PersonX finds a part-time job",
+      "relation": "xEffect",
+      "tail": "is able to pay his bills"
+    },
+    {
+      "score": 0.37133562564849854,
+      "head": "PersonX finds a part-time job",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ],
+  "I'm sure I can. It will be good practice for my future.": [
+    {
+      "score": 0.39913415908813477,
+      "head": "PersonX says he can do it",
+      "relation": "xAttr",
+      "tail": "capable"
+    },
+    {
+      "score": 0.39913415908813477,
+      "head": "PersonX says he can do it",
+      "relation": "xEffect",
+      "tail": "is able to complete the task"
+    }
+  ],
+  "What would you like to be after we graduate?": [
+    {
+      "score": 0.39204537868499756,
+      "head": "PersonX graduates from an excellent university",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.39204537868499756,
+      "head": "PersonX graduates from an excellent university",
+      "relation": "xNeed",
+      "tail": "to apply"
+    }
+  ],
+  "I would like to go into politics. I find this very interesting.": [
+    {
+      "score": 0.5019079446792603,
+      "head": "PersonX is interested in politics",
+      "relation": "xWant",
+      "tail": "to be a politician"
+    },
+    {
+      "score": 0.5019079446792603,
+      "head": "PersonX is interested in politics",
+      "relation": "xEffect",
+      "tail": "gets involved in politics"
+    },
+    {
+      "score": 0.5019079446792603,
+      "head": "PersonX is interested in politics",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.47447800636291504,
+      "head": "PersonX becomes interested in politics",
+      "relation": "xReact",
+      "tail": "encouraged"
+    },
+    {
+      "score": 0.4223107099533081,
+      "head": "PersonX intends to enter politics",
+      "relation": "xNeed",
+      "tail": "to want to enter politics"
+    },
+    {
+      "score": 0.4223107099533081,
+      "head": "PersonX intends to enter politics",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4223107099533081,
+      "head": "PersonX intends to enter politics",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.41151952743530273,
+      "head": "PersonX studies political science",
+      "relation": "xIntent",
+      "tail": "to understand the world"
+    },
+    {
+      "score": 0.41151952743530273,
+      "head": "PersonX studies political science",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.41151952743530273,
+      "head": "PersonX studies political science",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.41084539890289307,
+      "head": "PersonX and PersonY talk about politics",
+      "relation": "xIntent",
+      "tail": "to understand PersonY"
+    },
+    {
+      "score": 0.4108453392982483,
+      "head": "PersonX and PersonY talk about politics",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.40302562713623047,
+      "head": "PersonX wants to join a political party",
+      "relation": "xIntent",
+      "tail": "to change the system"
+    },
+    {
+      "score": 0.3955804109573364,
+      "head": "PersonX decides to go into politics",
+      "relation": "xReact",
+      "tail": "inspired"
+    },
+    {
+      "score": 0.3955804109573364,
+      "head": "PersonX decides to go into politics",
+      "relation": "xReact",
+      "tail": "fulfilled"
+    },
+    {
+      "score": 0.390330970287323,
+      "head": "PersonX talks about politics",
+      "relation": "xIntent",
+      "tail": "to influence people"
+    },
+    {
+      "score": 0.38971883058547974,
+      "head": "PersonX suggests that PersonY enter politics",
+      "relation": "xIntent",
+      "tail": "to be involved in politics"
+    },
+    {
+      "score": 0.38971883058547974,
+      "head": "PersonX suggests that PersonY enter politics",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.38971883058547974,
+      "head": "PersonX suggests that PersonY enter politics",
+      "relation": "xNeed",
+      "tail": "to have an idea"
+    },
+    {
+      "score": 0.38550055027008057,
+      "head": "PersonX discusses politics",
+      "relation": "xNeed",
+      "tail": "to have a conversation with someone"
+    }
+  ]
+}

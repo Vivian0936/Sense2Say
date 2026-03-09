@@ -1,0 +1,260 @@
+{
+  "I hear millions of people voted illegally.": [
+    {
+      "score": 0.4160480499267578,
+      "head": "PersonX votes for a law",
+      "relation": "xIntent",
+      "tail": "to help people"
+    },
+    {
+      "score": 0.39258408546447754,
+      "head": "PersonX is in the country illegally",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.378864049911499,
+      "head": "PersonX has the right to vote",
+      "relation": "xIntent",
+      "tail": "to be part of the community"
+    },
+    {
+      "score": 0.378864049911499,
+      "head": "PersonX has the right to vote",
+      "relation": "xNeed",
+      "tail": "to be eligible to vote"
+    },
+    {
+      "score": 0.378864049911499,
+      "head": "PersonX has the right to vote",
+      "relation": "xIntent",
+      "tail": "to be a citizen"
+    },
+    {
+      "score": 0.37311697006225586,
+      "head": "PersonX votes for the government",
+      "relation": "xAttr",
+      "tail": "patriotic"
+    },
+    {
+      "score": 0.3652125597000122,
+      "head": "PersonX votes in the U.S. election",
+      "relation": "xAttr",
+      "tail": "democratic"
+    },
+    {
+      "score": 0.3566315174102783,
+      "head": "PersonX votes at the polls",
+      "relation": "xEffect",
+      "tail": "votes for the winning candidate"
+    }
+  ],
+  "Who did you hear that from?": [
+    {
+      "score": 0.39916735887527466,
+      "head": "PersonX heard an urban legend",
+      "relation": "xWant",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.39738011360168457,
+      "head": "PersonX heard a rumor",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.39738011360168457,
+      "head": "PersonX heard a rumor",
+      "relation": "xReact",
+      "tail": "confused"
+    },
+    {
+      "score": 0.39738011360168457,
+      "head": "PersonX heard a rumor",
+      "relation": "xWant",
+      "tail": "to find out the truth"
+    },
+    {
+      "score": 0.3892281651496887,
+      "head": "PersonX hears a joke on the radio",
+      "relation": "xEffect",
+      "tail": "laughs"
+    },
+    {
+      "score": 0.3631507158279419,
+      "head": "PersonX hears the shocking news",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.35950565338134766,
+      "head": "PersonX hears about this story",
+      "relation": "xEffect",
+      "tail": "is impressed"
+    },
+    {
+      "score": 0.35950565338134766,
+      "head": "PersonX hears about this story",
+      "relation": "xReact",
+      "tail": "entertained"
+    },
+    {
+      "score": 0.358540415763855,
+      "head": "PersonX had heard about it",
+      "relation": "xAttr",
+      "tail": "informed"
+    },
+    {
+      "score": 0.35313570499420166,
+      "head": "PersonX said \"I'll pay for that\"",
+      "relation": "xIntent",
+      "tail": "to help the person"
+    },
+    {
+      "score": 0.3526366353034973,
+      "head": "PersonX hears a funny story",
+      "relation": "xIntent",
+      "tail": "to laugh"
+    },
+    {
+      "score": 0.3515856862068176,
+      "head": "PersonX heard PersonY say something",
+      "relation": "xEffect",
+      "tail": "learns something about PersonY"
+    },
+    {
+      "score": 0.3515856862068176,
+      "head": "PersonX heard PersonY say something",
+      "relation": "xWant",
+      "tail": "to say something"
+    },
+    {
+      "score": 0.3501298427581787,
+      "head": "PersonX deserved to hear",
+      "relation": "xEffect",
+      "tail": "is happy"
+    }
+  ],
+  "From the President of the United States. Those votes shouldn't count.": [
+    {
+      "score": 0.5938847064971924,
+      "head": "PersonX votes for the president",
+      "relation": "xIntent",
+      "tail": "to be involved in the process"
+    },
+    {
+      "score": 0.5874710083007812,
+      "head": "PersonX votes in the U.S. election",
+      "relation": "xAttr",
+      "tail": "democratic"
+    },
+    {
+      "score": 0.5798947811126709,
+      "head": "PersonX votes for president",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5798947811126709,
+      "head": "PersonX votes for president",
+      "relation": "xIntent",
+      "tail": "to be in charge"
+    },
+    {
+      "score": 0.574358344078064,
+      "head": "PersonX votes in a presidential election",
+      "relation": "xIntent",
+      "tail": "to vote"
+    },
+    {
+      "score": 0.5513489246368408,
+      "head": "PersonX votes for the presidential candidate",
+      "relation": "xIntent",
+      "tail": "to support the candidate"
+    },
+    {
+      "score": 0.5513488054275513,
+      "head": "PersonX votes for the presidential candidate",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.529735803604126,
+      "head": "PersonX votes in the election",
+      "relation": "xIntent",
+      "tail": "to vote"
+    },
+    {
+      "score": 0.5297356843948364,
+      "head": "PersonX votes in the election",
+      "relation": "xAttr",
+      "tail": "a good citizen"
+    },
+    {
+      "score": 0.5204027891159058,
+      "head": "PersonX votes at the polls",
+      "relation": "xEffect",
+      "tail": "votes for the winning candidate"
+    },
+    {
+      "score": 0.5128754377365112,
+      "head": "PersonX votes in election",
+      "relation": "xIntent",
+      "tail": "to be a part of the community"
+    },
+    {
+      "score": 0.5049549341201782,
+      "head": "PersonX votes for the government",
+      "relation": "xAttr",
+      "tail": "patriotic"
+    },
+    {
+      "score": 0.47842729091644287,
+      "head": "PersonX votes for Hillary Clinton",
+      "relation": "xIntent",
+      "tail": "to be politically active"
+    },
+    {
+      "score": 0.45857053995132446,
+      "head": "PersonX votes for Hillary",
+      "relation": "xIntent",
+      "tail": "to support Hillary"
+    },
+    {
+      "score": 0.44695961475372314,
+      "head": "PersonX votes for a law",
+      "relation": "xIntent",
+      "tail": "to help people"
+    },
+    {
+      "score": 0.4328426122665405,
+      "head": "PersonX votes Democratic",
+      "relation": "xIntent",
+      "tail": "to vote for a Democratic candidate"
+    },
+    {
+      "score": 0.43256133794784546,
+      "head": "PersonX voted for the measure",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.43256133794784546,
+      "head": "PersonX voted for the measure",
+      "relation": "xIntent",
+      "tail": "to protect the environment"
+    },
+    {
+      "score": 0.4325612783432007,
+      "head": "PersonX voted for the measure",
+      "relation": "xEffect",
+      "tail": "is pleased"
+    },
+    {
+      "score": 0.42891180515289307,
+      "head": "PersonX votes for the Republican Party",
+      "relation": "xIntent",
+      "tail": "to support the Republican Party"
+    }
+  ]
+}

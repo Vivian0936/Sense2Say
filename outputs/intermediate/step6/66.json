@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I feel hungry.\nS2: Yea, its almost dinner time.\nS1: I haven't eaten in about 6 hours.\nS2: Me neither. Its time to eat.\nS1: Well my stomach is growling.",
+  "central_words": [
+    "hunger",
+    "meal",
+    "stomach"
+  ],
+  "selected_inference_edges": [
+    "dinner ─[/r/LeadsTo]→ eats_dinner",
+    "dinner ─[/r/Desires]→ to_eat_something",
+    "dinner ─[/r/HasReaction]→ content"
+  ],
+  "hints": [
+    "Dinner can lead to eats dinner.",
+    "Dinner often comes from a desire to to eat something.",
+    "Dinner often makes people feel content."
+  ],
+  "response": "Let's grab something quick—I'm starving too. How about we find a place nearby to eat and get some delicious food?"
+}

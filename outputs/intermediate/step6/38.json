@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: So a part of my tooth fell out and Kendall as a joke put money under my pillow.",
+  "central_words": [
+    "tooth",
+    "kendall",
+    "joke",
+    "money",
+    "pillow"
+  ],
+  "selected_inference_edges": [
+    "sick ─[/r/HasReaction]→ worried",
+    "sick ─[/r/HasReaction]→ scared",
+    "sick ─[/r/Desires]→ to_get_better"
+  ],
+  "hints": [
+    "Sick often makes people feel worried.",
+    "Sick often makes people feel scared.",
+    "Sick often comes from a desire to to get better."
+  ],
+  "response": "I'm sorry to hear that your tooth fell out. It's definitely not funny to put money under your pillow, especially in situations like this. How are you feeling, and have you talked to your parents about it? It's important to take care of yourself and get the proper help."
+}

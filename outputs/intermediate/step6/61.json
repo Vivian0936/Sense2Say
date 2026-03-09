@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: That contract was tough to read.\nS2: I know, I just skimmed over it and got confused.\nS1: I just hope that I didn't miss anything that will hurt me.\nS2: I think will be fine it was just a lot of technical talk.\nS1: Yeah, we've got this.",
+  "central_words": [
+    "contract",
+    "challenging_contract",
+    "agreement",
+    "technical_aspect",
+    "discussion"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasProperty]→ contains_caffeine",
+    "coffee ─[/r/Desires]→ to_drink_coffee",
+    "coffee ─[/r/LeadsTo]→ is_awake"
+  ],
+  "hints": [
+    "Coffee shows you're contains caffeine.",
+    "Coffee often comes from a desire to to drink coffee.",
+    "Coffee can lead to is awake."
+  ],
+  "response": "You know what'd help clear that up? Grabbing a cup of coffee and going over it together. That way, we can make sure we didn't miss anything important."
+}

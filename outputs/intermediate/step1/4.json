@@ -1,0 +1,72 @@
+{
+  "dialogue_id": "Carson showed their daughter how to ride a bike at his own prior training time at Sakaja.",
+  "zero_hop_nodes": [
+    "bike",
+    "daughter",
+    "lovely",
+    "prior",
+    "training"
+  ],
+  "nodes": [
+    "prior",
+    "street",
+    "daughter",
+    "female",
+    "transport",
+    "scooter",
+    "lovely",
+    "exercising",
+    "getting_exercise",
+    "bike",
+    "child",
+    "training",
+    "girl"
+  ],
+  "edges": [
+    {
+      "source": "daughter",
+      "target": "female",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "daughter",
+      "target": "girl",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "daughter",
+      "target": "child",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "female",
+      "target": "girl",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "scooter",
+      "target": "bike",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bike",
+      "target": "street",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bike",
+      "target": "transport",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "training",
+      "target": "exercising",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "training",
+      "target": "getting_exercise",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "Life is too stressful these days and today's events underscored that.": [
+    {
+      "score": 0.447640597820282,
+      "head": "PersonX lives a stressful life",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.447640597820282,
+      "head": "PersonX lives a stressful life",
+      "relation": "xReact",
+      "tail": "stressed"
+    },
+    {
+      "score": 0.4054877758026123,
+      "head": "PersonX's job is stressful",
+      "relation": "xEffect",
+      "tail": "is stressed"
+    },
+    {
+      "score": 0.3999921679496765,
+      "head": "PersonX experiences stress",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.39827990531921387,
+      "head": "PersonX feels stress",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.39827990531921387,
+      "head": "PersonX feels stress",
+      "relation": "xWant",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.3982797861099243,
+      "head": "PersonX feels stress",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.3744988441467285,
+      "head": "PersonX feels stressed",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.3744988441467285,
+      "head": "PersonX feels stressed",
+      "relation": "xEffect",
+      "tail": "has a headache"
+    },
+    {
+      "score": 0.37408262491226196,
+      "head": "PersonX reflects on events of the day",
+      "relation": "xIntent",
+      "tail": "to remember the day"
+    },
+    {
+      "score": 0.3690069317817688,
+      "head": "PersonX experiences a lot of stress",
+      "relation": "xWant",
+      "tail": "to be more relaxed"
+    },
+    {
+      "score": 0.36805450916290283,
+      "head": "PersonX laments about life",
+      "relation": "xReact",
+      "tail": "discouraged"
+    },
+    {
+      "score": 0.362448513507843,
+      "head": "PersonX dies of stress",
+      "relation": "xEffect",
+      "tail": "is laid to rest"
+    },
+    {
+      "score": 0.3594696521759033,
+      "head": "PersonX decides that today is the day",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3536575436592102,
+      "head": "PersonX has an eventful day",
+      "relation": "xIntent",
+      "tail": "to have a fun day"
+    },
+    {
+      "score": 0.3534773588180542,
+      "head": "PersonX comforts PersonY in time of crisis",
+      "relation": "xEffect",
+      "tail": "gains a friend"
+    },
+    {
+      "score": 0.35328054428100586,
+      "head": "PersonX is under stress",
+      "relation": "xReact",
+      "tail": "frustrated"
+    }
+  ],
+  "I'm sorry to hear that you're not doing so well. How have you been handling this?": [],
+  "I went to the bar, got drunk and ended up crying over my beer.": [
+    {
+      "score": 0.42641711235046387,
+      "head": "PersonX was hurt from drinking",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.40961015224456787,
+      "head": "PersonX drank many beers",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3946610689163208,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xAttr",
+      "tail": "impulsive"
+    },
+    {
+      "score": 0.3946610689163208,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xAttr",
+      "tail": "a troublemaker"
+    },
+    {
+      "score": 0.3946610689163208,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3850979804992676,
+      "head": "PersonX and PersonY drink at a bar",
+      "relation": "xReact",
+      "tail": "intoxicated"
+    },
+    {
+      "score": 0.3825327157974243,
+      "head": "PersonX had a glass of beer",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.37665116786956787,
+      "head": "PersonX and PersonY are drinking in a bar",
+      "relation": "xIntent",
+      "tail": "to drink and PersonY wants to have fun"
+    },
+    {
+      "score": 0.37665116786956787,
+      "head": "PersonX and PersonY are drinking in a bar",
+      "relation": "xIntent",
+      "tail": "to relax and PersonY wants to meet new people"
+    },
+    {
+      "score": 0.37646234035491943,
+      "head": "PersonX hurts someone while drunk",
+      "relation": "xEffect",
+      "tail": "is in trouble with the law"
+    },
+    {
+      "score": 0.35243022441864014,
+      "head": "PersonX \"drinks to get drunk\"",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    }
+  ]
+}

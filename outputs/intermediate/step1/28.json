@@ -1,0 +1,40 @@
+{
+  "dialogue_id": "Ash asked dad for some advice on dating, but dad was too embarrassed to reply.",
+  "zero_hop_nodes": [
+    "dad",
+    "charming",
+    "technique",
+    "young",
+    "proud",
+    "strange",
+    "embarrassed"
+  ],
+  "nodes": [
+    "father",
+    "embarrassed",
+    "charming",
+    "dad",
+    "technique",
+    "proud",
+    "strange",
+    "parent",
+    "young"
+  ],
+  "edges": [
+    {
+      "source": "father",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "father",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dad",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

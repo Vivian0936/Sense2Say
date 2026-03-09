@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: I hope my ball ends up being okay.\nS2: Why wouldn't it be okay?\nS1: Well my brothers had asked if they could play with it.",
+  "central_words": [
+    "ball",
+    "brother"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_play_fetch",
+    "dog ─[/r/Desires]→ to_play_tug-of-war",
+    "dog ─[/r/Desires]→ to_play_"
+  ],
+  "hints": [
+    "Dog often comes from a desire to to play fetch.",
+    "Dog often comes from a desire to to play tug-of-war.",
+    "Dog often comes from a desire to to play ."
+  ],
+  "response": "Oh, I get it. Brothers can be rough sometimes. Hopefully, the ball holds up—maybe you could teach them a new game to keep it in good condition?"
+}

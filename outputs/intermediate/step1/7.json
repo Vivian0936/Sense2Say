@@ -1,0 +1,47 @@
+{
+  "dialogue_id": "Bailey had a huge crush on Kendall and took her to the movies.",
+  "zero_hop_nodes": [
+    "huge",
+    "crush",
+    "kendall",
+    "movie"
+  ],
+  "nodes": [
+    "crush",
+    "huge",
+    "theater",
+    "actor",
+    "smash",
+    "squish/v",
+    "film",
+    "movie",
+    "kendall"
+  ],
+  "edges": [
+    {
+      "source": "crush",
+      "target": "smash",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "crush",
+      "target": "squish/v",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "theater",
+      "target": "movie",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "actor",
+      "target": "movie",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "film",
+      "target": "movie",
+      "label": "/r/IsA"
+    }
+  ]
+}

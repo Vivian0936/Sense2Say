@@ -1,0 +1,115 @@
+{
+  "dialogue_id": "Kai is an avid video gamer who accumulated multiple lives. Cameron sat down and promptly lost all of Kai's lives.",
+  "zero_hop_nodes": [
+    "cameron",
+    "favorite",
+    "video",
+    "game",
+    "avatar",
+    "break",
+    "minute",
+    "life",
+    "play"
+  ],
+  "nodes": [
+    "favorite",
+    "death",
+    "rest",
+    "football",
+    "cameron",
+    "polo",
+    "finite",
+    "smash",
+    "sixty",
+    "minute",
+    "fun",
+    "seconds",
+    "toy",
+    "video",
+    "play",
+    "break",
+    "baseball",
+    "avatar",
+    "life",
+    "time",
+    "game",
+    "water"
+  ],
+  "edges": [
+    {
+      "source": "death",
+      "target": "life",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "football",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "polo",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "finite",
+      "target": "life",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "smash",
+      "target": "break",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sixty",
+      "target": "minute",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "minute",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "minute",
+      "target": "seconds",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fun",
+      "target": "play",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "seconds",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "play",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "play",
+      "target": "game",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "break",
+      "target": "rest",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "baseball",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "life",
+      "target": "water",
+      "label": "/r/IsA"
+    }
+  ]
+}

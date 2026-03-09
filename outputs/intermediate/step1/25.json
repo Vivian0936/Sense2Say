@@ -1,0 +1,90 @@
+{
+  "dialogue_id": "Bailey was out of range for reception and kept trying the phone. Finally, Bailey got through to someone on his phone.",
+  "zero_hop_nodes": [
+    "car",
+    "foothill",
+    "phone",
+    "mile",
+    "service"
+  ],
+  "nodes": [
+    "foothill",
+    "phone",
+    "cell",
+    "call",
+    "measurement",
+    "desk",
+    "deliver",
+    "drive",
+    "kilometer",
+    "service",
+    "parking_lot",
+    "city",
+    "mile",
+    "distance",
+    "mass",
+    "car"
+  ],
+  "edges": [
+    {
+      "source": "phone",
+      "target": "call",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "phone",
+      "target": "desk",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "phone",
+      "target": "cell",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drive",
+      "target": "car",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "kilometer",
+      "target": "mile",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "service",
+      "target": "mass",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "service",
+      "target": "deliver",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parking_lot",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "parking_lot",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "city",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "mile",
+      "target": "distance",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mile",
+      "target": "measurement",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

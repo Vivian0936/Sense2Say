@@ -1,0 +1,108 @@
+{
+  "dialogue_id": "After several days of arguing with the boss, Bailey finally was exhausted. Bailey let it be.",
+  "zero_hop_nodes": [
+    "work",
+    "boss",
+    "subjective",
+    "wise",
+    "breath",
+    "job",
+    "line",
+    "worth",
+    "exhausted",
+    "boring",
+    "mediocre"
+  ],
+  "nodes": [
+    "worth",
+    "air",
+    "computer",
+    "boss",
+    "wise",
+    "exhausted",
+    "mediocre",
+    "breath",
+    "line",
+    "boring",
+    "interview",
+    "job",
+    "page_employee",
+    "computers",
+    "coast",
+    "breathless/a",
+    "verse",
+    "chief",
+    "straight",
+    "subjective",
+    "work",
+    "servant",
+    "captain"
+  ],
+  "edges": [
+    {
+      "source": "boss",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boss",
+      "target": "captain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boss",
+      "target": "page_employee",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "breath",
+      "target": "air",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breath",
+      "target": "breathless/a",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "straight",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "verse",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "interview",
+      "target": "job",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

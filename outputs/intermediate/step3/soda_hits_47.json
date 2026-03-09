@@ -1,0 +1,326 @@
+{
+  "I feel really bad about something I did today": [
+    {
+      "score": 0.4215214252471924,
+      "head": "PersonX feels bad about something",
+      "relation": "xEffect",
+      "tail": "apologizes"
+    },
+    {
+      "score": 0.4215214252471924,
+      "head": "PersonX feels bad about something",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.40475010871887207,
+      "head": "PersonX does not feel bad",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.39053815603256226,
+      "head": "PersonX lies about feeling bad",
+      "relation": "xAttr",
+      "tail": "dishonest"
+    },
+    {
+      "score": 0.37970322370529175,
+      "head": "PersonX has a bad day at work",
+      "relation": "xAttr",
+      "tail": "negative"
+    },
+    {
+      "score": 0.37911456823349,
+      "head": "PersonX is feeling bad",
+      "relation": "xEffect",
+      "tail": "is angry"
+    },
+    {
+      "score": 0.3754214644432068,
+      "head": "PersonX lies about his bad day",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.3754214644432068,
+      "head": "PersonX lies about his bad day",
+      "relation": "xIntent",
+      "tail": "to get attention"
+    },
+    {
+      "score": 0.37534868717193604,
+      "head": "PersonX feels bad",
+      "relation": "xEffect",
+      "tail": "is sad"
+    },
+    {
+      "score": 0.37534868717193604,
+      "head": "PersonX feels bad",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.36494600772857666,
+      "head": "PersonX has a bad feeling",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.3639642000198364,
+      "head": "PersonX is made to feel very bad",
+      "relation": "xAttr",
+      "tail": "insecure"
+    },
+    {
+      "score": 0.36271893978118896,
+      "head": "PersonX feels terrible about something",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.36232560873031616,
+      "head": "PersonX feels pretty bad",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3596484661102295,
+      "head": "PersonX feels guilty about something",
+      "relation": "xEffect",
+      "tail": "apologizes"
+    },
+    {
+      "score": 0.3556394577026367,
+      "head": "PersonX feels bad for PersonY",
+      "relation": "xAttr",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.35558879375457764,
+      "head": "PersonX hurts PersonY deeply",
+      "relation": "xNeed",
+      "tail": "to do something that hurt PersonY"
+    },
+    {
+      "score": 0.35002601146698,
+      "head": "PersonX feels bad about having to go",
+      "relation": "xWant",
+      "tail": "to stay home"
+    }
+  ],
+  "what did you do to feel bad?": [
+    {
+      "score": 0.402988076210022,
+      "head": "PersonX lies about feeling bad",
+      "relation": "xAttr",
+      "tail": "dishonest"
+    },
+    {
+      "score": 0.39333033561706543,
+      "head": "PersonX wonders how to apologize",
+      "relation": "xReact",
+      "tail": "apologetic"
+    },
+    {
+      "score": 0.38604652881622314,
+      "head": "PersonX does not feel bad",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.3832998275756836,
+      "head": "PersonX felt sorry for PersonY",
+      "relation": "xAttr",
+      "tail": "sympathetic"
+    },
+    {
+      "score": 0.3742492198944092,
+      "head": "PersonX feels bad about something",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.3742492198944092,
+      "head": "PersonX feels bad about something",
+      "relation": "xEffect",
+      "tail": "apologizes"
+    },
+    {
+      "score": 0.35602718591690063,
+      "head": "PersonX helped PersonY feel better",
+      "relation": "xNeed",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.35602718591690063,
+      "head": "PersonX helped PersonY feel better",
+      "relation": "xReact",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.35602718591690063,
+      "head": "PersonX helped PersonY feel better",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.35602712631225586,
+      "head": "PersonX helped PersonY feel better",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.35435158014297485,
+      "head": "PersonX feels worse than ever",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.35408151149749756,
+      "head": "PersonX feels intense sadness",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.35373973846435547,
+      "head": "PersonX is made to feel very bad",
+      "relation": "xAttr",
+      "tail": "insecure"
+    },
+    {
+      "score": 0.3535146117210388,
+      "head": "PersonX does not feel sorry",
+      "relation": "xEffect",
+      "tail": "feels no guilt"
+    },
+    {
+      "score": 0.35347187519073486,
+      "head": "PersonX felt better",
+      "relation": "xReact",
+      "tail": "happy"
+    }
+  ],
+  "I was being really mean to people at work, I just felt angry": [
+    {
+      "score": 0.43422120809555054,
+      "head": "PersonX gets angry at a colleague",
+      "relation": "xWant",
+      "tail": "to be nicer to the colleague"
+    },
+    {
+      "score": 0.43422120809555054,
+      "head": "PersonX gets angry at a colleague",
+      "relation": "xWant",
+      "tail": "to get even"
+    },
+    {
+      "score": 0.4157477021217346,
+      "head": "PersonX answers PersonY in anger",
+      "relation": "xEffect",
+      "tail": "is reprimanded by PersonY"
+    },
+    {
+      "score": 0.40665704011917114,
+      "head": "PersonX is upset over work",
+      "relation": "xIntent",
+      "tail": "to work better"
+    },
+    {
+      "score": 0.40665698051452637,
+      "head": "PersonX is upset over work",
+      "relation": "xWant",
+      "tail": "to be more productive"
+    },
+    {
+      "score": 0.40619754791259766,
+      "head": "PersonX has good reasons for being angry",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.40289556980133057,
+      "head": "PersonX harasses PersonY at work",
+      "relation": "xReact",
+      "tail": "bad"
+    },
+    {
+      "score": 0.4000394344329834,
+      "head": "PersonX got angry",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3968799114227295,
+      "head": "PersonX angers PersonY",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.39643168449401855,
+      "head": "PersonX's supervisor gets angry",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.3941498398780823,
+      "head": "PersonX gets angry at someone",
+      "relation": "xEffect",
+      "tail": "becomes more aggressive"
+    },
+    {
+      "score": 0.3935406804084778,
+      "head": "PersonX gets angry at a friend",
+      "relation": "xWant",
+      "tail": "to avoid the friend"
+    },
+    {
+      "score": 0.3935406804084778,
+      "head": "PersonX gets angry at a friend",
+      "relation": "xAttr",
+      "tail": "aggressive"
+    },
+    {
+      "score": 0.3904724717140198,
+      "head": "PersonX was very angry",
+      "relation": "xIntent",
+      "tail": "to punish someone"
+    },
+    {
+      "score": 0.3904724717140198,
+      "head": "PersonX was very angry",
+      "relation": "xEffect",
+      "tail": "is very upset"
+    },
+    {
+      "score": 0.39027929306030273,
+      "head": "PersonX expresses anger at PersonY",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.386202335357666,
+      "head": "PersonX get angry",
+      "relation": "xWant",
+      "tail": "to stay calm"
+    },
+    {
+      "score": 0.3853178024291992,
+      "head": "PersonX displays anger at PersonY",
+      "relation": "xAttr",
+      "tail": "emotional"
+    },
+    {
+      "score": 0.3852105736732483,
+      "head": "PersonX imagines that PersonY is angry",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.3852105736732483,
+      "head": "PersonX imagines that PersonY is angry",
+      "relation": "xReact",
+      "tail": "angry"
+    }
+  ]
+}

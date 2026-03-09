@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: I can't believe how long it took me to find a job. I am so thankful.\nS2: I know what you mean. When we were in school finding work seemed so easy.\nS1: They lied. I interviewed daily and I'm just finding work.",
+  "central_words": [
+    "job",
+    "gratitude",
+    "school",
+    "discovery",
+    "work",
+    "ease"
+  ],
+  "selected_inference_edges": [
+    "job ─[/r/Desires]→ to_find_a_job",
+    "job ─[/r/HasReaction]→ excited",
+    "job ─[/r/HasReaction]→ pleased"
+  ]
+}

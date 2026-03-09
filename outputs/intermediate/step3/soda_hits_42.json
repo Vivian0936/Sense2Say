@@ -1,0 +1,350 @@
+{
+  "I feel so guilty for going out with friends for a while.": [
+    {
+      "score": 0.4235736131668091,
+      "head": "PersonX feels guilty about their own feelings",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.40102386474609375,
+      "head": "PersonX likes PersonY to feel guilty",
+      "relation": "xEffect",
+      "tail": "gets what he wants"
+    },
+    {
+      "score": 0.39754700660705566,
+      "head": "PersonX feels guilty about everything",
+      "relation": "xWant",
+      "tail": "to be good"
+    },
+    {
+      "score": 0.39437514543533325,
+      "head": "PersonX feels guilty about something",
+      "relation": "xEffect",
+      "tail": "apologizes"
+    },
+    {
+      "score": 0.38594961166381836,
+      "head": "PersonX feels really guilty",
+      "relation": "xWant",
+      "tail": "to do something nice for someone"
+    },
+    {
+      "score": 0.38594961166381836,
+      "head": "PersonX feels really guilty",
+      "relation": "xWant",
+      "tail": "to make amends"
+    },
+    {
+      "score": 0.3859495520591736,
+      "head": "PersonX feels really guilty",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3718588948249817,
+      "head": "PersonX feels too guilty",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.36492788791656494,
+      "head": "PersonX feels much guilt",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3629341125488281,
+      "head": "PersonX feels guilty",
+      "relation": "xWant",
+      "tail": "to be a better person"
+    },
+    {
+      "score": 0.361392617225647,
+      "head": "PersonX feels guilty about PersonY",
+      "relation": "xWant",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.361392617225647,
+      "head": "PersonX feels guilty about PersonY",
+      "relation": "xEffect",
+      "tail": "is worried about PersonY"
+    },
+    {
+      "score": 0.3570794463157654,
+      "head": "PersonX starts to feel guilty",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.35690534114837646,
+      "head": "PersonX feels bad about leaving PersonY",
+      "relation": "xWant",
+      "tail": "to make up with PersonY"
+    },
+    {
+      "score": 0.35690534114837646,
+      "head": "PersonX feels bad about leaving PersonY",
+      "relation": "xIntent",
+      "tail": "to be there for PersonY"
+    },
+    {
+      "score": 0.35690534114837646,
+      "head": "PersonX feels bad about leaving PersonY",
+      "relation": "xWant",
+      "tail": "to apologize"
+    },
+    {
+      "score": 0.3509698510169983,
+      "head": "PersonX talks about feeling guilty",
+      "relation": "xIntent",
+      "tail": "to make amends"
+    }
+  ],
+  "Why would you feel guilty?": [
+    {
+      "score": 0.5641286373138428,
+      "head": "PersonX feels guilty about something",
+      "relation": "xEffect",
+      "tail": "apologizes"
+    },
+    {
+      "score": 0.5337992906570435,
+      "head": "PersonX feels guilty about everything",
+      "relation": "xWant",
+      "tail": "to be good"
+    },
+    {
+      "score": 0.5327247381210327,
+      "head": "PersonX feels guilty about their own feelings",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.5171171426773071,
+      "head": "PersonX talks about feeling guilty",
+      "relation": "xIntent",
+      "tail": "to make amends"
+    },
+    {
+      "score": 0.5090944170951843,
+      "head": "PersonX feels guilty",
+      "relation": "xWant",
+      "tail": "to be a better person"
+    },
+    {
+      "score": 0.5038586258888245,
+      "head": "PersonX feels really guilty",
+      "relation": "xWant",
+      "tail": "to make amends"
+    },
+    {
+      "score": 0.5038586258888245,
+      "head": "PersonX feels really guilty",
+      "relation": "xWant",
+      "tail": "to do something nice for someone"
+    },
+    {
+      "score": 0.5038585662841797,
+      "head": "PersonX feels really guilty",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.5005195140838623,
+      "head": "PersonX feels much guilt",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4910324811935425,
+      "head": "PersonX felt guilty",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4910324811935425,
+      "head": "PersonX felt guilty",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.4910324811935425,
+      "head": "PersonX felt guilty",
+      "relation": "xIntent",
+      "tail": "to make amends"
+    },
+    {
+      "score": 0.48528218269348145,
+      "head": "PersonX feels the guilt of sin",
+      "relation": "xWant",
+      "tail": "to go to church"
+    },
+    {
+      "score": 0.4852820634841919,
+      "head": "PersonX feels the guilt of sin",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4852820634841919,
+      "head": "PersonX feels the guilt of sin",
+      "relation": "xWant",
+      "tail": "to feel good about himself"
+    },
+    {
+      "score": 0.48439204692840576,
+      "head": "PersonX feels too guilty",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.47723323106765747,
+      "head": "PersonX is feeling guilty",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.47063422203063965,
+      "head": "PersonX refuses to feel guilty",
+      "relation": "xAttr",
+      "tail": "strong"
+    },
+    {
+      "score": 0.46698611974716187,
+      "head": "PersonX starts to feel guilty",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.4632608890533447,
+      "head": "PersonX feels super guilty",
+      "relation": "xWant",
+      "tail": "to apologize"
+    }
+  ],
+  "Sydney's mother found Sydney unresponsive while I was gone and now I regret leaving.": [
+    {
+      "score": 0.5530573129653931,
+      "head": "PersonX regrets losing her mother",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.5530573129653931,
+      "head": "PersonX regrets losing her mother",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.5530571937561035,
+      "head": "PersonX regrets losing her mother",
+      "relation": "xIntent",
+      "tail": "to be close to her mother"
+    },
+    {
+      "score": 0.4951983094215393,
+      "head": "PersonX experiences losing a mother",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.4483281970024109,
+      "head": "PersonX regrets her visit",
+      "relation": "xEffect",
+      "tail": "returns home"
+    },
+    {
+      "score": 0.4472287893295288,
+      "head": "PersonX misses her mother",
+      "relation": "xAttr",
+      "tail": "sad"
+    },
+    {
+      "score": 0.44541680812835693,
+      "head": "PersonX fears a visit from her mother",
+      "relation": "xAttr",
+      "tail": "fearful"
+    },
+    {
+      "score": 0.44541674852371216,
+      "head": "PersonX fears a visit from her mother",
+      "relation": "xAttr",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.4449314475059509,
+      "head": "PersonX neglects her mother",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.4429126977920532,
+      "head": "PersonX mourns for her mother",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.4342784881591797,
+      "head": "PersonX's mother leaves her",
+      "relation": "xEffect",
+      "tail": "is sad"
+    },
+    {
+      "score": 0.4342784881591797,
+      "head": "PersonX's mother leaves her",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.4342784881591797,
+      "head": "PersonX's mother leaves her",
+      "relation": "xReact",
+      "tail": "abandoned"
+    },
+    {
+      "score": 0.42347848415374756,
+      "head": "PersonX's mom leaves",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.4187052845954895,
+      "head": "PersonX reconciles with her mother",
+      "relation": "xEffect",
+      "tail": "and her mother are friends"
+    },
+    {
+      "score": 0.4133874177932739,
+      "head": "PersonX flies to Sydney",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4099024534225464,
+      "head": "PersonX regrets her past",
+      "relation": "xIntent",
+      "tail": "to be more positive"
+    },
+    {
+      "score": 0.4080825448036194,
+      "head": "PersonX tries to find her mother",
+      "relation": "xAttr",
+      "tail": "persistent"
+    },
+    {
+      "score": 0.40668368339538574,
+      "head": "PersonX regrets giving up on childhood",
+      "relation": "xWant",
+      "tail": "to have a happy childhood"
+    },
+    {
+      "score": 0.4066503047943115,
+      "head": "PersonX never leaves Australia",
+      "relation": "xEffect",
+      "tail": "is happy"
+    }
+  ]
+}

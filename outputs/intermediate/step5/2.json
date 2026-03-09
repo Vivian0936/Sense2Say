@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I'm really embarrassed that my brother is so much more successful than I am.",
+  "central_words": [
+    "embarrassment",
+    "brother",
+    "success"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/Desires]→ to_buy_a_car",
+    "car ─[/r/HasReaction]→ excited",
+    "car ─[/r/HasReaction]→ happy"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "dialogue_id": "Sasha was very shy and had never had many friends. She decided to join a few after school clubs and get involved in basketball and now she has made many good friends at school.",
+  "zero_hop_nodes": [
+    "glad",
+    "club",
+    "new",
+    "friend",
+    "school",
+    "fun",
+    "shy"
+  ],
+  "nodes": [
+    "school",
+    "new",
+    "class",
+    "party",
+    "confiding",
+    "dog",
+    "children",
+    "glad",
+    "beating",
+    "shy",
+    "fun",
+    "exclusive_group_of_people",
+    "talk",
+    "club",
+    "sex",
+    "weapon",
+    "human",
+    "friend",
+    "play"
+  ],
+  "edges": [
+    {
+      "source": "school",
+      "target": "children",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "confiding",
+      "target": "friend",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "beating",
+      "target": "club",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "fun",
+      "target": "sex",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "fun",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fun",
+      "target": "play",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "exclusive_group_of_people",
+      "target": "club",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "talk",
+      "target": "friend",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "club",
+      "target": "weapon",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

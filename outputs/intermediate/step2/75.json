@@ -1,0 +1,77 @@
+{
+  "dialogue_id": "Aubrey saw Kai and her friends when they were broken down on the side of the road.",
+  "original_nodes": [
+    "wonderful",
+    "aubrey",
+    "car",
+    "road",
+    "correct",
+    "emergency",
+    "number"
+  ],
+  "refined_nodes": [
+    "wonderful_thing",
+    "aubrey",
+    "car",
+    "road",
+    "correct_answer",
+    "emergency",
+    "emergency_number"
+  ],
+  "mapping": {
+    "wonderful": "wonderful_thing",
+    "aubrey": "aubrey",
+    "car": "car",
+    "road": "road",
+    "correct": "correct_answer",
+    "emergency": "emergency",
+    "number": "emergency_number"
+  },
+  "edges": [
+    {
+      "source": "eight",
+      "target": "emergency_number",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "street",
+      "target": "road",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "road",
+      "target": "highway",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "one",
+      "target": "emergency_number",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drive",
+      "target": "car",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parking_lot",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "parking_lot",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "city",
+      "target": "car",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "emergency_number",
+      "target": "age",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

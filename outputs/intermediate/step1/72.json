@@ -1,0 +1,49 @@
+{
+  "dialogue_id": "Jan has had enough of it. Jan decides to face their fears and successfully climbs higher than they have ever been before.",
+  "zero_hop_nodes": [
+    "base",
+    "close",
+    "mountain",
+    "scared",
+    "height"
+  ],
+  "nodes": [
+    "hill",
+    "close",
+    "climb",
+    "basal/a",
+    "bottom",
+    "basis/n",
+    "height",
+    "scared",
+    "mountain",
+    "base"
+  ],
+  "edges": [
+    {
+      "source": "hill",
+      "target": "mountain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "climb",
+      "target": "mountain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "basal/a",
+      "target": "base",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bottom",
+      "target": "base",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "basis/n",
+      "target": "base",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

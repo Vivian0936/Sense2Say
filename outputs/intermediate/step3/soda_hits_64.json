@@ -1,0 +1,254 @@
+{
+  "I overheard Sydney's parents arguing about a divorce the other day": [
+    {
+      "score": 0.4698200225830078,
+      "head": "PersonX's father divorces PersonX's mother",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.467510461807251,
+      "head": "PersonX talks about a divorce",
+      "relation": "xIntent",
+      "tail": "to end the marriage"
+    },
+    {
+      "score": 0.4618523120880127,
+      "head": "PersonX confronts her parents",
+      "relation": "xIntent",
+      "tail": "to know why her parents are so controlling"
+    },
+    {
+      "score": 0.4618523120880127,
+      "head": "PersonX confronts her parents",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.46088308095932007,
+      "head": "PersonX has an argument with her parents",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4456750750541687,
+      "head": "PersonX overhears his parents fighting",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.4420812726020813,
+      "head": "PersonX thinks about the divorce",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.43325668573379517,
+      "head": "PersonX meets his fiancée’s parents",
+      "relation": "xEffect",
+      "tail": "is engaged"
+    },
+    {
+      "score": 0.4211980700492859,
+      "head": "PersonX tells his parents to leave",
+      "relation": "xEffect",
+      "tail": "'s parents leave"
+    },
+    {
+      "score": 0.4199051856994629,
+      "head": "PersonX suggests a divorce",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.4199051856994629,
+      "head": "PersonX suggests a divorce",
+      "relation": "xIntent",
+      "tail": "to end the marriage"
+    },
+    {
+      "score": 0.41774821281433105,
+      "head": "PersonX tells her dad",
+      "relation": "xIntent",
+      "tail": "to be accepted by her father"
+    },
+    {
+      "score": 0.414065957069397,
+      "head": "PersonX tells his father what happened",
+      "relation": "xEffect",
+      "tail": "’s father tells him to apologize"
+    },
+    {
+      "score": 0.41257303953170776,
+      "head": "PersonX discovers the divorce",
+      "relation": "xEffect",
+      "tail": "is saddened"
+    },
+    {
+      "score": 0.412572979927063,
+      "head": "PersonX discovers the divorce",
+      "relation": "xAttr",
+      "tail": "perceptive"
+    },
+    {
+      "score": 0.4122921824455261,
+      "head": "PersonX tells his parents",
+      "relation": "xWant",
+      "tail": "to be a better son"
+    },
+    {
+      "score": 0.41069602966308594,
+      "head": "PersonX tells her father off",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.41069602966308594,
+      "head": "PersonX tells her father off",
+      "relation": "xIntent",
+      "tail": "to be assertive"
+    },
+    {
+      "score": 0.4100467562675476,
+      "head": "PersonX argues with his mother",
+      "relation": "xNeed",
+      "tail": "to be angry at his mother"
+    },
+    {
+      "score": 0.4100467562675476,
+      "head": "PersonX argues with his mother",
+      "relation": "xReact",
+      "tail": "disappointed"
+    }
+  ],
+  "Oh no, what did Sydney say about it?": [
+    {
+      "score": 0.5215081572532654,
+      "head": "PersonX flies to Sydney",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4573976993560791,
+      "head": "PersonX should move to Australia",
+      "relation": "xIntent",
+      "tail": "to live in a new country"
+    },
+    {
+      "score": 0.4535239338874817,
+      "head": "PersonX never leaves Australia",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.445173978805542,
+      "head": "PersonX goes to Australia",
+      "relation": "xIntent",
+      "tail": "to be away from home"
+    },
+    {
+      "score": 0.3783212900161743,
+      "head": "PersonX talks to Amanda",
+      "relation": "xIntent",
+      "tail": "to help Amanda"
+    }
+  ],
+  "Well I didn't say anything to her, I am afraid she will get too upset": [
+    {
+      "score": 0.38775765895843506,
+      "head": "PersonX is rude to her friend",
+      "relation": "xEffect",
+      "tail": "is upset with her friend"
+    },
+    {
+      "score": 0.3874778747558594,
+      "head": "PersonX feels upset by her parents",
+      "relation": "xWant",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.38151443004608154,
+      "head": "PersonX is upset about her grades",
+      "relation": "xWant",
+      "tail": "to study harder"
+    },
+    {
+      "score": 0.37597978115081787,
+      "head": "PersonX says she's sorry",
+      "relation": "xWant",
+      "tail": "to be forgiven"
+    },
+    {
+      "score": 0.3675999045372009,
+      "head": "PersonX is mad at her friends",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3657790422439575,
+      "head": "PersonX doubts her feelings for PersonY",
+      "relation": "xIntent",
+      "tail": "to make sure she is not in love with PersonY.\n"
+    },
+    {
+      "score": 0.3657790422439575,
+      "head": "PersonX doubts her feelings for PersonY",
+      "relation": "xAttr",
+      "tail": "unsure"
+    },
+    {
+      "score": 0.3651265501976013,
+      "head": "PersonX lies about her feelings",
+      "relation": "xEffect",
+      "tail": "is accused of lying"
+    },
+    {
+      "score": 0.3634986877441406,
+      "head": "PersonX worries about her relationship",
+      "relation": "xWant",
+      "tail": "to talk to her boyfriend"
+    },
+    {
+      "score": 0.3564683198928833,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xIntent",
+      "tail": "to be a good girlfriend"
+    },
+    {
+      "score": 0.3564683198928833,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3564682602882385,
+      "head": "PersonX worries about her boyfriend",
+      "relation": "xWant",
+      "tail": "to go out with her boyfriend"
+    },
+    {
+      "score": 0.3551329970359802,
+      "head": "PersonX says that she is sad",
+      "relation": "xReact",
+      "tail": "unhappy"
+    },
+    {
+      "score": 0.35310351848602295,
+      "head": "PersonX talks about her feelings",
+      "relation": "xReact",
+      "tail": "vulnerable"
+    },
+    {
+      "score": 0.35132336616516113,
+      "head": "PersonX feels upset with her spouse",
+      "relation": "xEffect",
+      "tail": "decides to divorce"
+    },
+    {
+      "score": 0.35132336616516113,
+      "head": "PersonX feels upset with her spouse",
+      "relation": "xReact",
+      "tail": "frustrated"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: Taylor was sick.  I gave him my leftover medicine from when I was sick.",
+  "central_words": [
+    "Taylor",
+    "illness",
+    "remaining_food",
+    "medication"
+  ],
+  "final_edges": [
+    "illness ─[/r/LeadsTo]→ is_sent_to_the_hospital",
+    "illness ─[/r/HasReaction]→ unhappy",
+    "illness ─[/r/Desires]→ to_stay_home_from_school",
+    "illness ─[/r/Desires]→ to_be_well",
+    "illness ─[/r/Desires]→ to_see_a_doctor",
+    "illness ─[/r/HasReaction]→ sad"
+  ]
+}

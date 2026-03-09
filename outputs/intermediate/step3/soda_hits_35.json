@@ -1,0 +1,368 @@
+{
+  "I can't believe we've reached our goal at the shelter! We're going to be able to build a larger shelter.": [
+    {
+      "score": 0.5064399242401123,
+      "head": "PersonX and PersonY build a shelter",
+      "relation": "xEffect",
+      "tail": "and PersonY are successful"
+    },
+    {
+      "score": 0.4980285167694092,
+      "head": "PersonX wants to run a shelter",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4967232942581177,
+      "head": "PersonX builds a shelter",
+      "relation": "xNeed",
+      "tail": "to have a plan"
+    },
+    {
+      "score": 0.45721399784088135,
+      "head": "PersonX finds the shelter",
+      "relation": "xWant",
+      "tail": "to live in the shelter"
+    },
+    {
+      "score": 0.45721399784088135,
+      "head": "PersonX finds the shelter",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.4571969509124756,
+      "head": "PersonX looks for a shelter",
+      "relation": "xIntent",
+      "tail": "to be safe"
+    },
+    {
+      "score": 0.4512251615524292,
+      "head": "PersonX builds a shelter for PersonY",
+      "relation": "xReact",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.4512251615524292,
+      "head": "PersonX builds a shelter for PersonY",
+      "relation": "xAttr",
+      "tail": "thoughtful"
+    },
+    {
+      "score": 0.4512251019477844,
+      "head": "PersonX builds a shelter for PersonY",
+      "relation": "xReact",
+      "tail": "useful"
+    },
+    {
+      "score": 0.4512251019477844,
+      "head": "PersonX builds a shelter for PersonY",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.450270414352417,
+      "head": "PersonX enters a shelter",
+      "relation": "xIntent",
+      "tail": "to help people"
+    },
+    {
+      "score": 0.4445644021034241,
+      "head": "PersonX helps out at the shelter",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.44302213191986084,
+      "head": "PersonX finds another free shelter",
+      "relation": "xEffect",
+      "tail": "has no shelter"
+    },
+    {
+      "score": 0.44302213191986084,
+      "head": "PersonX finds another free shelter",
+      "relation": "xNeed",
+      "tail": "to have the ability to find a free shelter"
+    },
+    {
+      "score": 0.44302213191986084,
+      "head": "PersonX finds another free shelter",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.43977802991867065,
+      "head": "PersonX seeks shelter for PersonY",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.4397779703140259,
+      "head": "PersonX seeks shelter for PersonY",
+      "relation": "xEffect",
+      "tail": "gets PersonY to agree to stay"
+    },
+    {
+      "score": 0.43685382604599,
+      "head": "PersonX builds PersonY a shelter",
+      "relation": "xAttr",
+      "tail": "thoughtful"
+    },
+    {
+      "score": 0.4243548512458801,
+      "head": "PersonX provides shelter",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.4131222367286682,
+      "head": "PersonX finds shelter for PersonY",
+      "relation": "xReact",
+      "tail": "generous"
+    }
+  ],
+  "Are you serious? We need to find a way to raise some money": [
+    {
+      "score": 0.5049903988838196,
+      "head": "PersonX tries to raise money",
+      "relation": "xReact",
+      "tail": "stressed"
+    },
+    {
+      "score": 0.5046347975730896,
+      "head": "PersonX helps PersonY raise money",
+      "relation": "xEffect",
+      "tail": "raises money for the cause"
+    },
+    {
+      "score": 0.5046346783638,
+      "head": "PersonX helps PersonY raise money",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.4905163645744324,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xWant",
+      "tail": "to make the grant happen"
+    },
+    {
+      "score": 0.4905163645744324,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xReact",
+      "tail": "optimistic"
+    },
+    {
+      "score": 0.4905163645744324,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xAttr",
+      "tail": "enthusiastic"
+    },
+    {
+      "score": 0.4905163645744324,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xWant",
+      "tail": "to see the project through"
+    },
+    {
+      "score": 0.4905163049697876,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xEffect",
+      "tail": "receives funding"
+    },
+    {
+      "score": 0.48074930906295776,
+      "head": "PersonX is raising money for PersonY",
+      "relation": "xAttr",
+      "tail": "organized"
+    },
+    {
+      "score": 0.48074907064437866,
+      "head": "PersonX is raising money for PersonY",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.47916555404663086,
+      "head": "PersonX needs to ask for a raise",
+      "relation": "xIntent",
+      "tail": "to be rewarded for his hard work"
+    },
+    {
+      "score": 0.47191715240478516,
+      "head": "PersonX plans a fund-raiser",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.47191715240478516,
+      "head": "PersonX plans a fund-raiser",
+      "relation": "xNeed",
+      "tail": "to have an idea"
+    },
+    {
+      "score": 0.4713757634162903,
+      "head": "PersonX tries to raise money for PersonY",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.47017228603363037,
+      "head": "PersonX raised funds",
+      "relation": "xIntent",
+      "tail": "to be self sufficient"
+    },
+    {
+      "score": 0.45576828718185425,
+      "head": "PersonX wants a raise",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.45576828718185425,
+      "head": "PersonX wants a raise",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.45500993728637695,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.45500993728637695,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xWant",
+      "tail": "to give money to charity"
+    },
+    {
+      "score": 0.4550098180770874,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xIntent",
+      "tail": "to raise money for a good cause"
+    }
+  ],
+  "I know, and there are so many unwanted cats around. I hope this gives them a chance to find a home.": [
+    {
+      "score": 0.48909205198287964,
+      "head": "PersonX and PersonY take a cat to the vet",
+      "relation": "xWant",
+      "tail": "to take care of the cat"
+    },
+    {
+      "score": 0.48870885372161865,
+      "head": "PersonX brings home a new cat",
+      "relation": "xReact",
+      "tail": "delighted"
+    },
+    {
+      "score": 0.48870885372161865,
+      "head": "PersonX brings home a new cat",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.48432672023773193,
+      "head": "PersonX brings the cat home",
+      "relation": "xIntent",
+      "tail": "to take care of the cat"
+    },
+    {
+      "score": 0.48432672023773193,
+      "head": "PersonX brings the cat home",
+      "relation": "xWant",
+      "tail": "to keep the cat"
+    },
+    {
+      "score": 0.4822705388069153,
+      "head": "PersonX knows a lot about cats",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.4646781086921692,
+      "head": "PersonX finds their lost cat",
+      "relation": "xNeed",
+      "tail": "to be looking for their cat"
+    },
+    {
+      "score": 0.4597075581550598,
+      "head": "PersonX adopts another cat",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.4583747982978821,
+      "head": "PersonX adopts a cat",
+      "relation": "xWant",
+      "tail": "to keep the cat"
+    },
+    {
+      "score": 0.4556736946105957,
+      "head": "PersonX finds the abandoned kitten",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.45260000228881836,
+      "head": "PersonX sees a cat in PersonY's backyard",
+      "relation": "xWant",
+      "tail": "to pet the cat"
+    },
+    {
+      "score": 0.45260000228881836,
+      "head": "PersonX sees a cat in PersonY's backyard",
+      "relation": "xEffect",
+      "tail": "learns to identify cats"
+    },
+    {
+      "score": 0.45188748836517334,
+      "head": "PersonX is going to have a cat",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4464353322982788,
+      "head": "PersonX takes her cat to the vet",
+      "relation": "xWant",
+      "tail": "to take care of her cat"
+    },
+    {
+      "score": 0.4464353322982788,
+      "head": "PersonX takes her cat to the vet",
+      "relation": "xIntent",
+      "tail": "to be a good pet owner"
+    },
+    {
+      "score": 0.4445260763168335,
+      "head": "PersonX keeps many cats",
+      "relation": "xAttr",
+      "tail": "animal-loving"
+    },
+    {
+      "score": 0.4445260167121887,
+      "head": "PersonX keeps many cats",
+      "relation": "xIntent",
+      "tail": "to keep cats"
+    },
+    {
+      "score": 0.444028377532959,
+      "head": "PersonX searches for a cat",
+      "relation": "xAttr",
+      "tail": "dedicated"
+    },
+    {
+      "score": 0.4421534538269043,
+      "head": "PersonX takes a cat to the vet",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.44126540422439575,
+      "head": "PersonX wonders about PersonY's cats",
+      "relation": "xEffect",
+      "tail": "learns about cats"
+    }
+  ]
+}

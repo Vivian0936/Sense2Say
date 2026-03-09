@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: thanks for letting me sleep last night\nS2: you looked so peaceful I didn't want to wake you\nS1: it was a real long day and that dinner was so good",
+  "central_words": [
+    "night",
+    "peaceful_night",
+    "real_dinner",
+    "dinner"
+  ],
+  "selected_inference_edges": [
+    "dinner ─[/r/Desires]→ to_go_to_a_restaurant",
+    "dinner ─[/r/Desires]→ to_cook",
+    "dinner ─[/r/HasReaction]→ satisfied"
+  ],
+  "hints": [
+    "Dinner often comes from a desire to to go to a restaurant.",
+    "Dinner often comes from a desire to to cook.",
+    "Dinner often makes people feel satisfied."
+  ],
+  "response": "You really went out of your way to make sure I had a good night's sleep. Dinner was delicious and I appreciate it—let's do that again soon!"
+}

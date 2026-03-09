@@ -1,0 +1,112 @@
+{
+  "dialogue_id": "Kendall wanted to have a great birthday party for her friend so she bought the cake.",
+  "zero_hop_nodes": [
+    "birthday",
+    "party",
+    "friend",
+    "surprise",
+    "cost",
+    "cake"
+  ],
+  "nodes": [
+    "cake",
+    "price",
+    "friend",
+    "dog",
+    "food",
+    "gathering",
+    "value",
+    "unexpected",
+    "celebration",
+    "shock",
+    "birthday",
+    "party",
+    "talk",
+    "surprise",
+    "dessert",
+    "confiding",
+    "cost"
+  ],
+  "edges": [
+    {
+      "source": "cake",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cake",
+      "target": "dessert",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cake",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "price",
+      "target": "cost",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "talk",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "gathering",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "value",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "value",
+      "target": "cost",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "unexpected",
+      "target": "surprise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shock",
+      "target": "surprise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "surprise",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

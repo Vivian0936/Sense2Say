@@ -1,0 +1,42 @@
+{
+  "dialogue_context": "S1: Have you seen my glasses?\nS2: I thought I saw them upstairs, in the hallway bathroom.\nS1: I can't believe I have to climb that staircase again.",
+  "central_words": [
+    "glass",
+    "hallway",
+    "bathroom",
+    "staircase"
+  ],
+  "final_edges": [
+    "glass ─[/r/LeadsTo]→ can_see_better",
+    "glass ─[/r/Desires]→ to_see_better",
+    "staircase ─[/r/Desires]→ to_go_to_bed",
+    "hallway ─[/r/Desires]→ to_see_what_is_inside_the_room",
+    "staircase ─[/r/Desires]→ to_get_out_of_the_house",
+    "hallway ─[/r/Desires]→ to_be_away_from_the_noise",
+    "hallway ─[/r/Desires]→ to_have_a_private_conversation",
+    "bathroom ─[/r/HasReaction]→ relieved",
+    "bathroom ─[/r/HasReaction]→ refreshed",
+    "bathroom ─[/r/Desires]→ to_shower",
+    "staircase ─[/r/Desires]→ to_avoid_her_father",
+    "staircase ─[/r/HasReaction]→ happy",
+    "staircase ─[/r/Desires]→ to_improve_the_house",
+    "staircase ─[/r/Desires]→ to_make_a_new_staircase",
+    "staircase ─[/r/LeadsTo]→ has_a_sore_back",
+    "staircase ─[/r/HasProperty]→ clumsy",
+    "staircase ─[/r/Desires]→ to_go_home",
+    "staircase ─[/r/HasReaction]→ accomplished",
+    "staircase ─[/r/Desires]→ to_get_to_the_top_of_the_stairs",
+    "staircase ─[/r/Desires]→ to_avoid_stairs",
+    "staircase ─[/r/HasReaction]→ frustrated",
+    "staircase ─[/r/Desires]→ to_be_more_active",
+    "staircase ─[/r/Desires]→ to_reach_the_next_floor",
+    "staircase ─[/r/Desires]→ to_go_up_the_stairs",
+    "staircase ─[/r/Desires]→ to_be_careful",
+    "staircase ─[/r/LeadsTo]→ gets_a_bloody_nose",
+    "staircase ─[/r/HasReaction]→ sad",
+    "staircase ─[/r/HasPrerequisite]→ to_be_in_a_hurry",
+    "staircase ─[/r/Desires]→ to_reach_the_top_floor",
+    "staircase ─[/r/HasProperty]→ clumsy",
+    "staircase ─[/r/Desires]→ to_go_to_the_hospital"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "I finally found out what was going on at my place!": [
+    {
+      "score": 0.362689733505249,
+      "head": "PersonX accidentally walks into the wrong apartment",
+      "relation": "xAttr",
+      "tail": "clumsy"
+    }
+  ],
+  "What happened, what was it?": [
+    {
+      "score": 0.4351304769515991,
+      "head": "PersonX and PersonY hear what happened",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.39501023292541504,
+      "head": "PersonX asks how it happened",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3932133913040161,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xAttr",
+      "tail": "impulsive"
+    },
+    {
+      "score": 0.3932133913040161,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xAttr",
+      "tail": "a troublemaker"
+    },
+    {
+      "score": 0.3932133913040161,
+      "head": "PersonX was thrown out of a bar",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38286131620407104,
+      "head": "PersonX got into an accident",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3818861246109009,
+      "head": "PersonX asks PersonY what happened",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.3801044225692749,
+      "head": "PersonX went to the police",
+      "relation": "xReact",
+      "tail": "brave"
+    },
+    {
+      "score": 0.3801044225692749,
+      "head": "PersonX went to the police",
+      "relation": "xIntent",
+      "tail": "to be taken seriously"
+    },
+    {
+      "score": 0.3798450231552124,
+      "head": "PersonX found out what happened",
+      "relation": "xEffect",
+      "tail": "was upset"
+    },
+    {
+      "score": 0.3798450231552124,
+      "head": "PersonX found out what happened",
+      "relation": "xWant",
+      "tail": "to go to the police"
+    },
+    {
+      "score": 0.3781486749649048,
+      "head": "PersonX relates what happened",
+      "relation": "xWant",
+      "tail": "to tell his friends"
+    },
+    {
+      "score": 0.37814855575561523,
+      "head": "PersonX relates what happened",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.37356317043304443,
+      "head": "PersonX was knocked out",
+      "relation": "xWant",
+      "tail": "to see a doctor"
+    },
+    {
+      "score": 0.37259411811828613,
+      "head": "PersonX had a car accident",
+      "relation": "xEffect",
+      "tail": "is injured"
+    },
+    {
+      "score": 0.3725939989089966,
+      "head": "PersonX had a car accident",
+      "relation": "xWant",
+      "tail": "to be safe"
+    },
+    {
+      "score": 0.37185758352279663,
+      "head": "PersonX got into a fight",
+      "relation": "xEffect",
+      "tail": "is in the hospital"
+    },
+    {
+      "score": 0.37077486515045166,
+      "head": "PersonX died unexpectedly",
+      "relation": "xEffect",
+      "tail": "’s parents are sad"
+    },
+    {
+      "score": 0.3692607283592224,
+      "head": "PersonX was kicked out of the house",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.3661765456199646,
+      "head": "PersonX got injured",
+      "relation": "xReact",
+      "tail": "hurt"
+    }
+  ],
+  "I caught a mouse that was the responsible for the gnawing sounds.": [
+    {
+      "score": 0.44455504417419434,
+      "head": "PersonX finds a mouse in her food",
+      "relation": "xWant",
+      "tail": "to throw out the food"
+    },
+    {
+      "score": 0.4332060217857361,
+      "head": "PersonX sees a dead mouse",
+      "relation": "xEffect",
+      "tail": "is grossed out"
+    },
+    {
+      "score": 0.4260619282722473,
+      "head": "PersonX hears sounds coming from somewhere",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.3990989923477173,
+      "head": "PersonX helps PersonY find a mouse",
+      "relation": "xReact",
+      "tail": "delighted"
+    },
+    {
+      "score": 0.3990989327430725,
+      "head": "PersonX helps PersonY find a mouse",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.39722102880477905,
+      "head": "PersonX is afraid of a rodent",
+      "relation": "xReact",
+      "tail": "scared"
+    },
+    {
+      "score": 0.38731491565704346,
+      "head": "PersonX gets rid of the mice",
+      "relation": "xReact",
+      "tail": "victorious"
+    },
+    {
+      "score": 0.3850252032279968,
+      "head": "PersonX hears a scary sound",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.3830047845840454,
+      "head": "PersonX hears a strange sound",
+      "relation": "xIntent",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.38111770153045654,
+      "head": "PersonX squeals and pounces on PersonY",
+      "relation": "xEffect",
+      "tail": "gets hurt"
+    },
+    {
+      "score": 0.3799261450767517,
+      "head": "PersonX hears a faint click",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.3796412944793701,
+      "head": "PersonX is the cause of the noise",
+      "relation": "xAttr",
+      "tail": "annoying"
+    },
+    {
+      "score": 0.37635505199432373,
+      "head": "PersonX is startled by a sudden noise",
+      "relation": "xEffect",
+      "tail": "falls over"
+    },
+    {
+      "score": 0.37635505199432373,
+      "head": "PersonX is startled by a sudden noise",
+      "relation": "xEffect",
+      "tail": "jumps out of his chair"
+    },
+    {
+      "score": 0.3731277585029602,
+      "head": "PersonX whistles while working",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.37257152795791626,
+      "head": "PersonX notices a squirrel outside the window",
+      "relation": "xWant",
+      "tail": "to play with the squirrel"
+    },
+    {
+      "score": 0.37239396572113037,
+      "head": "PersonX asks about a strange sound",
+      "relation": "xReact",
+      "tail": "confused"
+    },
+    {
+      "score": 0.37177908420562744,
+      "head": "PersonX hears sounds in the night",
+      "relation": "xEffect",
+      "tail": "gets insomnia"
+    },
+    {
+      "score": 0.37177908420562744,
+      "head": "PersonX hears sounds in the night",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.3710947632789612,
+      "head": "PersonX chews PersonY's ear",
+      "relation": "xEffect",
+      "tail": "is punished"
+    }
+  ]
+}

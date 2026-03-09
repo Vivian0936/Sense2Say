@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: I hear millions of people voted illegally.\nS2: Who did you hear that from?\nS1: From the President of the United States. Those votes shouldn't count.",
+  "central_words": [
+    "million_people",
+    "president_of_the_united_states",
+    "united_states",
+    "united_states",
+    "vote"
+  ],
+  "selected_inference_edges": [
+    "election ─[/r/HasReaction]→ excited",
+    "election ─[/r/Desires]→ to_vote",
+    "election ─[/r/LeadsTo]→ elects_the_president"
+  ]
+}

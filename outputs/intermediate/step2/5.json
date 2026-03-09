@@ -1,0 +1,55 @@
+{
+  "dialogue_id": "Remy loved the outdoors and named on her plants. She just named the lilly outside her window.",
+  "original_nodes": [
+    "plant",
+    "manny",
+    "bloom"
+  ],
+  "refined_nodes": [
+    "plant",
+    "Manny",
+    "blooming"
+  ],
+  "mapping": {
+    "plant": "plant",
+    "manny": "Manny",
+    "bloom": "blooming"
+  },
+  "edges": [
+    {
+      "source": "blooming",
+      "target": "flower",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "blooming",
+      "target": "rosebush",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "blooming",
+      "target": "plant",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "plant",
+      "target": "seed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plant",
+      "target": "tree",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plant",
+      "target": "flower",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "Manny",
+      "target": "mannie",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

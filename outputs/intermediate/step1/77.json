@@ -1,0 +1,34 @@
+{
+  "dialogue_id": "Jesse had some medicine left over from when they were sick. Taylor gave Jesse's medicine to them.",
+  "zero_hop_nodes": [
+    "taylor",
+    "sick",
+    "leftover",
+    "medicine"
+  ],
+  "nodes": [
+    "leftover",
+    "pill",
+    "medicine",
+    "sick",
+    "doctor",
+    "taylor"
+  ],
+  "edges": [
+    {
+      "source": "pill",
+      "target": "medicine",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "medicine",
+      "target": "doctor",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "medicine",
+      "target": "pill",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

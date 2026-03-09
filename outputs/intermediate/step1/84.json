@@ -1,0 +1,117 @@
+{
+  "dialogue_id": "Casey loved politics, so she wanted to be class president.",
+  "zero_hop_nodes": [
+    "class",
+    "president",
+    "hard",
+    "job",
+    "sure",
+    "practice",
+    "future",
+    "politic",
+    "interesting"
+  ],
+  "nodes": [
+    "school",
+    "class",
+    "president",
+    "present",
+    "room",
+    "practice",
+    "interview",
+    "job",
+    "group",
+    "leader",
+    "hard",
+    "govern_country",
+    "sure",
+    "future",
+    "interesting",
+    "politic",
+    "neo_druidism/n",
+    "come",
+    "practitioner/n",
+    "work",
+    "servant",
+    "time",
+    "perfect",
+    "govern_nation"
+  ],
+  "edges": [
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "class",
+      "target": "group",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "class",
+      "target": "room",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "president",
+      "target": "govern_country",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "president",
+      "target": "leader",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "president",
+      "target": "govern_nation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "practice",
+      "target": "perfect",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "practice",
+      "target": "neo_druidism/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "practice",
+      "target": "practitioner/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "interview",
+      "target": "job",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "future",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "future",
+      "target": "present",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "future",
+      "target": "come",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

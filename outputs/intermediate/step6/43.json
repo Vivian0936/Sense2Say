@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I want to take a nap but I am so hungry.\nS2: Why don't you eat then take a nap.\nS1: I just got back from the museum with the kids.  I think we are all going to order hamburgers.  We are starving.",
+  "central_words": [
+    "nap",
+    "hunger",
+    "museum",
+    "child",
+    "hamburger"
+  ],
+  "selected_inference_edges": [
+    "museum ─[/r/Desires]→ to_take_kids_to_a_museum",
+    "museum ─[/r/HasReaction]→ educational",
+    "museum ─[/r/HasReaction]→ enjoyable"
+  ],
+  "hints": [
+    "Museum often comes from a desire to to take kids to a museum.",
+    "Museum often makes people feel educational.",
+    "Museum often makes people feel enjoyable."
+  ],
+  "response": "That sounds like a great way to spend the day! While you wait for your food, why not take a short break and then take a nap afterwards? You'll wake up feeling rested and ready for dinner!"
+}

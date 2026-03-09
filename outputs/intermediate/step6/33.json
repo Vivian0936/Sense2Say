@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: Aubrey and I have decided to date one another exclusively.\nS2: I thought you guys were already exclusive.\nS1: No, we spent a few months just getting to know one another.",
+  "central_words": [
+    "Aubrey",
+    "guy",
+    "exclusivity"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ excited"
+  ],
+  "hints": [
+    "Pizza often comes from a desire to to eat pizza.",
+    "Pizza often makes people feel happy.",
+    "Pizza often makes people feel excited."
+  ],
+  "response": "That's wonderful news! I'm happy to hear that you both have decided to commit to each other. Maybe you two could celebrate with some pizza and watch a movie?"
+}

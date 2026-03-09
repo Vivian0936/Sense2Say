@@ -1,0 +1,368 @@
+{
+  "I want to take a nap but I am so hungry.": [
+    {
+      "score": 0.41886264085769653,
+      "head": "PersonX takes a nap in the taxi",
+      "relation": "xReact",
+      "tail": "refreshed"
+    },
+    {
+      "score": 0.4180464744567871,
+      "head": "PersonX wakes up hungry",
+      "relation": "xWant",
+      "tail": "to eat"
+    },
+    {
+      "score": 0.4176067113876343,
+      "head": "PersonX decides to take an afternoon nap",
+      "relation": "xEffect",
+      "tail": "wakes up refreshed"
+    },
+    {
+      "score": 0.4119111895561218,
+      "head": "PersonX feels better after a nap",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4043515920639038,
+      "head": "PersonX is tired after breakfast",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.3990514278411865,
+      "head": "PersonX lays down and takes a nap",
+      "relation": "xNeed",
+      "tail": "to be tired"
+    },
+    {
+      "score": 0.3945150375366211,
+      "head": "PersonX wants to eat a meal with PersonY",
+      "relation": "xEffect",
+      "tail": "eats with PersonY"
+    },
+    {
+      "score": 0.39044666290283203,
+      "head": "PersonX fails to take a nap",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.3891330361366272,
+      "head": "PersonX wonders what PersonY eats for breakfast",
+      "relation": "xReact",
+      "tail": "interested"
+    },
+    {
+      "score": 0.3875369429588318,
+      "head": "PersonX takes another nap",
+      "relation": "xEffect",
+      "tail": "gets a better night’s sleep"
+    },
+    {
+      "score": 0.3806009292602539,
+      "head": "PersonX is sent to bed without dinner",
+      "relation": "xAttr",
+      "tail": "naughty"
+    },
+    {
+      "score": 0.3796212673187256,
+      "head": "PersonX took a nap",
+      "relation": "xEffect",
+      "tail": "feels refreshed"
+    },
+    {
+      "score": 0.3796212673187256,
+      "head": "PersonX took a nap",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.37795859575271606,
+      "head": "PersonX has a late-night snack",
+      "relation": "xIntent",
+      "tail": "to feel satisfied"
+    },
+    {
+      "score": 0.3758191466331482,
+      "head": "PersonX gets tired after every meal",
+      "relation": "xWant",
+      "tail": "to eat smaller meals"
+    },
+    {
+      "score": 0.375557005405426,
+      "head": "PersonX eats before a meal",
+      "relation": "xEffect",
+      "tail": "is full"
+    },
+    {
+      "score": 0.375557005405426,
+      "head": "PersonX eats before a meal",
+      "relation": "xIntent",
+      "tail": "to be prepared for a meal"
+    },
+    {
+      "score": 0.3738096356391907,
+      "head": "PersonX and PersonY have a good meal",
+      "relation": "xNeed",
+      "tail": "to have a good meal"
+    },
+    {
+      "score": 0.3738095760345459,
+      "head": "PersonX and PersonY have a good meal",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3727308511734009,
+      "head": "PersonX enjoys a good breakfast",
+      "relation": "xReact",
+      "tail": "full"
+    }
+  ],
+  "Why don't you eat then take a nap.": [
+    {
+      "score": 0.48200929164886475,
+      "head": "PersonX does not eat or sleep",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.48200929164886475,
+      "head": "PersonX does not eat or sleep",
+      "relation": "xAttr",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.4648389220237732,
+      "head": "PersonX is tired after breakfast",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.4586212635040283,
+      "head": "PersonX feels better after a nap",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4481067657470703,
+      "head": "PersonX lays down and takes a nap",
+      "relation": "xNeed",
+      "tail": "to be tired"
+    },
+    {
+      "score": 0.43995046615600586,
+      "head": "PersonX fails to take a nap",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.4342074394226074,
+      "head": "PersonX is sent to bed without dinner",
+      "relation": "xAttr",
+      "tail": "naughty"
+    },
+    {
+      "score": 0.4306732416152954,
+      "head": "PersonX decides to take an afternoon nap",
+      "relation": "xEffect",
+      "tail": "wakes up refreshed"
+    },
+    {
+      "score": 0.42867153882980347,
+      "head": "PersonX gets tired after every meal",
+      "relation": "xWant",
+      "tail": "to eat smaller meals"
+    },
+    {
+      "score": 0.4284500479698181,
+      "head": "PersonX takes another nap",
+      "relation": "xEffect",
+      "tail": "gets a better night’s sleep"
+    },
+    {
+      "score": 0.4259035587310791,
+      "head": "PersonX took a nap",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.4259035587310791,
+      "head": "PersonX took a nap",
+      "relation": "xEffect",
+      "tail": "feels refreshed"
+    },
+    {
+      "score": 0.42125868797302246,
+      "head": "PersonX takes a lot of naps",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.4205738306045532,
+      "head": "PersonX takes a nap in the taxi",
+      "relation": "xReact",
+      "tail": "refreshed"
+    },
+    {
+      "score": 0.4167083501815796,
+      "head": "PersonX fails to eat in the morning",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4151890277862549,
+      "head": "PersonX takes some sleeping pills",
+      "relation": "xIntent",
+      "tail": "to sleep"
+    },
+    {
+      "score": 0.4151890277862549,
+      "head": "PersonX takes some sleeping pills",
+      "relation": "xEffect",
+      "tail": "sleeps through the night"
+    },
+    {
+      "score": 0.4028409719467163,
+      "head": "PersonX sits and eats breakfast",
+      "relation": "xIntent",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.40028107166290283,
+      "head": "PersonX does not want to go to bed",
+      "relation": "xWant",
+      "tail": "to stay up all night"
+    },
+    {
+      "score": 0.399219274520874,
+      "head": "PersonX goes to sleep early",
+      "relation": "xEffect",
+      "tail": "gets a good night’s sleep"
+    }
+  ],
+  "I just got back from the museum with the kids.  I think we are all going to order hamburgers.  We are starving.": [
+    {
+      "score": 0.49179530143737793,
+      "head": "PersonX eats hamburgers for lunch",
+      "relation": "xIntent",
+      "tail": "to eat a good meal"
+    },
+    {
+      "score": 0.4766038656234741,
+      "head": "PersonX eats the hamburger",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.47660380601882935,
+      "head": "PersonX eats the hamburger",
+      "relation": "xEffect",
+      "tail": "gains weight"
+    },
+    {
+      "score": 0.47660380601882935,
+      "head": "PersonX eats the hamburger",
+      "relation": "xIntent",
+      "tail": "to eat a hamburger"
+    },
+    {
+      "score": 0.4717317819595337,
+      "head": "PersonX eats two hamburgers",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.4472336173057556,
+      "head": "PersonX feeds PersonY a hamburger",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.44331270456314087,
+      "head": "PersonX orders a burger",
+      "relation": "xEffect",
+      "tail": "is hungry"
+    },
+    {
+      "score": 0.429767370223999,
+      "head": "PersonX tries a hamburger",
+      "relation": "xWant",
+      "tail": "to eat meat"
+    },
+    {
+      "score": 0.429767370223999,
+      "head": "PersonX tries a hamburger",
+      "relation": "xEffect",
+      "tail": "likes hamburgers"
+    },
+    {
+      "score": 0.41549795866012573,
+      "head": "PersonX and PersonY go out for a burger",
+      "relation": "xEffect",
+      "tail": "is hungry"
+    },
+    {
+      "score": 0.41549795866012573,
+      "head": "PersonX and PersonY go out for a burger",
+      "relation": "xIntent",
+      "tail": "to eat out with PersonY"
+    },
+    {
+      "score": 0.40204930305480957,
+      "head": "PersonX orders a food from the menu",
+      "relation": "xIntent",
+      "tail": "to have a meal"
+    },
+    {
+      "score": 0.3935248851776123,
+      "head": "PersonX and PersonY eat at McDonald's",
+      "relation": "xIntent",
+      "tail": "to eat at McDonald's"
+    },
+    {
+      "score": 0.39079463481903076,
+      "head": "PersonX drops the hamburger",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.39079463481903076,
+      "head": "PersonX drops the hamburger",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.39079463481903076,
+      "head": "PersonX drops the hamburger",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.39079463481903076,
+      "head": "PersonX drops the hamburger",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.38385194540023804,
+      "head": "PersonX thinks that the cafeteria food is horrible",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3788319230079651,
+      "head": "PersonX eats at a buffet",
+      "relation": "xIntent",
+      "tail": "to be full"
+    },
+    {
+      "score": 0.37844353914260864,
+      "head": "PersonX eats a chicken burger with pineapple",
+      "relation": "xReact",
+      "tail": "satisfied"
+    }
+  ]
+}

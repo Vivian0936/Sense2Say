@@ -1,0 +1,290 @@
+{
+  "That seminar about the new drugs was so boring.": [
+    {
+      "score": 0.48490869998931885,
+      "head": "PersonX starts a crusade against drugs",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.4414202570915222,
+      "head": "PersonX knows about the drug deals",
+      "relation": "xReact",
+      "tail": "scared"
+    },
+    {
+      "score": 0.41541528701782227,
+      "head": "PersonX gets high on drugs",
+      "relation": "xEffect",
+      "tail": "is arrested"
+    },
+    {
+      "score": 0.4142962694168091,
+      "head": "PersonX starts a drug empire",
+      "relation": "xNeed",
+      "tail": "to have money"
+    },
+    {
+      "score": 0.4057047367095947,
+      "head": "PersonX begins using drugs",
+      "relation": "xIntent",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.40271466970443726,
+      "head": "PersonX discusses medical marijuana",
+      "relation": "xAttr",
+      "tail": "open-minded"
+    },
+    {
+      "score": 0.40271466970443726,
+      "head": "PersonX discusses medical marijuana",
+      "relation": "xIntent",
+      "tail": "to get the facts"
+    },
+    {
+      "score": 0.40271466970443726,
+      "head": "PersonX discusses medical marijuana",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4011175036430359,
+      "head": "PersonX starts the drug deal",
+      "relation": "xIntent",
+      "tail": "to make money"
+    },
+    {
+      "score": 0.3995964527130127,
+      "head": "PersonX was a drug dealer",
+      "relation": "xReact",
+      "tail": "regretful"
+    },
+    {
+      "score": 0.3965637683868408,
+      "head": "PersonX conquers a drug habit",
+      "relation": "xIntent",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.3934292197227478,
+      "head": "PersonX considers using drugs",
+      "relation": "xWant",
+      "tail": "to stop using drugs"
+    },
+    {
+      "score": 0.3911355137825012,
+      "head": "PersonX becomes addicted to drugs",
+      "relation": "xReact",
+      "tail": "trapped"
+    },
+    {
+      "score": 0.3848010301589966,
+      "head": "PersonX develops a drug addiction",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.3839265704154968,
+      "head": "PersonX is given drugs",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.38207292556762695,
+      "head": "PersonX has something to do with the drug trade",
+      "relation": "xEffect",
+      "tail": "is caught"
+    },
+    {
+      "score": 0.37963199615478516,
+      "head": "PersonX is linked to drugs",
+      "relation": "xEffect",
+      "tail": "is fired"
+    },
+    {
+      "score": 0.37790775299072266,
+      "head": "PersonX took sleeping pills",
+      "relation": "xIntent",
+      "tail": "to be relaxed"
+    },
+    {
+      "score": 0.3775472640991211,
+      "head": "PersonX objects to using drugs",
+      "relation": "xIntent",
+      "tail": "to live a healthy life"
+    },
+    {
+      "score": 0.37754714488983154,
+      "head": "PersonX objects to using drugs",
+      "relation": "xEffect",
+      "tail": "quits drugs"
+    }
+  ],
+  "Well at least it's time for the reception.": [
+    {
+      "score": 0.4303067922592163,
+      "head": "PersonX is at the reception",
+      "relation": "xIntent",
+      "tail": "to see his family"
+    },
+    {
+      "score": 0.4303067922592163,
+      "head": "PersonX is at the reception",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.43030667304992676,
+      "head": "PersonX is at the reception",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3983241319656372,
+      "head": "PersonX attended a reception",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3983241319656372,
+      "head": "PersonX attended a reception",
+      "relation": "xIntent",
+      "tail": "to make new friends"
+    },
+    {
+      "score": 0.35770702362060547,
+      "head": "PersonX goes to a reception hall",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3568592071533203,
+      "head": "PersonX listens to the radio for several hours",
+      "relation": "xReact",
+      "tail": "relaxed"
+    }
+  ],
+  "I want to change my clothes and fix my makeup.": [
+    {
+      "score": 0.4161319136619568,
+      "head": "PersonX shops for new clothes",
+      "relation": "xNeed",
+      "tail": "to be able to afford new clothes"
+    },
+    {
+      "score": 0.4161319136619568,
+      "head": "PersonX shops for new clothes",
+      "relation": "xNeed",
+      "tail": "to have a reason to shop"
+    },
+    {
+      "score": 0.4161319136619568,
+      "head": "PersonX shops for new clothes",
+      "relation": "xNeed",
+      "tail": "to be interested in clothes"
+    },
+    {
+      "score": 0.38785243034362793,
+      "head": "PersonX wants a new wardrobe",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.38785243034362793,
+      "head": "PersonX wants a new wardrobe",
+      "relation": "xIntent",
+      "tail": "to be fashionable"
+    },
+    {
+      "score": 0.3878523111343384,
+      "head": "PersonX wants a new wardrobe",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3837848901748657,
+      "head": "PersonX and PersonY get new clothes",
+      "relation": "xEffect",
+      "tail": "and PersonY feel better about themselves"
+    },
+    {
+      "score": 0.3818017244338989,
+      "head": "PersonX shops for clothes",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3818017244338989,
+      "head": "PersonX shops for clothes",
+      "relation": "xNeed",
+      "tail": "to be in the mood to shop"
+    },
+    {
+      "score": 0.3766489624977112,
+      "head": "PersonX becomes a fashion designer",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.3766489624977112,
+      "head": "PersonX becomes a fashion designer",
+      "relation": "xIntent",
+      "tail": "to be famous"
+    },
+    {
+      "score": 0.37664884328842163,
+      "head": "PersonX becomes a fashion designer",
+      "relation": "xIntent",
+      "tail": "to make money"
+    },
+    {
+      "score": 0.36600661277770996,
+      "head": "PersonX knows how to choose clothes",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3660064935684204,
+      "head": "PersonX knows how to choose clothes",
+      "relation": "xReact",
+      "tail": "comfortable"
+    },
+    {
+      "score": 0.36600643396377563,
+      "head": "PersonX knows how to choose clothes",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3634684681892395,
+      "head": "PersonX sews dresses at home",
+      "relation": "xIntent",
+      "tail": "to create something beautiful"
+    },
+    {
+      "score": 0.3634684681892395,
+      "head": "PersonX sews dresses at home",
+      "relation": "xReact",
+      "tail": "creative"
+    },
+    {
+      "score": 0.3618028163909912,
+      "head": "PersonX shops for a summer dress",
+      "relation": "xEffect",
+      "tail": "buys a dress"
+    },
+    {
+      "score": 0.36180269718170166,
+      "head": "PersonX shops for a summer dress",
+      "relation": "xEffect",
+      "tail": "is wearing a summer dress"
+    },
+    {
+      "score": 0.36180269718170166,
+      "head": "PersonX shops for a summer dress",
+      "relation": "xReact",
+      "tail": "beautiful"
+    }
+  ]
+}

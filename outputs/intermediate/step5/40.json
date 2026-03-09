@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: I bought Bailey's kids a toy.\nS2: That's so nice of you.\nS1: Yeah, I did it because I wanted them to be happy and entertained.",
+  "central_words": [
+    "Bailey",
+    "child",
+    "toy",
+    "happiness"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ happy",
+    "car ─[/r/HasReaction]→ sad",
+    "car ─[/r/Desires]→ to_be_fixed"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "Oh my gosh. The weather outside is just terrible.": [
+    {
+      "score": 0.5929654240608215,
+      "head": "PersonX thinks the weather is horrible",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.5389479994773865,
+      "head": "PersonX is disappointed about the weather",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4935067892074585,
+      "head": "PersonX does not complain about the weather",
+      "relation": "xAttr",
+      "tail": "patient"
+    },
+    {
+      "score": 0.4868590831756592,
+      "head": "PersonX complains about the bad weather",
+      "relation": "xAttr",
+      "tail": "a whiner"
+    },
+    {
+      "score": 0.4868590831756592,
+      "head": "PersonX complains about the bad weather",
+      "relation": "xAttr",
+      "tail": "pessimistic"
+    },
+    {
+      "score": 0.48586559295654297,
+      "head": "PersonX is upset about the weather",
+      "relation": "xReact",
+      "tail": "miserable"
+    },
+    {
+      "score": 0.4810078740119934,
+      "head": "PersonX and PersonY have a bad weather",
+      "relation": "xEffect",
+      "tail": "and PersonY are stuck in the snow"
+    },
+    {
+      "score": 0.47085869312286377,
+      "head": "PersonX does not like the weather",
+      "relation": "xReact",
+      "tail": "gloomy"
+    },
+    {
+      "score": 0.470858633518219,
+      "head": "PersonX does not like the weather",
+      "relation": "xEffect",
+      "tail": "complains about the weather"
+    },
+    {
+      "score": 0.470858633518219,
+      "head": "PersonX does not like the weather",
+      "relation": "xWant",
+      "tail": "to be somewhere else"
+    },
+    {
+      "score": 0.46810436248779297,
+      "head": "PersonX hates the weather",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4681042432785034,
+      "head": "PersonX hates the weather",
+      "relation": "xEffect",
+      "tail": "is depressed"
+    },
+    {
+      "score": 0.4667034149169922,
+      "head": "PersonX is upset by the weather",
+      "relation": "xIntent",
+      "tail": "to be in a sunny place"
+    },
+    {
+      "score": 0.46397864818573,
+      "head": "PersonX is tired of the weather",
+      "relation": "xWant",
+      "tail": "to go to the beach"
+    },
+    {
+      "score": 0.46397864818573,
+      "head": "PersonX is tired of the weather",
+      "relation": "xAttr",
+      "tail": "impatient"
+    },
+    {
+      "score": 0.4639192819595337,
+      "head": "PersonX is unhappy about the weather",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.4639192819595337,
+      "head": "PersonX is unhappy about the weather",
+      "relation": "xIntent",
+      "tail": "to be warm"
+    },
+    {
+      "score": 0.45238298177719116,
+      "head": "PersonX doesn’t like the weather",
+      "relation": "xWant",
+      "tail": "to have a sunny day"
+    },
+    {
+      "score": 0.440635621547699,
+      "head": "PersonX is annoyed by the weather",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4391786456108093,
+      "head": "PersonX mentions the weather",
+      "relation": "xAttr",
+      "tail": "perceptive"
+    }
+  ],
+  "I know. I stayed in all day. What have you been up to?": [
+    {
+      "score": 0.3642194867134094,
+      "head": "PersonX has a relaxing day",
+      "relation": "xIntent",
+      "tail": "to be relaxed"
+    },
+    {
+      "score": 0.35440486669540405,
+      "head": "PersonX wonders how to get through the weekend",
+      "relation": "xAttr",
+      "tail": "worried"
+    }
+  ],
+  "I was going to stay in, but I took a trip to the mall.": [
+    {
+      "score": 0.4613010287284851,
+      "head": "PersonX was at the mall",
+      "relation": "xIntent",
+      "tail": "to go shopping"
+    },
+    {
+      "score": 0.44795840978622437,
+      "head": "PersonX decides to leave the mall",
+      "relation": "xIntent",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.44795840978622437,
+      "head": "PersonX decides to leave the mall",
+      "relation": "xIntent",
+      "tail": "to be free"
+    },
+    {
+      "score": 0.44548577070236206,
+      "head": "PersonX passes out at the mall",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.43497562408447266,
+      "head": "PersonX and PersonY in the mall",
+      "relation": "xEffect",
+      "tail": "and PersonY shop"
+    },
+    {
+      "score": 0.4336695671081543,
+      "head": "PersonX decides to go to the mall",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4336695671081543,
+      "head": "PersonX decides to go to the mall",
+      "relation": "xIntent",
+      "tail": "to go shopping"
+    },
+    {
+      "score": 0.41212618350982666,
+      "head": "PersonX leaves the mall",
+      "relation": "xIntent",
+      "tail": "to escape the mall"
+    },
+    {
+      "score": 0.41143566370010376,
+      "head": "PersonX wants to go to the mall",
+      "relation": "xEffect",
+      "tail": "goes to the mall"
+    },
+    {
+      "score": 0.4108794927597046,
+      "head": "PersonX goes to mall",
+      "relation": "xEffect",
+      "tail": "buys a new outfit"
+    },
+    {
+      "score": 0.4108794927597046,
+      "head": "PersonX goes to mall",
+      "relation": "xIntent",
+      "tail": "to buy a new pair of shoes"
+    },
+    {
+      "score": 0.4108794927597046,
+      "head": "PersonX goes to mall",
+      "relation": "xWant",
+      "tail": "to shop"
+    },
+    {
+      "score": 0.4062207341194153,
+      "head": "PersonX walks through the mall",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4062207341194153,
+      "head": "PersonX walks through the mall",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.40173524618148804,
+      "head": "PersonX goes shopping at the shopping mall",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3975095748901367,
+      "head": "PersonX suggests going to the mall",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.3919045329093933,
+      "head": "PersonX visits PersonY at the mall",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.389535129070282,
+      "head": "PersonX spends an afternoon at the mall",
+      "relation": "xEffect",
+      "tail": "buys a new outfit"
+    },
+    {
+      "score": 0.38627350330352783,
+      "head": "PersonX and PersonY meet at the mall",
+      "relation": "xReact",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3855658769607544,
+      "head": "PersonX spends all day at the mall",
+      "relation": "xEffect",
+      "tail": "is tired"
+    }
+  ]
+}

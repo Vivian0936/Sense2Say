@@ -1,0 +1,98 @@
+{
+  "dialogue_id": "Taylor stayed up all night to study for a very important exam which made up a large portion of their grade.",
+  "zero_hop_nodes": [
+    "hard",
+    "exam",
+    "grade",
+    "night",
+    "work",
+    "sure"
+  ],
+  "nodes": [
+    "computers",
+    "hard",
+    "sleep",
+    "dream",
+    "class",
+    "midterm",
+    "night",
+    "fail",
+    "grade",
+    "job",
+    "computer",
+    "sure",
+    "work",
+    "test",
+    "bar",
+    "exam",
+    "a/n",
+    "evening"
+  ],
+  "edges": [
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "midterm",
+      "target": "exam",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "a/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "fail",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "test",
+      "target": "exam",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "exam",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

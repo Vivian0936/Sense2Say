@@ -1,0 +1,69 @@
+{
+  "dialogue_id": "Carson is a car salesman, and yesterday they struck another deal and made a lot of money.",
+  "zero_hop_nodes": [
+    "money",
+    "sale",
+    "care"
+  ],
+  "nodes": [
+    "bank",
+    "discount",
+    "care",
+    "price",
+    "sale",
+    "concern",
+    "wallet",
+    "k_mart",
+    "money",
+    "loving",
+    "love",
+    "profit"
+  ],
+  "edges": [
+    {
+      "source": "bank",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "discount",
+      "target": "sale",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "care",
+      "target": "love",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "care",
+      "target": "loving",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "care",
+      "target": "concern",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sale",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sale",
+      "target": "k_mart",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "wallet",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "profit",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

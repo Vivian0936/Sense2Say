@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I overheard Sydney's parents arguing about a divorce the other day\nS2: Oh no, what did Sydney say about it?\nS1: Well I didn't say anything to her, I am afraid she will get too upset",
+  "central_words": [
+    "Sydney",
+    "parent",
+    "divorce",
+    "fear",
+    "upset_emotion"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ good",
+    "doctor ─[/r/Desires]→ to_help_people",
+    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+  ],
+  "hints": [
+    "Doctor often makes people feel good.",
+    "Doctor often comes from a desire to to help people."
+  ],
+  "response": "I'm really sorry to hear that. If she does need someone to talk to, perhaps suggesting a visit to a doctor might help her cope better with her feelings."
+}

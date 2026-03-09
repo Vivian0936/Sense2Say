@@ -1,0 +1,103 @@
+{
+  "dialogue_id": "Jan decided on Friday to light a fire under the brush in her pit in the backyard.",
+  "zero_hop_nodes": [
+    "fire",
+    "pit",
+    "night",
+    "backyard",
+    "warm",
+    "cold"
+  ],
+  "nodes": [
+    "sleep",
+    "dream",
+    "rosebush",
+    "smoke",
+    "night",
+    "apple_tree",
+    "cherry",
+    "warm",
+    "cold",
+    "peach",
+    "garden",
+    "fire",
+    "pit",
+    "snake",
+    "evening",
+    "burn_things",
+    "backyard",
+    "hot"
+  ],
+  "edges": [
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "rosebush",
+      "target": "backyard",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "smoke",
+      "target": "fire",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "apple_tree",
+      "target": "backyard",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cherry",
+      "target": "pit",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "peach",
+      "target": "pit",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "fire",
+      "target": "burn_things",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "fire",
+      "target": "hot",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "pit",
+      "target": "snake",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "snake",
+      "target": "garden",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "backyard",
+      "target": "garden",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

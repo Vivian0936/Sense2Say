@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: Have you seen my glasses?\nS2: I thought I saw them upstairs, in the hallway bathroom.\nS1: I can't believe I have to climb that staircase again.",
+  "central_words": [
+    "glass",
+    "hallway",
+    "bathroom",
+    "staircase"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/Desires]→ to_help_the_patient",
+    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+  ]
+}

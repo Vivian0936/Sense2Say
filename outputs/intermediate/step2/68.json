@@ -1,0 +1,68 @@
+{
+  "dialogue_id": "Kai exceeded expectations on the date and brought a limo, flowers, and chocolates.",
+  "original_nodes": [
+    "date",
+    "limo",
+    "flower",
+    "chocolate"
+  ],
+  "refined_nodes": [
+    "date",
+    "limousine",
+    "flower",
+    "chocolate"
+  ],
+  "mapping": {
+    "date": "date",
+    "limo": "limousine",
+    "flower": "flower",
+    "chocolate": "chocolate"
+  },
+  "edges": [
+    {
+      "source": "candy",
+      "target": "chocolate",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "plant",
+      "target": "flower",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "chocolate",
+      "target": "food",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "chocolate",
+      "target": "box",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "date",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "date",
+      "target": "due",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "date",
+      "target": "calendar",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "iris",
+      "target": "flower",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "hibiscus",
+      "target": "flower",
+      "label": "/r/IsA"
+    }
+  ]
+}

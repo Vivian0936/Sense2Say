@@ -1,0 +1,39 @@
+{
+  "dialogue_id": "After listening to bad investment advice from a friend, Jesse lost every cent.",
+  "zero_hop_nodes": [
+    "entire",
+    "investment",
+    "company"
+  ],
+  "nodes": [
+    "investment",
+    "business",
+    "entire",
+    "company",
+    "toyota",
+    "corporation",
+    "gaining_more_land"
+  ],
+  "edges": [
+    {
+      "source": "investment",
+      "target": "gaining_more_land",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "business",
+      "target": "company",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "company",
+      "target": "toyota",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "company",
+      "target": "corporation",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I finally found out what was going on at my place!\nS2: What happened, what was it?\nS1: I caught a mouse that was the responsible for the gnawing sounds.",
+  "central_words": [
+    "mouse",
+    "responsibility",
+    "sound"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/HasReaction]→ excited",
+    "pizza ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Pizza often comes from a desire to to eat pizza.",
+    "Pizza often makes people feel excited.",
+    "Pizza often makes people feel happy."
+  ],
+  "response": "Wow, that must have been quite the adventure! Catching a mouse can be tough work, but you handled it well. Maybe now you can finally enjoy a peaceful night. How about ordering a pizza for dinner to celebrate your victory?"
+}

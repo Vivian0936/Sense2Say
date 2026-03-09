@@ -1,0 +1,588 @@
+{
+  "I am throwing a birthday party for my friend.": [
+    {
+      "score": 0.5977461338043213,
+      "head": "PersonX throws a birthday party",
+      "relation": "xAttr",
+      "tail": "social"
+    },
+    {
+      "score": 0.592694878578186,
+      "head": "PersonX is having a birthday party",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.5925450921058655,
+      "head": "PersonX decides to throw a birthday party",
+      "relation": "xIntent",
+      "tail": "to be the center of attention"
+    },
+    {
+      "score": 0.5780308842658997,
+      "head": "PersonX and PersonY talk about birthday party",
+      "relation": "xIntent",
+      "tail": "to plan a party"
+    },
+    {
+      "score": 0.5780308842658997,
+      "head": "PersonX and PersonY talk about birthday party",
+      "relation": "xEffect",
+      "tail": "and PersonY are excited about the party"
+    },
+    {
+      "score": 0.566105842590332,
+      "head": "PersonX gives PersonY a birthday party",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.5657080411911011,
+      "head": "PersonX enjoys his birthday party",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.5657080411911011,
+      "head": "PersonX enjoys his birthday party",
+      "relation": "xAttr",
+      "tail": "a happy person"
+    },
+    {
+      "score": 0.5555798411369324,
+      "head": "PersonX is invited to a birthday party",
+      "relation": "xIntent",
+      "tail": "to be a part of a group"
+    },
+    {
+      "score": 0.5508469343185425,
+      "head": "PersonX plans a birthday party",
+      "relation": "xWant",
+      "tail": "to go to the party"
+    },
+    {
+      "score": 0.548426628112793,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.548426628112793,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.533414363861084,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xWant",
+      "tail": "to make sure that everyone has a good time"
+    },
+    {
+      "score": 0.533414363861084,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.5298067331314087,
+      "head": "PersonX invites PersonY to his birthday party",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.5268299579620361,
+      "head": "PersonX invites personY to her birthday party",
+      "relation": "xIntent",
+      "tail": "to be friends with personY"
+    },
+    {
+      "score": 0.5255815982818604,
+      "head": "PersonX gives her best friend a birthday present",
+      "relation": "xIntent",
+      "tail": "to be a good friend"
+    },
+    {
+      "score": 0.5239825248718262,
+      "head": "PersonX organizes a birthday party",
+      "relation": "xNeed",
+      "tail": "to be able to plan a party"
+    },
+    {
+      "score": 0.5239824652671814,
+      "head": "PersonX organizes a birthday party",
+      "relation": "xIntent",
+      "tail": "to make a party for her friends"
+    },
+    {
+      "score": 0.5237059593200684,
+      "head": "PersonX goes to a child’s birthday party",
+      "relation": "xEffect",
+      "tail": "has fun"
+    }
+  ],
+  "That's nice of you. Is it a surprise party?": [
+    {
+      "score": 0.5523098707199097,
+      "head": "PersonX enjoys a surprise party",
+      "relation": "xWant",
+      "tail": "to throw a surprise party"
+    },
+    {
+      "score": 0.5259511470794678,
+      "head": "PersonX has set up a surprise party",
+      "relation": "xIntent",
+      "tail": "to surprise his friends"
+    },
+    {
+      "score": 0.525187611579895,
+      "head": "PersonX has a surprise party for PersonY",
+      "relation": "xAttr",
+      "tail": "a good host"
+    },
+    {
+      "score": 0.525187611579895,
+      "head": "PersonX has a surprise party for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.5222876667976379,
+      "head": "PersonX gives a surprise party",
+      "relation": "xIntent",
+      "tail": "to make everyone happy"
+    },
+    {
+      "score": 0.5174164175987244,
+      "head": "PersonX receives a surprise party",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.5134695768356323,
+      "head": "PersonX announces a surprise birthday party",
+      "relation": "xIntent",
+      "tail": "to make his friends happy"
+    },
+    {
+      "score": 0.5082556009292603,
+      "head": "PersonX gives PersonY a surprise party",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.5071884989738464,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.5071884989738464,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xWant",
+      "tail": "to make sure that everyone has a good time"
+    },
+    {
+      "score": 0.5052073001861572,
+      "head": "PersonX throws a surprise party",
+      "relation": "xIntent",
+      "tail": "to make a statement"
+    },
+    {
+      "score": 0.5052073001861572,
+      "head": "PersonX throws a surprise party",
+      "relation": "xIntent",
+      "tail": "to make his friends happy"
+    },
+    {
+      "score": 0.5052073001861572,
+      "head": "PersonX throws a surprise party",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.503738284111023,
+      "head": "PersonX plans a surprise party for PersonY",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.503738284111023,
+      "head": "PersonX plans a surprise party for PersonY",
+      "relation": "xWant",
+      "tail": "to keep PersonY happy"
+    },
+    {
+      "score": 0.49782633781433105,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.49782633781433105,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.49567943811416626,
+      "head": "PersonX plans for a surprise party",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4898858666419983,
+      "head": "PersonX organizes a surprise party for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.48873651027679443,
+      "head": "PersonX throws a surprise party for PersonY",
+      "relation": "xAttr",
+      "tail": "spontaneous"
+    }
+  ],
+  "No, she knows about it. She wanted to keep it low cost.": [
+    {
+      "score": 0.43135058879852295,
+      "head": "PersonX claims that she knows everything",
+      "relation": "xIntent",
+      "tail": "to show that she knows everything"
+    },
+    {
+      "score": 0.39916616678237915,
+      "head": "PersonX says she would consider it",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.3831005096435547,
+      "head": "PersonX explains her plans",
+      "relation": "xIntent",
+      "tail": "to be understood"
+    },
+    {
+      "score": 0.38310033082962036,
+      "head": "PersonX explains her plans",
+      "relation": "xEffect",
+      "tail": "is understood"
+    },
+    {
+      "score": 0.38169384002685547,
+      "head": "PersonX forgets that she owes it to herself",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.378614604473114,
+      "head": "PersonX finds that, oddly, she knows everything",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3728383779525757,
+      "head": "PersonX finds out something she should not have",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.3631290793418884,
+      "head": "PersonX has forgotten what she wanted to do",
+      "relation": "xWant",
+      "tail": "to remember what she wanted to do"
+    },
+    {
+      "score": 0.3598438501358032,
+      "head": "PersonX complains about her shopping experience",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3564310669898987,
+      "head": "PersonX realizes that she needs to know more",
+      "relation": "xEffect",
+      "tail": "studies harder"
+    },
+    {
+      "score": 0.3564310073852539,
+      "head": "PersonX realizes that she needs to know more",
+      "relation": "xNeed",
+      "tail": "to have a reason to know more"
+    },
+    {
+      "score": 0.35503774881362915,
+      "head": "PersonX spends her last dime",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3536219000816345,
+      "head": "PersonX knew she was out of it",
+      "relation": "xReact",
+      "tail": "discouraged"
+    },
+    {
+      "score": 0.35172706842422485,
+      "head": "PersonX says she has a gift",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.351070761680603,
+      "head": "PersonX writes a list of things she needs to buy",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.350588858127594,
+      "head": "PersonX is careful with her money",
+      "relation": "xReact",
+      "tail": "prudent"
+    }
+  ],
+  "Why, is she is paying for it herself?": [
+    {
+      "score": 0.5542466640472412,
+      "head": "PersonX forgets that she owes it to herself",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.5457648038864136,
+      "head": "PersonX gets paid what she asked for",
+      "relation": "xIntent",
+      "tail": "to get paid what she asked for"
+    },
+    {
+      "score": 0.5457648038864136,
+      "head": "PersonX gets paid what she asked for",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.5248836278915405,
+      "head": "PersonX pays her debts",
+      "relation": "xReact",
+      "tail": "good"
+    },
+    {
+      "score": 0.5248836278915405,
+      "head": "PersonX pays her debts",
+      "relation": "xReact",
+      "tail": "grateful"
+    },
+    {
+      "score": 0.5188795924186707,
+      "head": "PersonX gives away her money",
+      "relation": "xIntent",
+      "tail": "to help others"
+    },
+    {
+      "score": 0.5148657560348511,
+      "head": "PersonX pays for her crimes",
+      "relation": "xEffect",
+      "tail": "is in jail"
+    },
+    {
+      "score": 0.5124046802520752,
+      "head": "PersonX pays off her debt",
+      "relation": "xIntent",
+      "tail": "to have more money"
+    },
+    {
+      "score": 0.5058963298797607,
+      "head": "PersonX gives her money",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.5056012868881226,
+      "head": "PersonX decides to keep her money",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4944922924041748,
+      "head": "PersonX pays for her ticket",
+      "relation": "xNeed",
+      "tail": "to be able to afford the ticket"
+    },
+    {
+      "score": 0.4944922924041748,
+      "head": "PersonX pays for her ticket",
+      "relation": "xWant",
+      "tail": "to go to the movies"
+    },
+    {
+      "score": 0.4944922924041748,
+      "head": "PersonX pays for her ticket",
+      "relation": "xIntent",
+      "tail": "to get to the concert"
+    },
+    {
+      "score": 0.4933652877807617,
+      "head": "PersonX steals her money",
+      "relation": "xEffect",
+      "tail": "is arrested"
+    },
+    {
+      "score": 0.4933554530143738,
+      "head": "PersonX swears PersonY owes her money",
+      "relation": "xAttr",
+      "tail": "angry"
+    },
+    {
+      "score": 0.4911746382713318,
+      "head": "PersonX loses her paycheck",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4890928864479065,
+      "head": "PersonX pays for her taxi",
+      "relation": "xReact",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.48868441581726074,
+      "head": "PersonX gets rid of her extra cash",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4838000535964966,
+      "head": "PersonX gets her money",
+      "relation": "xWant",
+      "tail": "to buy something"
+    },
+    {
+      "score": 0.4825393557548523,
+      "head": "PersonX loses all of her money",
+      "relation": "xReact",
+      "tail": "disappointed"
+    }
+  ],
+  "I don't want her to.  I really want it to be very nice, so I got a really good cake.": [
+    {
+      "score": 0.5288960933685303,
+      "head": "PersonX orders her own birthday cake",
+      "relation": "xAttr",
+      "tail": "self-confident"
+    },
+    {
+      "score": 0.5287117958068848,
+      "head": "PersonX makes a cake for her family",
+      "relation": "xAttr",
+      "tail": "artistic"
+    },
+    {
+      "score": 0.4919687509536743,
+      "head": "PersonX buys a cake for dessert",
+      "relation": "xIntent",
+      "tail": "to eat dessert"
+    },
+    {
+      "score": 0.4919687509536743,
+      "head": "PersonX buys a cake for dessert",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.48779547214508057,
+      "head": "PersonX knows the recipe for cake",
+      "relation": "xAttr",
+      "tail": "a good cook"
+    },
+    {
+      "score": 0.48745572566986084,
+      "head": "PersonX brings a cake to a party",
+      "relation": "xEffect",
+      "tail": "is praised by the host"
+    },
+    {
+      "score": 0.48745572566986084,
+      "head": "PersonX brings a cake to a party",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.4745204448699951,
+      "head": "PersonX orders a cake for PersonY",
+      "relation": "xIntent",
+      "tail": "to be a good friend"
+    },
+    {
+      "score": 0.4745204448699951,
+      "head": "PersonX orders a cake for PersonY",
+      "relation": "xNeed",
+      "tail": "to be able to order a cake"
+    },
+    {
+      "score": 0.47408950328826904,
+      "head": "PersonX wants to bake another cake",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.47402381896972656,
+      "head": "PersonX makes a cake for his parents",
+      "relation": "xReact",
+      "tail": "appreciated"
+    },
+    {
+      "score": 0.47259092330932617,
+      "head": "PersonX buys a cake for the party",
+      "relation": "xIntent",
+      "tail": "to make a good impression"
+    },
+    {
+      "score": 0.47013115882873535,
+      "head": "PersonX gives a cake to PersonY",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.47013115882873535,
+      "head": "PersonX gives a cake to PersonY",
+      "relation": "xReact",
+      "tail": "generous"
+    },
+    {
+      "score": 0.4662747383117676,
+      "head": "PersonX insists on finishing the cake",
+      "relation": "xIntent",
+      "tail": "to be responsible"
+    },
+    {
+      "score": 0.4662747383117676,
+      "head": "PersonX insists on finishing the cake",
+      "relation": "xNeed",
+      "tail": "to be in the kitchen"
+    },
+    {
+      "score": 0.46598708629608154,
+      "head": "PersonX decides to make a cake for PersonY",
+      "relation": "xNeed",
+      "tail": "to have a baking skill"
+    },
+    {
+      "score": 0.46598708629608154,
+      "head": "PersonX decides to make a cake for PersonY",
+      "relation": "xNeed",
+      "tail": "to have a cake recipe"
+    },
+    {
+      "score": 0.46545326709747314,
+      "head": "PersonX's mother bakes a cake",
+      "relation": "xEffect",
+      "tail": "gets a cake"
+    },
+    {
+      "score": 0.46545326709747314,
+      "head": "PersonX's mother bakes a cake",
+      "relation": "xEffect",
+      "tail": "gets a birthday cake"
+    }
+  ]
+}

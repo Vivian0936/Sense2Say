@@ -1,0 +1,49 @@
+{
+  "dialogue_id": "Taylor had left their phone at home, so Taylor politely asked someone for the time.",
+  "zero_hop_nodes": [
+    "phone",
+    "home"
+  ],
+  "nodes": [
+    "house",
+    "phone",
+    "cell",
+    "call",
+    "desk",
+    "nest",
+    "home",
+    "place"
+  ],
+  "edges": [
+    {
+      "source": "house",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "phone",
+      "target": "call",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "phone",
+      "target": "desk",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "phone",
+      "target": "cell",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nest",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "dialogue_context": "S1: That contract was tough to read.\nS2: I know, I just skimmed over it and got confused.\nS1: I just hope that I didn't miss anything that will hurt me.\nS2: I think will be fine it was just a lot of technical talk.\nS1: Yeah, we've got this.",
+  "central_words": [
+    "contract",
+    "challenging_contract",
+    "agreement",
+    "technical_aspect",
+    "discussion"
+  ],
+  "final_edges": [
+    "contract ─[/r/HasReaction]→ discouraged",
+    "contract ─[/r/HasReaction]→ determined",
+    "contract ─[/r/LeadsTo]→ is_angry",
+    "contract ─[/r/HasProperty]→ weak",
+    "contract ─[/r/Desires]→ to_make_money",
+    "contract ─[/r/HasReaction]→ relieved",
+    "contract ─[/r/HasProperty]→ uncooperative",
+    "contract ─[/r/LeadsTo]→ loses_his_job",
+    "contract ─[/r/Desires]→ to_get_rid_of_the_contract",
+    "contract ─[/r/HasReaction]→ anxious",
+    "contract ─[/r/HasPrerequisite]→ to_have_a_big_project",
+    "contract ─[/r/HasReaction]→ excited",
+    "contract ─[/r/LeadsTo]→ is_happy",
+    "contract ─[/r/HasReaction]→ motivated",
+    "contract ─[/r/Desires]→ to_sign_the_contract",
+    "contract ─[/r/HasReaction]→ happy",
+    "contract ─[/r/LeadsTo]→ is_happy",
+    "contract ─[/r/Desires]→ to_make_money"
+  ]
+}

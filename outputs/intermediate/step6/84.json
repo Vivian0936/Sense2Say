@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: I'd like to run as class president.\nS2: That is a hard job. Are you sure you can handle it?\nS1: I'm sure I can. It will be good practice for my future.\nS2: What would you like to be after we graduate?\nS1: I would like to go into politics. I find this very interesting.",
+  "central_words": [
+    "class",
+    "presidency",
+    "difficulty",
+    "position",
+    "certainty",
+    "practice",
+    "future",
+    "politics",
+    "interest"
+  ],
+  "selected_inference_edges": [
+    "computer ─[/r/HasReaction]→ frustrated",
+    "computer ─[/r/HasReaction]→ annoyed",
+    "computer ─[/r/Desires]→ to_be_fixed"
+  ],
+  "hints": [
+    "Computer often makes people feel frustrated.",
+    "Computer often makes people feel annoyed.",
+    "Computer often comes from a desire to to be fixed."
+  ],
+  "response": "That's great to hear! Running as class president will definitely help you develop some important skills for your future in politics. Have you considered focusing on organizing school events and being a bridge between students and faculty? What do you envision for our school community if you are elected?"
+}

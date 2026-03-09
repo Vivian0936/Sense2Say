@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: This was a really hard exam to take\nS2: yeah, I cant believe that it is 90% of our grade and it's due soon\nS1: I stayed up all night, but I believe all the hard work and studying will pay of for sure one of these days!",
+  "central_words": [
+    "difficult_exam",
+    "exam",
+    "grade",
+    "night",
+    "work",
+    "confident_response"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ worried",
+    "car ─[/r/Desires]→ to_get_it_fixed",
+    "car ─[/r/HasReaction]→ frustrated"
+  ],
+  "hints": [
+    "Car often makes people feel worried.",
+    "Car often comes from a desire to to get it fixed.",
+    "Car often makes people feel frustrated."
+  ],
+  "response": "I completely get how you feel—exams can be stressful. Maybe try taking a short drive to clear your head and give yourself a break from studying; it might help you think more clearly when you get back to it."
+}

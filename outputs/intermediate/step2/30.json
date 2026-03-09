@@ -1,0 +1,31 @@
+{
+  "dialogue_id": "Jordan quickly stopped. They were asked nicely and meant no offense.",
+  "original_nodes": [
+    "girlfriend",
+    "controlling",
+    "sorry",
+    "agreeance",
+    "offense"
+  ],
+  "refined_nodes": [
+    "girlfriend",
+    "controlling_behavior",
+    "apology",
+    "agreement",
+    "offensive_action"
+  ],
+  "mapping": {
+    "girlfriend": "girlfriend",
+    "controlling": "controlling_behavior",
+    "sorry": "apology",
+    "agreeance": "agreement",
+    "offense": "offensive_action"
+  },
+  "edges": [
+    {
+      "source": "offensive_action",
+      "target": "offender/n",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

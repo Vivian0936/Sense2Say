@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I tried to start a fire in the pit last night .\nS2: Was it nice? You have such a great backyard.\nS1: Yeah. So warm on a cold night.",
+  "central_words": [
+    "fire",
+    "fire_pit",
+    "night",
+    "backyard",
+    "warmth",
+    "coldness"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ jittery",
+    "coffee ─[/r/HasReaction]→ anxious",
+    "coffee ─[/r/HasReaction]→ alert"
+  ],
+  "hints": [
+    "Coffee often makes people feel jittery.",
+    "Coffee often makes people feel anxious.",
+    "Coffee often makes people feel alert."
+  ],
+  "response": "I can imagine how cozy it was to sit by the fire. Maybe you could try starting a fire again sometime to enjoy another calm night—how about roasting some marshmallows?"
+}

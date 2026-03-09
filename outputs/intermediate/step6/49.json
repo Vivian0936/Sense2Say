@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: Carson has so much stuff!\nS2: What do you mean?\nS1: Carson is moving and had some stuff he couldn't bring it all with himself, so I helped and took some of his stuff for him .",
+  "central_words": [
+    "Carson"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ annoyed",
+    "car ─[/r/HasReaction]→ worried"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often makes people feel annoyed.",
+    "Car often makes people feel worried."
+  ],
+  "response": "I bet it was a lot to handle. Maybe you could suggest he rent a moving truck next time or get some help from friends—that would make things easier."
+}

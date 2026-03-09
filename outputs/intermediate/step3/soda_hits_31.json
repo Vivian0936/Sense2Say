@@ -1,0 +1,247 @@
+{
+  "This story of mine's been getting a lot of attention on the internet!": [
+    {
+      "score": 0.3999479413032532,
+      "head": "PersonX knows a great story",
+      "relation": "xWant",
+      "tail": "to tell the story"
+    },
+    {
+      "score": 0.3940403461456299,
+      "head": "PersonX tells PersonY a good story",
+      "relation": "xAttr",
+      "tail": "entertaining"
+    },
+    {
+      "score": 0.3861686587333679,
+      "head": "PersonX tells good stories",
+      "relation": "xAttr",
+      "tail": "entertaining"
+    },
+    {
+      "score": 0.38000214099884033,
+      "head": "PersonX and PersonY share stories",
+      "relation": "xReact",
+      "tail": "intimate"
+    },
+    {
+      "score": 0.38000208139419556,
+      "head": "PersonX and PersonY share stories",
+      "relation": "xReact",
+      "tail": "close"
+    },
+    {
+      "score": 0.377705454826355,
+      "head": "PersonX is wrong to tell such stories",
+      "relation": "xWant",
+      "tail": "to be more honest"
+    },
+    {
+      "score": 0.377705454826355,
+      "head": "PersonX is wrong to tell such stories",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.37746304273605347,
+      "head": "PersonX wants to hear a story",
+      "relation": "xNeed",
+      "tail": "to be interested in stories"
+    },
+    {
+      "score": 0.37703847885131836,
+      "head": "PersonX tells PersonY a nice story",
+      "relation": "xIntent",
+      "tail": "to be liked by PersonY"
+    },
+    {
+      "score": 0.37703847885131836,
+      "head": "PersonX tells PersonY a nice story",
+      "relation": "xEffect",
+      "tail": "is thanked by PersonY"
+    },
+    {
+      "score": 0.37703847885131836,
+      "head": "PersonX tells PersonY a nice story",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.3763235807418823,
+      "head": "PersonX shares many interesting stories",
+      "relation": "xIntent",
+      "tail": "to entertain"
+    },
+    {
+      "score": 0.3763235807418823,
+      "head": "PersonX shares many interesting stories",
+      "relation": "xReact",
+      "tail": "inspired"
+    },
+    {
+      "score": 0.3732767105102539,
+      "head": "PersonX looks for more stories",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.3732767105102539,
+      "head": "PersonX looks for more stories",
+      "relation": "xAttr",
+      "tail": "persistent"
+    },
+    {
+      "score": 0.3732767105102539,
+      "head": "PersonX looks for more stories",
+      "relation": "xEffect",
+      "tail": "writes more stories"
+    },
+    {
+      "score": 0.37124037742614746,
+      "head": "PersonX gives PersonY a story to tell",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.37021738290786743,
+      "head": "PersonX gets his story published",
+      "relation": "xIntent",
+      "tail": "to be famous"
+    },
+    {
+      "score": 0.3658839464187622,
+      "head": "PersonX tells stories about his life",
+      "relation": "xReact",
+      "tail": "comfortable"
+    },
+    {
+      "score": 0.3651723861694336,
+      "head": "PersonX writes a funny story",
+      "relation": "xIntent",
+      "tail": "to be a writer"
+    }
+  ],
+  "How many followers do you have now?": [],
+  "A lot! People are really enjoying reading it.": [
+    {
+      "score": 0.5101084113121033,
+      "head": "PersonX enjoys reading a good book",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4725143313407898,
+      "head": "PersonX enjoys reading literature",
+      "relation": "xReact",
+      "tail": "inspired"
+    },
+    {
+      "score": 0.46499359607696533,
+      "head": "PersonX reads the entire book",
+      "relation": "xAttr",
+      "tail": "a good reader"
+    },
+    {
+      "score": 0.4631829261779785,
+      "head": "PersonX enjoys a good book",
+      "relation": "xReact",
+      "tail": "entertained"
+    },
+    {
+      "score": 0.4614523649215698,
+      "head": "PersonX reads more books",
+      "relation": "xIntent",
+      "tail": "to be a better person"
+    },
+    {
+      "score": 0.45894891023635864,
+      "head": "PersonX gets excited about the book",
+      "relation": "xWant",
+      "tail": "to read the book"
+    },
+    {
+      "score": 0.458840012550354,
+      "head": "PersonX reads interesting books",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.458840012550354,
+      "head": "PersonX reads interesting books",
+      "relation": "xIntent",
+      "tail": "to be informed"
+    },
+    {
+      "score": 0.4551893472671509,
+      "head": "PersonX likes reading a book",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.4532991647720337,
+      "head": "PersonX claims to love reading",
+      "relation": "xEffect",
+      "tail": "becomes a bookworm"
+    },
+    {
+      "score": 0.45313918590545654,
+      "head": "PersonX reads an entire book",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.4498961567878723,
+      "head": "PersonX reads books well",
+      "relation": "xEffect",
+      "tail": "learns to read"
+    },
+    {
+      "score": 0.44856131076812744,
+      "head": "PersonX read the rest of the book",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.44856131076812744,
+      "head": "PersonX read the rest of the book",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4434901475906372,
+      "head": "PersonX reads some of the book",
+      "relation": "xEffect",
+      "tail": "gains knowledge"
+    },
+    {
+      "score": 0.4434901475906372,
+      "head": "PersonX reads some of the book",
+      "relation": "xReact",
+      "tail": "interested"
+    },
+    {
+      "score": 0.44349008798599243,
+      "head": "PersonX reads some of the book",
+      "relation": "xIntent",
+      "tail": "to read the book"
+    },
+    {
+      "score": 0.44343870878219604,
+      "head": "PersonX reads many books",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.43661361932754517,
+      "head": "PersonX reads every book",
+      "relation": "xEffect",
+      "tail": "reads more than any other student"
+    },
+    {
+      "score": 0.43479740619659424,
+      "head": "PersonX enjoys a book",
+      "relation": "xReact",
+      "tail": "pleased"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "dialogue_id": "After a long day at work and eating dinner, Bailey fell asleep on the couch.",
+  "original_nodes": [
+    "night",
+    "peaceful",
+    "real",
+    "dinner"
+  ],
+  "refined_nodes": [
+    "night",
+    "peaceful_night",
+    "real_dinner",
+    "dinner"
+  ],
+  "mapping": {
+    "night": "night",
+    "peaceful": "peaceful_night",
+    "real": "real_dinner",
+    "dinner": "dinner"
+  },
+  "edges": [
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meal",
+      "target": "dinner",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "napkin",
+      "target": "dinner",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dinner",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

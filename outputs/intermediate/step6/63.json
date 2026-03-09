@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: Oh my God! I made it really late today at the office!\nS2: Yeah, I saw you arriving late, what happened?\nS1: Last night I was watching a movie, so I forget to set my alarm and ended up waking up too late!",
+  "central_words": [
+    "god",
+    "late_time",
+    "office",
+    "night",
+    "movie",
+    "alarm_clock"
+  ],
+  "selected_inference_edges": [
+    "tired ─[/r/Desires]→ to_take_a_nap",
+    "tired ─[/r/Desires]→ to_go_to_bed",
+    "tired ─[/r/HasReaction]→ sleepy"
+  ],
+  "hints": [
+    "Tired often comes from a desire to to take a nap.",
+    "Tired often comes from a desire to to go to bed.",
+    "Tired often makes people feel sleepy."
+  ],
+  "response": "I get it, that can be so frustrating. Why don't you take a quick power nap before dinner to help you feel more energized?"
+}

@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I feel really bad about something I did today\nS2: what did you do to feel bad?\nS1: I was being really mean to people at work, I just felt angry",
+  "central_words": [
+    "rude_behavior",
+    "occupation",
+    "angry_emotion"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_see_a_doctor",
+    "doctor ─[/r/HasReaction]→ reassured",
+    "doctor ─[/r/HasReaction]→ concerned"
+  ],
+  "hints": [
+    "Doctor often comes from a desire to to see a doctor.",
+    "Doctor often makes people feel reassured.",
+    "Doctor often makes people feel concerned."
+  ],
+  "response": "I'm sorry to hear you're feeling bad about the way you acted at work. If you want to talk more about it or need advice, I'm here to listen. Want to schedule a meeting with a counselor to discuss it further?"
+}

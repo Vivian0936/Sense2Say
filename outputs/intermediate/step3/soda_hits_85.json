@@ -1,0 +1,266 @@
+{
+  "Riley I am really going to miss you!": [
+    {
+      "score": 0.4302143454551697,
+      "head": "PersonX misses her",
+      "relation": "xReact",
+      "tail": "alone"
+    },
+    {
+      "score": 0.42281830310821533,
+      "head": "PersonX misses school",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4202803373336792,
+      "head": "PersonX misses her daughter",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.41743940114974976,
+      "head": "PersonX misses her family",
+      "relation": "xWant",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.4060959815979004,
+      "head": "PersonX misses her friends",
+      "relation": "xEffect",
+      "tail": "decides to visit her friends"
+    },
+    {
+      "score": 0.3997949957847595,
+      "head": "PersonX misses her mother",
+      "relation": "xAttr",
+      "tail": "sad"
+    },
+    {
+      "score": 0.39639079570770264,
+      "head": "PersonX goes to the school reunion",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.38803303241729736,
+      "head": "PersonX is missing her friend",
+      "relation": "xEffect",
+      "tail": "feels lonely"
+    },
+    {
+      "score": 0.38803303241729736,
+      "head": "PersonX is missing her friend",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.38711798191070557,
+      "head": "PersonX misses her old home",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38711798191070557,
+      "head": "PersonX misses her old home",
+      "relation": "xEffect",
+      "tail": "is sad"
+    },
+    {
+      "score": 0.3849884271621704,
+      "head": "PersonX greets you",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.3849884271621704,
+      "head": "PersonX greets you",
+      "relation": "xReact",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.3836759328842163,
+      "head": "PersonX begins to miss home",
+      "relation": "xAttr",
+      "tail": "homesick"
+    },
+    {
+      "score": 0.38132244348526,
+      "head": "PersonX goes to a school reunion",
+      "relation": "xIntent",
+      "tail": "to see old friends"
+    },
+    {
+      "score": 0.38111621141433716,
+      "head": "PersonX, moving away from her, leaves",
+      "relation": "xEffect",
+      "tail": "is single"
+    },
+    {
+      "score": 0.38111621141433716,
+      "head": "PersonX, moving away from her, leaves",
+      "relation": "xEffect",
+      "tail": "is sad"
+    },
+    {
+      "score": 0.3797682523727417,
+      "head": "PersonX says goodbye",
+      "relation": "xEffect",
+      "tail": "leaves"
+    },
+    {
+      "score": 0.3782690763473511,
+      "head": "PersonX starts missing school again",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.3765031695365906,
+      "head": "PersonX promises to visit me",
+      "relation": "xReact",
+      "tail": "pleased"
+    }
+  ],
+  "I know I'm going to miss you too!": [
+    {
+      "score": 0.363101065158844,
+      "head": "PersonX misses her family",
+      "relation": "xWant",
+      "tail": "to go home"
+    },
+    {
+      "score": 0.3552623987197876,
+      "head": "PersonX misses her daughter",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.35040074586868286,
+      "head": "PersonX misses school",
+      "relation": "xReact",
+      "tail": "sad"
+    }
+  ],
+  "You are like my best friend are you sure you have to move?": [
+    {
+      "score": 0.4699714779853821,
+      "head": "PersonX tells PersonY to move",
+      "relation": "xIntent",
+      "tail": "to make PersonY move"
+    },
+    {
+      "score": 0.456701397895813,
+      "head": "PersonX suggests moving",
+      "relation": "xIntent",
+      "tail": "to be closer to his family"
+    },
+    {
+      "score": 0.45670127868652344,
+      "head": "PersonX suggests moving",
+      "relation": "xNeed",
+      "tail": "to be willing to move"
+    },
+    {
+      "score": 0.4564950466156006,
+      "head": "PersonX and PersonY move to a new city",
+      "relation": "xWant",
+      "tail": "to visit his friends"
+    },
+    {
+      "score": 0.45097047090530396,
+      "head": "PersonX knows that PersonY will be moved",
+      "relation": "xEffect",
+      "tail": "is happy that PersonY will be moved"
+    },
+    {
+      "score": 0.4330531358718872,
+      "head": "PersonX asks the other person to move",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.4285150170326233,
+      "head": "PersonX asks PersonY to move out",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.4285150170326233,
+      "head": "PersonX asks PersonY to move out",
+      "relation": "xIntent",
+      "tail": "to have more privacy"
+    },
+    {
+      "score": 0.4285150170326233,
+      "head": "PersonX asks personY to move out",
+      "relation": "xAttr",
+      "tail": "demanding"
+    },
+    {
+      "score": 0.4214034080505371,
+      "head": "PersonX talks about moving",
+      "relation": "xNeed",
+      "tail": "to have been thinking about moving"
+    },
+    {
+      "score": 0.4213569760322571,
+      "head": "PersonX and PersonY move to another town",
+      "relation": "xEffect",
+      "tail": "and PersonY have a good time"
+    },
+    {
+      "score": 0.4213569760322571,
+      "head": "PersonX and PersonY move to another town",
+      "relation": "xIntent",
+      "tail": "to start a new life"
+    },
+    {
+      "score": 0.41736453771591187,
+      "head": "PersonX and PersonY move to their new home",
+      "relation": "xAttr",
+      "tail": "successful"
+    },
+    {
+      "score": 0.41652488708496094,
+      "head": "PersonX gives PersonY permission to move",
+      "relation": "xAttr",
+      "tail": "wise"
+    },
+    {
+      "score": 0.40780144929885864,
+      "head": "PersonX and PersonY move to the next town",
+      "relation": "xEffect",
+      "tail": "and PersonY have a good time"
+    },
+    {
+      "score": 0.40780144929885864,
+      "head": "PersonX and PersonY move to the next town",
+      "relation": "xIntent",
+      "tail": "to move on with his life"
+    },
+    {
+      "score": 0.40780144929885864,
+      "head": "PersonX and PersonY move to the next town",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.4056242108345032,
+      "head": "PersonX and PersonY move to the city",
+      "relation": "xIntent",
+      "tail": "to experience a new life"
+    },
+    {
+      "score": 0.40187811851501465,
+      "head": "PersonX thinks about moving out",
+      "relation": "xReact",
+      "tail": "lonely"
+    },
+    {
+      "score": 0.39980870485305786,
+      "head": "PersonX thinks of moving away",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    }
+  ]
+}

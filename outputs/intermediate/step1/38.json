@@ -1,0 +1,96 @@
+{
+  "dialogue_id": "After Casey's tooth fell out, Kendall put money under Casey's pillow while Casey was sleeping.",
+  "zero_hop_nodes": [
+    "tooth",
+    "kendall",
+    "joke",
+    "money",
+    "pillow"
+  ],
+  "nodes": [
+    "bank",
+    "bedroom",
+    "sleeping",
+    "bad",
+    "bed",
+    "joker/n",
+    "profit",
+    "pillow",
+    "laugh",
+    "joke",
+    "cavity",
+    "wallet",
+    "mouth",
+    "tooth",
+    "money",
+    "kendall",
+    "chew_food"
+  ],
+  "edges": [
+    {
+      "source": "bank",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleeping",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "joker/n",
+      "target": "joke",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "profit",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "pillow",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "pillow",
+      "target": "bedroom",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "pillow",
+      "target": "sleeping",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "joke",
+      "target": "bad",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "joke",
+      "target": "laugh",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cavity",
+      "target": "tooth",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "wallet",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "tooth",
+      "target": "mouth",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "tooth",
+      "target": "chew_food",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

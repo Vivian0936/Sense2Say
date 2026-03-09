@@ -1,0 +1,121 @@
+{
+  "dialogue_id": "Taylor was walking past her favorite store when they noticed a new dress so Taylore went to get a closer look.",
+  "original_nodes": [
+    "outlet",
+    "mall",
+    "sale",
+    "american",
+    "eagle",
+    "outfitters",
+    "cute",
+    "dress",
+    "mannequin",
+    "window"
+  ],
+  "refined_nodes": [
+    "outlet_store",
+    "shopping_mall",
+    "sale_event",
+    "American_brand",
+    "American_Eagle_Outfitters",
+    "clothing_store",
+    "attractive",
+    "dress",
+    "mannequin",
+    "store_window"
+  ],
+  "mapping": {
+    "outlet": "outlet_store",
+    "mall": "shopping_mall",
+    "sale": "sale_event",
+    "american": "American_brand",
+    "eagle": "American_Eagle_Outfitters",
+    "outfitters": "clothing_store",
+    "cute": "attractive",
+    "dress": "dress",
+    "mannequin": "mannequin",
+    "window": "store_window"
+  },
+  "edges": [
+    {
+      "source": "glass",
+      "target": "store_window",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping",
+      "target": "shopping_mall",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "k_mart",
+      "target": "sale_event",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "clothes",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "discount",
+      "target": "sale_event",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "American_brand",
+      "target": "dollar",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "American_brand",
+      "target": "citizen_of_america",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "American_brand",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "eaglet/n",
+      "target": "American_Eagle_Outfitters",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "escalator",
+      "target": "shopping_mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "clothing",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping_arcade",
+      "target": "shopping_mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "skirt",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sale_event",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "opening",
+      "target": "store_window",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "American_Eagle_Outfitters",
+      "target": "bird",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

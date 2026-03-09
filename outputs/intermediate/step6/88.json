@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Hey man, I moved out of my parents place. It was finally time.\nS2: That's good. Might be good for a little change of scenery.\nS1: We never got along, we were fighting a lot.",
+  "central_words": [
+    "adult_male",
+    "parent",
+    "change",
+    "scenery"
+  ],
+  "selected_inference_edges": [
+    "party ─[/r/Desires]→ to_throw_a_party",
+    "party ─[/r/HasReaction]→ excited",
+    "party ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Party often comes from a desire to to throw a party.",
+    "Party often makes people feel excited.",
+    "Party often makes people feel happy."
+  ],
+  "response": "I can imagine it might feel good to finally have your own space. How about throwing a small housewarming party to celebrate your new place? It'll be a chance to connect with friends and start making new memories in your new place!"
+}

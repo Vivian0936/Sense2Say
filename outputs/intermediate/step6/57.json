@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I literally slept the entire day today.\nS2: Why did you waste an entire work day?\nS1: I was out at the game last night.\nS2: That's not really an excuse though to sleep in.\nS1: Well I got home at like 2 am and there was no way to get any sleep.",
+  "central_words": [
+    "entire_day",
+    "work",
+    "game",
+    "night",
+    "excuse",
+    "sleep"
+  ],
+  "selected_inference_edges": [
+    "sleep ─[/r/Desires]→ to_get_a_good_night's_sleep",
+    "sleep ─[/r/HasReaction]→ rested",
+    "sleep ─[/r/HasReaction]→ peaceful"
+  ],
+  "hints": [
+    "Sleep often comes from a desire to to get a good night's sleep.",
+    "Sleep often makes people feel rested.",
+    "Sleep often makes people feel peaceful."
+  ],
+  "response": "It's understandable to feel exhausted after staying up late for a game, but missing an entire work day can be tough. Have you considered taking a nap during your lunch break tomorrow to catch up on some sleep and be more rested for work?"
+}

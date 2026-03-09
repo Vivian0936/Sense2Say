@@ -1,0 +1,31 @@
+{
+  "dialogue_context": "S1: Macy and I went to a big New Year's Party at a bar downtown.  I decided to leave the car keys at home and take a taxi.",
+  "central_words": [
+    "Macy",
+    "new_party",
+    "party",
+    "bar",
+    "downtown",
+    "car",
+    "key",
+    "home",
+    "taxi"
+  ],
+  "final_edges": [
+    "taxi ─[/r/Desires]→ to_go_home",
+    "taxi ─[/r/LeadsTo]→ gets_home_safely",
+    "bar ─[/r/Desires]→ to_go_home",
+    "bar ─[/r/HasProperty]→ friendly",
+    "bar ─[/r/Desires]→ to_relax",
+    "party ─[/r/LeadsTo]→ gets_drunk",
+    "party ─[/r/Desires]→ to_have_fun",
+    "party ─[/r/Desires]→ to_spend_time_with_PersonY",
+    "new_party ─[/r/Desires]→ to_be_social",
+    "new_party ─[/r/HasProperty]→ fun",
+    "party ─[/r/LeadsTo]→ has_a_good_time",
+    "taxi ─[/r/Desires]→ to_avoid_the_subway",
+    "taxi ─[/r/LeadsTo]→ is_driven_to_the_airport",
+    "party ─[/r/LeadsTo]→ and_PersonY_become_friends",
+    "party ─[/r/HasProperty]→ friendly"
+  ]
+}

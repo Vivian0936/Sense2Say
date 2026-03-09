@@ -1,0 +1,125 @@
+{
+  "dialogue_id": "Taylor was walking past her favorite store when they noticed a new dress so Taylore went to get a closer look.",
+  "zero_hop_nodes": [
+    "outlet",
+    "mall",
+    "sale",
+    "american",
+    "eagle",
+    "outfitters",
+    "cute",
+    "dress",
+    "mannequin",
+    "window"
+  ],
+  "nodes": [
+    "glass",
+    "shopping",
+    "k_mart",
+    "clothes",
+    "discount",
+    "american",
+    "outfitters",
+    "eaglet/n",
+    "citizen_of_america",
+    "escalator",
+    "clothing",
+    "shopping_arcade",
+    "cute",
+    "skirt",
+    "sale",
+    "opening",
+    "outlet",
+    "chief",
+    "mall",
+    "mannequin",
+    "price",
+    "dollar",
+    "dress",
+    "window",
+    "bird",
+    "eagle"
+  ],
+  "edges": [
+    {
+      "source": "glass",
+      "target": "window",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping",
+      "target": "mall",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "k_mart",
+      "target": "sale",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "clothes",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "discount",
+      "target": "sale",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "american",
+      "target": "dollar",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "american",
+      "target": "citizen_of_america",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "american",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "eaglet/n",
+      "target": "eagle",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "escalator",
+      "target": "mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "clothing",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shopping_arcade",
+      "target": "mall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "skirt",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sale",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "opening",
+      "target": "window",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "eagle",
+      "target": "bird",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

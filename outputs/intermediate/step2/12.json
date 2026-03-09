@@ -1,0 +1,38 @@
+{
+  "dialogue_id": "Sasha layered his hands on each other, to keep himself busy and not think about their troubles.",
+  "original_nodes": [
+    "nervous",
+    "depressed",
+    "temporary",
+    "hand"
+  ],
+  "refined_nodes": [
+    "nervous_state",
+    "depressed_state",
+    "temporary_state",
+    "hand"
+  ],
+  "mapping": {
+    "nervous": "nervous_state",
+    "depressed": "depressed_state",
+    "temporary": "temporary_state",
+    "hand": "hand"
+  },
+  "edges": [
+    {
+      "source": "hand",
+      "target": "fingers",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "arm",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hand",
+      "target": "finger",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: You should have these tickets Skylar.\nS2: Thank you Sasha you are such a good friend.\nS1: I just hope you and your family can enjoy the show from a good seat.",
+  "central_words": [
+    "ticket",
+    "Skylar",
+    "Sasha",
+    "friend",
+    "family",
+    "seat"
+  ],
+  "selected_inference_edges": [
+    "caffeine ─[/r/HasReaction]→ alert",
+    "caffeine ─[/r/HasReaction]→ awake",
+    "caffeine ─[/r/HasReaction]→ jittery"
+  ],
+  "hints": [
+    "Caffeine often makes people feel alert.",
+    "Caffeine often makes people feel awake.",
+    "Caffeine often makes people feel jittery."
+  ],
+  "response": "You're so kind to get us tickets to the show! Let's grab some coffee before we head to the theater and get energized for the performance."
+}

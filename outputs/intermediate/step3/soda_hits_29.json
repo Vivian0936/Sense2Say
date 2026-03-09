@@ -1,0 +1,266 @@
+{
+  "Kendall just rubbed my chin.": [
+    {
+      "score": 0.4833099842071533,
+      "head": "PersonX rubs her neck",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.4833099842071533,
+      "head": "PersonX rubs her neck",
+      "relation": "xIntent",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.4469901919364929,
+      "head": "PersonX is fed up with the beard",
+      "relation": "xWant",
+      "tail": "to shave"
+    },
+    {
+      "score": 0.44417959451675415,
+      "head": "PersonX rubs PersonY's neck",
+      "relation": "xIntent",
+      "tail": "to be close to PersonY"
+    },
+    {
+      "score": 0.44318079948425293,
+      "head": "PersonX’s face wears a smile",
+      "relation": "xNeed",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.44156765937805176,
+      "head": "PersonX puts on her face",
+      "relation": "xIntent",
+      "tail": "to be beautiful"
+    },
+    {
+      "score": 0.43726903200149536,
+      "head": "PersonX wants Lindsey back",
+      "relation": "xAttr",
+      "tail": "desperate"
+    },
+    {
+      "score": 0.43726903200149536,
+      "head": "PersonX wants Lindsey back",
+      "relation": "xWant",
+      "tail": "to have a relationship with Lindsey"
+    },
+    {
+      "score": 0.433702290058136,
+      "head": "PersonX's lips curve into a smile",
+      "relation": "xWant",
+      "tail": "to smile more"
+    },
+    {
+      "score": 0.43326306343078613,
+      "head": "PersonX shaves her beard",
+      "relation": "xReact",
+      "tail": "free"
+    },
+    {
+      "score": 0.42906761169433594,
+      "head": "PersonX gets on his face",
+      "relation": "xEffect",
+      "tail": "’s face is red"
+    },
+    {
+      "score": 0.42906761169433594,
+      "head": "PersonX gets on his face",
+      "relation": "xEffect",
+      "tail": "loses his breath"
+    },
+    {
+      "score": 0.42706722021102905,
+      "head": "PersonX rubs his nose",
+      "relation": "xReact",
+      "tail": "disgusted"
+    },
+    {
+      "score": 0.4246668219566345,
+      "head": "PersonX rubs in PersonY's face",
+      "relation": "xIntent",
+      "tail": "to make PersonY feel bad"
+    },
+    {
+      "score": 0.4240642786026001,
+      "head": "PersonX's mouth twitched",
+      "relation": "xAttr",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4217608571052551,
+      "head": "PersonX bites lips",
+      "relation": "xIntent",
+      "tail": "to keep his lips from bleeding"
+    },
+    {
+      "score": 0.42103254795074463,
+      "head": "PersonX's calm face",
+      "relation": "xReact",
+      "tail": "serene"
+    },
+    {
+      "score": 0.42103254795074463,
+      "head": "PersonX's calm face",
+      "relation": "xAttr",
+      "tail": "mature"
+    },
+    {
+      "score": 0.41979092359542847,
+      "head": "PersonX presses PersonY's face against her breast",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.41792184114456177,
+      "head": "PersonX shaves off her stubble",
+      "relation": "xIntent",
+      "tail": "to look her best"
+    }
+  ],
+  "Why did he do that?": [
+    {
+      "score": 0.46653616428375244,
+      "head": "PersonX explains why he did it",
+      "relation": "xIntent",
+      "tail": "to show the truth"
+    },
+    {
+      "score": 0.46653616428375244,
+      "head": "PersonX explains why he did it",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.4356763958930969,
+      "head": "PersonX asks PersonY why he did it",
+      "relation": "xAttr",
+      "tail": "inquisitive"
+    }
+  ],
+  "He said it is a good luck but I find it weird.": [
+    {
+      "score": 0.4968586564064026,
+      "head": "PersonX complains about his luck",
+      "relation": "xAttr",
+      "tail": "a complainer"
+    },
+    {
+      "score": 0.4968586564064026,
+      "head": "PersonX complains about his luck",
+      "relation": "xAttr",
+      "tail": "a whiner"
+    },
+    {
+      "score": 0.4550929665565491,
+      "head": "PersonX says, \"I am lucky\"",
+      "relation": "xReact",
+      "tail": "lucky"
+    },
+    {
+      "score": 0.4497551918029785,
+      "head": "PersonX completes a good-luck ritual",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.4497551918029785,
+      "head": "PersonX completes a good-luck ritual",
+      "relation": "xIntent",
+      "tail": "to have good luck"
+    },
+    {
+      "score": 0.44411516189575195,
+      "head": "PersonX says that PersonY has been lucky",
+      "relation": "xIntent",
+      "tail": "to tell PersonY that he has been lucky"
+    },
+    {
+      "score": 0.4246431589126587,
+      "head": "PersonX brings bad luck",
+      "relation": "xIntent",
+      "tail": "to bring bad luck to others"
+    },
+    {
+      "score": 0.4207608699798584,
+      "head": "PersonX suffers chronic bad luck",
+      "relation": "xWant",
+      "tail": "to avoid bad luck"
+    },
+    {
+      "score": 0.4136373996734619,
+      "head": "PersonX can't get over his bad luck",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.41054201126098633,
+      "head": "PersonX is down on his luck",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.38138461112976074,
+      "head": "PersonX celebrates his good fortune",
+      "relation": "xReact",
+      "tail": "lucky"
+    },
+    {
+      "score": 0.37703192234039307,
+      "head": "PersonX's luck is gone",
+      "relation": "xReact",
+      "tail": "depressed"
+    },
+    {
+      "score": 0.3731815814971924,
+      "head": "PersonX's luck is running out",
+      "relation": "xEffect",
+      "tail": "is unhappy"
+    },
+    {
+      "score": 0.3697446584701538,
+      "head": "PersonX is the luckiest person in the world",
+      "relation": "xEffect",
+      "tail": "gets lucky"
+    },
+    {
+      "score": 0.3653998374938965,
+      "head": "PersonX lucks out",
+      "relation": "xAttr",
+      "tail": "lucky"
+    },
+    {
+      "score": 0.36320674419403076,
+      "head": "PersonX wonders if he will win the lottery",
+      "relation": "xWant",
+      "tail": "to win the lottery"
+    },
+    {
+      "score": 0.36320674419403076,
+      "head": "PersonX wonders if he will win the lottery",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.36137986183166504,
+      "head": "PersonX is told he has won the lottery",
+      "relation": "xReact",
+      "tail": "thrilled"
+    },
+    {
+      "score": 0.35730260610580444,
+      "head": "PersonX wishes for luck",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.35730260610580444,
+      "head": "PersonX wishes for luck",
+      "relation": "xReact",
+      "tail": "hopeful"
+    }
+  ]
+}

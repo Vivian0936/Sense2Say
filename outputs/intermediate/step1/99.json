@@ -1,0 +1,71 @@
+{
+  "dialogue_id": "Riley works in a pharmaceutical company. There was a seminar to present new drugs. Riley prepared for the reception after the seminar.",
+  "zero_hop_nodes": [
+    "seminar",
+    "new",
+    "drug",
+    "boring",
+    "reception",
+    "clothe",
+    "makeup"
+  ],
+  "nodes": [
+    "marijuana",
+    "new",
+    "reception",
+    "seminar",
+    "boring",
+    "ecstasy",
+    "celebrate",
+    "clothe",
+    "dress",
+    "heroin",
+    "cloth/n",
+    "concealing_cosmetic_flaws",
+    "drug",
+    "makeup",
+    "hall"
+  ],
+  "edges": [
+    {
+      "source": "marijuana",
+      "target": "drug",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "reception",
+      "target": "celebrate",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "reception",
+      "target": "hall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "ecstasy",
+      "target": "drug",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "clothe",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "clothe",
+      "target": "cloth/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "heroin",
+      "target": "drug",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "concealing_cosmetic_flaws",
+      "target": "makeup",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

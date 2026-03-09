@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: Would you like to help me bake a cake?\nS2: Sure what are we baking a cake for?\nS1: I'm planning a surprise party for my mom.\nS2: That sounds like fun!\nS1: I already got the eggs, milk, flour, sugar, vanilla and the frosting.",
+  "central_words": [
+    "cake",
+    "surprise",
+    "party",
+    "mother",
+    "fun",
+    "egg",
+    "milk",
+    "flour",
+    "sugar",
+    "vanilla_extract",
+    "frosting"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/Desires]→ to_drink_coffee",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ focused"
+  ]
+}

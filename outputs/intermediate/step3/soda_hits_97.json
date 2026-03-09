@@ -1,0 +1,247 @@
+{
+  "Do you know how to bait the hook?": [
+    {
+      "score": 0.5299783945083618,
+      "head": "PersonX removes some fish hooks",
+      "relation": "xIntent",
+      "tail": "to remove the hooks"
+    },
+    {
+      "score": 0.5083264112472534,
+      "head": "PersonX accidentally swallows the bait",
+      "relation": "xEffect",
+      "tail": "is hospitalized"
+    },
+    {
+      "score": 0.47073793411254883,
+      "head": "PersonX shows PersonY how to catch a fish",
+      "relation": "xAttr",
+      "tail": "wise"
+    },
+    {
+      "score": 0.46462905406951904,
+      "head": "PersonX puts down his fishing pole",
+      "relation": "xIntent",
+      "tail": "to rest"
+    },
+    {
+      "score": 0.4456273317337036,
+      "head": "PersonX took the bait",
+      "relation": "xEffect",
+      "tail": "was hooked"
+    },
+    {
+      "score": 0.44039130210876465,
+      "head": "PersonX keeps fishing",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4389912486076355,
+      "head": "PersonX does not take the bait",
+      "relation": "xAttr",
+      "tail": "nonconfrontational"
+    },
+    {
+      "score": 0.4389912486076355,
+      "head": "PersonX does not take the bait",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.4346577525138855,
+      "head": "PersonX and PersonY catch a fish",
+      "relation": "xEffect",
+      "tail": "and PersonY are happy"
+    },
+    {
+      "score": 0.4297969341278076,
+      "head": "PersonX snags some fish",
+      "relation": "xEffect",
+      "tail": "has a successful fishing trip"
+    },
+    {
+      "score": 0.42892563343048096,
+      "head": "PersonX has caught a fish",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.4272578954696655,
+      "head": "PersonX meets PersonY at the fishing hole",
+      "relation": "xWant",
+      "tail": "to meet PersonY again"
+    },
+    {
+      "score": 0.4272578954696655,
+      "head": "PersonX meets PersonY at the fishing hole",
+      "relation": "xReact",
+      "tail": "delighted"
+    },
+    {
+      "score": 0.42453253269195557,
+      "head": "PersonX goes fishing with friend",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.42357784509658813,
+      "head": "PersonX finds the trap",
+      "relation": "xNeed",
+      "tail": "to look for the trap"
+    },
+    {
+      "score": 0.42049646377563477,
+      "head": "PersonX keeps on fishing",
+      "relation": "xIntent",
+      "tail": "to be self sufficient"
+    },
+    {
+      "score": 0.41839128732681274,
+      "head": "PersonX wants to go fishing",
+      "relation": "xEffect",
+      "tail": "catches a fish"
+    },
+    {
+      "score": 0.41809147596359253,
+      "head": "PersonX asks PersonY to go fishing",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4166862964630127,
+      "head": "PersonX becomes interested in fishing",
+      "relation": "xAttr",
+      "tail": "resourceful"
+    },
+    {
+      "score": 0.41493427753448486,
+      "head": "PersonX invites PersonY to go fishing",
+      "relation": "xReact",
+      "tail": "friendly"
+    }
+  ],
+  "No, this is my first time fishing. Looks hard to bait it.": [
+    {
+      "score": 0.5128520727157593,
+      "head": "PersonX becomes interested in fishing",
+      "relation": "xAttr",
+      "tail": "resourceful"
+    },
+    {
+      "score": 0.5007005333900452,
+      "head": "PersonX has caught a fish",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.5006957054138184,
+      "head": "PersonX advises PersonY to go fishing",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.5006954669952393,
+      "head": "PersonX advises PersonY to go fishing",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4944274425506592,
+      "head": "PersonX is ready to go fishing",
+      "relation": "xIntent",
+      "tail": "to be outdoors"
+    },
+    {
+      "score": 0.4944274425506592,
+      "head": "PersonX is ready to go fishing",
+      "relation": "xIntent",
+      "tail": "to be ready for a new task"
+    },
+    {
+      "score": 0.48636865615844727,
+      "head": "PersonX goes fishing every weekend",
+      "relation": "xIntent",
+      "tail": "to be close to nature"
+    },
+    {
+      "score": 0.4863685965538025,
+      "head": "PersonX goes fishing every weekend",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.48268407583236694,
+      "head": "PersonX wants to go fishing",
+      "relation": "xEffect",
+      "tail": "catches a fish"
+    },
+    {
+      "score": 0.4788239598274231,
+      "head": "PersonX catches a small fish",
+      "relation": "xIntent",
+      "tail": "to eat fish"
+    },
+    {
+      "score": 0.47864478826522827,
+      "head": "PersonX loves fishing",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4751483201980591,
+      "head": "PersonX fishes in the stream",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4736955165863037,
+      "head": "PersonX is going fishing again",
+      "relation": "xNeed",
+      "tail": "to be in the mood to fish"
+    },
+    {
+      "score": 0.4717268943786621,
+      "head": "PersonX catches a fish with her bare hands",
+      "relation": "xNeed",
+      "tail": "to be in a fishing mood"
+    },
+    {
+      "score": 0.4712955355644226,
+      "head": "PersonX keeps fishing",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.46999454498291016,
+      "head": "PersonX prepares to go fishing",
+      "relation": "xIntent",
+      "tail": "to go fishing"
+    },
+    {
+      "score": 0.4689937233924866,
+      "head": "PersonX determines to go fishing again",
+      "relation": "xNeed",
+      "tail": "to have a fishing pole"
+    },
+    {
+      "score": 0.4689937233924866,
+      "head": "PersonX determines to go fishing again",
+      "relation": "xNeed",
+      "tail": "to be able to fish"
+    },
+    {
+      "score": 0.4689937233924866,
+      "head": "PersonX determines to go fishing again",
+      "relation": "xAttr",
+      "tail": "persistent"
+    },
+    {
+      "score": 0.46879905462265015,
+      "head": "PersonX decides to go fishing",
+      "relation": "xAttr",
+      "tail": "independent"
+    }
+  ],
+  "It's easy I'll do it for you right now just watch me so you can learn.": []
+}

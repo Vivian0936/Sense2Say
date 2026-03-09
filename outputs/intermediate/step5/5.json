@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: Noticed today my plant named Manny just produced its first bloom\nS2: You have a plant named Manny?\nS1: Yes, I name all my plants",
+  "central_words": [
+    "plant",
+    "Manny",
+    "blooming"
+  ],
+  "selected_inference_edges": [
+    "camping ─[/r/Desires]→ to_go_camping",
+    "camping ─[/r/HasPrerequisite]→ to_have_the_right_gear",
+    "camping ─[/r/HasPrerequisite]→ to_know_what_you_are_doing"
+  ]
+}

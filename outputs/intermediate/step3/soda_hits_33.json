@@ -1,0 +1,260 @@
+{
+  "Aubrey and I have decided to date one another exclusively.": [
+    {
+      "score": 0.45317763090133667,
+      "head": "PersonX and PersonY go on a double date",
+      "relation": "xEffect",
+      "tail": "and PersonY get along"
+    },
+    {
+      "score": 0.45317763090133667,
+      "head": "PersonX and PersonY go on a double date",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.43999409675598145,
+      "head": "PersonX and PersonY make a date to get together",
+      "relation": "xIntent",
+      "tail": "to be close to PersonY"
+    },
+    {
+      "score": 0.4397798776626587,
+      "head": "PersonX and PersonY have a date",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4397798776626587,
+      "head": "PersonX and PersonY have a date",
+      "relation": "xAttr",
+      "tail": "a romantic"
+    },
+    {
+      "score": 0.4310624599456787,
+      "head": "PersonX and PersonY are dating",
+      "relation": "xIntent",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.4310622811317444,
+      "head": "PersonX and PersonY are dating",
+      "relation": "xIntent",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.42633557319641113,
+      "head": "PersonX and PersonY date each other",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4199262261390686,
+      "head": "PersonX has already had the first date",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.4194334149360657,
+      "head": "PersonX has her first boyfriend",
+      "relation": "xIntent",
+      "tail": "to be in a relationship"
+    },
+    {
+      "score": 0.41861867904663086,
+      "head": "PersonX and PersonY have a romantic relationship",
+      "relation": "xAttr",
+      "tail": "passionate"
+    },
+    {
+      "score": 0.4163278341293335,
+      "head": "PersonX and PersonY goes on a date",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.4163277745246887,
+      "head": "PersonX and PersonY goes on a date",
+      "relation": "xReact",
+      "tail": "comfortable"
+    },
+    {
+      "score": 0.4163277745246887,
+      "head": "PersonX and PersonY goes on a date",
+      "relation": "xEffect",
+      "tail": "and PersonY fall in love"
+    },
+    {
+      "score": 0.41542232036590576,
+      "head": "PersonX and PersonY have been dating for two months",
+      "relation": "xIntent",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.41516709327697754,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.415166974067688,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xAttr",
+      "tail": "romantic"
+    },
+    {
+      "score": 0.415166974067688,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xEffect",
+      "tail": "is glad she went on the date"
+    },
+    {
+      "score": 0.41301560401916504,
+      "head": "PersonX and PersonY agree on a date",
+      "relation": "xIntent",
+      "tail": "to go on a date with PersonY"
+    },
+    {
+      "score": 0.41301560401916504,
+      "head": "PersonX and PersonY agree on a date",
+      "relation": "xAttr",
+      "tail": "agreeable"
+    }
+  ],
+  "I thought you guys were already exclusive.": [
+    {
+      "score": 0.36446845531463623,
+      "head": "PersonX is accepted to an exclusive club",
+      "relation": "xReact",
+      "tail": "accepted"
+    },
+    {
+      "score": 0.36446845531463623,
+      "head": "PersonX is accepted to an exclusive club",
+      "relation": "xIntent",
+      "tail": "to be part of a social group"
+    }
+  ],
+  "No, we spent a few months just getting to know one another.": [
+    {
+      "score": 0.41506099700927734,
+      "head": "PersonX and PersonY meet after a long time",
+      "relation": "xWant",
+      "tail": "to see PersonY again"
+    },
+    {
+      "score": 0.41506099700927734,
+      "head": "PersonX and PersonY meet after a long time",
+      "relation": "xWant",
+      "tail": "to make out with PersonY"
+    },
+    {
+      "score": 0.41506099700927734,
+      "head": "PersonX and PersonY meet after a long time",
+      "relation": "xWant",
+      "tail": "to go out with PersonY"
+    },
+    {
+      "score": 0.41506093740463257,
+      "head": "PersonX and PersonY meet after a long time",
+      "relation": "xIntent",
+      "tail": "to make up with PersonY"
+    },
+    {
+      "score": 0.37977612018585205,
+      "head": "PersonX met PersonY after five years",
+      "relation": "xEffect",
+      "tail": "is married to PersonY"
+    },
+    {
+      "score": 0.3774451017379761,
+      "head": "PersonX met someone for the first time",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.3774449825286865,
+      "head": "PersonX met someone for the first time",
+      "relation": "xWant",
+      "tail": "to meet more people"
+    },
+    {
+      "score": 0.3760666847229004,
+      "head": "PersonX and PersonY go together for over one year",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.36847853660583496,
+      "head": "PersonX and PersonY meet over the Internet",
+      "relation": "xReact",
+      "tail": "attracted"
+    },
+    {
+      "score": 0.36847853660583496,
+      "head": "PersonX and PersonY meet over the Internet",
+      "relation": "xIntent",
+      "tail": "to get PersonY's attention"
+    },
+    {
+      "score": 0.36244940757751465,
+      "head": "PersonX rekindles a relationship",
+      "relation": "xIntent",
+      "tail": "to be close to someone"
+    },
+    {
+      "score": 0.3595888614654541,
+      "head": "PersonX met PersonY for the first time",
+      "relation": "xEffect",
+      "tail": "gets along with PersonY"
+    },
+    {
+      "score": 0.3590872287750244,
+      "head": "PersonX and PersonY have been dating for two months",
+      "relation": "xIntent",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.3590182065963745,
+      "head": "PersonX never tried to befriend PersonY",
+      "relation": "xAttr",
+      "tail": "unfriendly"
+    },
+    {
+      "score": 0.35796666145324707,
+      "head": "PersonX and PersonY are friends for a long time",
+      "relation": "xIntent",
+      "tail": "to be close to PersonY"
+    },
+    {
+      "score": 0.3560393452644348,
+      "head": "PersonX rekindles the relationship",
+      "relation": "xIntent",
+      "tail": "to have a family"
+    },
+    {
+      "score": 0.3560393452644348,
+      "head": "PersonX rekindles the relationship",
+      "relation": "xIntent",
+      "tail": "to have a close relationship with his father"
+    },
+    {
+      "score": 0.3560393452644348,
+      "head": "PersonX rekindles the relationship",
+      "relation": "xEffect",
+      "tail": "and Emma have sex"
+    },
+    {
+      "score": 0.35454702377319336,
+      "head": "PersonX and PersonY has met",
+      "relation": "xIntent",
+      "tail": "to have a conversation with PersonY"
+    },
+    {
+      "score": 0.35454702377319336,
+      "head": "PersonX and PersonY has met",
+      "relation": "xAttr",
+      "tail": "kind"
+    }
+  ]
+}

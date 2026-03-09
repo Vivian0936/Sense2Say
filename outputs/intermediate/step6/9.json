@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: I had to kick Jan out of my house last night.\nS2: What got you so mad that you kicked her out of the house?\nS1: She kept bugging the dog and bothering him.",
+  "central_words": [
+    "Jan",
+    "house",
+    "night",
+    "angry_state",
+    "dog"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_play",
+    "dog ─[/r/Desires]→ to_get_exercise",
+    "dog ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Dog often comes from a desire to to play.",
+    "Dog often comes from a desire to to get exercise.",
+    "Dog often makes people feel happy."
+  ],
+  "response": "I'm sorry to hear that. Dogs are such sensitive creatures; it must have been really upsetting for him. Maybe give him some extra attention to make him feel better."
+}

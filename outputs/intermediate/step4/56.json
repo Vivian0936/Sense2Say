@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: Wow, you have a lot of books.\nS2: Yeah, I love to read.\nS1: Me too!",
+  "central_words": [
+    "book"
+  ],
+  "final_edges": [
+    "book ─[/r/HasReaction]→ overloaded",
+    "book ─[/r/HasProperty]→ a_bookworm",
+    "book ─[/r/Desires]→ to_be_a_better_person",
+    "book ─[/r/LeadsTo]→ reads_the_books",
+    "book ─[/r/LeadsTo]→ is_inspired",
+    "book ─[/r/LeadsTo]→ learns_to_read",
+    "book ─[/r/HasProperty]→ a_writer",
+    "book ─[/r/HasReaction]→ proud",
+    "book ─[/r/Desires]→ to_share_his_knowledge",
+    "book ─[/r/Desires]→ to_be_helpful",
+    "book ─[/r/HasReaction]→ challenged",
+    "book ─[/r/Desires]→ to_read_a_great_book",
+    "book ─[/r/LeadsTo]→ reads_well",
+    "book ─[/r/LeadsTo]→ learns_to_read",
+    "book ─[/r/HasReaction]→ curious",
+    "book ─[/r/LeadsTo]→ learns_to_read",
+    "book ─[/r/HasProperty]→ a_bookworm"
+  ]
+}

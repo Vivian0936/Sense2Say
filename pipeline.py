@@ -1,144 +1,182 @@
+import argparse
 import json
-import os
 import re
-import networkx as nx  
+from pathlib import Path
 
-from steps.step1 import extract_central_graph   
-from steps.step2 import (
-    load_mistral_model,
-    refine_concepts_with_mistral,
-    build_mapping,
-    replace_graph_nodes
-)
-from steps.step3 import SODARetriever
-from steps.step4 import merge_inference
-from steps.step5 import inference_selection
-from steps.step6 import generate_response
+import yaml
+
+from src.knowledge.conceptnet import extract_central_graph
+from src.knowledge.soda_retriever import SODARetriever
+from src.models.llm import load_mistral_model
+from src.reasoning.concept_refiner import refine_concepts_with_mistral, build_mapping, replace_graph_nodes
+from src.reasoning.graph_merger import merge_inference
+from src.reasoning.inference_selector import inference_selection
+from src.reasoning.response_generator import generate_response
 
 
-def process_dialogue(dialogue_id, turns, output_dir, idx):
-    dialogue = [t["utt"] for t in turns]
-    G, zero_hop_nodes = extract_central_graph(dialogue, max_neighbors=3, limit_nodes=50)
-
-    out_path = os.path.join(output_dir, f"{idx}.json")
-
-    output_data = {
-        "dialogue_id": dialogue_id,
-        "zero_hop_nodes": zero_hop_nodes,
-        "nodes": list(G.nodes),
-        "edges": [
-            {"source": u, "target": v, "label": d["label"]}
-            for u, v, d in G.edges(data=True)
-        ]
-    }
-
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(output_data, f, ensure_ascii=False, indent=2)
-
-    print(f"Saved: {out_path}")
+ROOT_DIR = Path(__file__).resolve().parent
 
 
-def step1(input_file, output_dir):
+# ---------------------------------------------------------------------------
+# Config
+# ---------------------------------------------------------------------------
+def load_config(path: str | Path = ROOT_DIR / "configs" / "pipeline_config.yaml") -> dict:
+    with open(path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+# ---------------------------------------------------------------------------
+# Shared helper: filter out dialogues with no turns upfront
+# This ensures step1/step3/step4 all operate on the *same* index sequence,
+# so file 17.json from step1 always corresponds to file 17.json from step3.
+# ---------------------------------------------------------------------------
+def load_valid_dialogues(input_file: str | Path) -> list:
     with open(input_file, "r", encoding="utf-8") as f:
         all_dialogues = json.load(f)
+    valid = [d for d in all_dialogues if d.get("turns")]
+    skipped = len(all_dialogues) - len(valid)
+    if skipped:
+        print(f"[INFO] Skipped {skipped} dialogues with no turns.")
+    return valid
 
-    os.makedirs(output_dir, exist_ok=True)
 
-    for idx, entry in enumerate(all_dialogues, start=1):
+# ---------------------------------------------------------------------------
+# Step 1 — ConceptNet graph construction
+# ---------------------------------------------------------------------------
+def step1(input_file: str | Path, output_dir: str | Path, cfg: dict):
+    dialogues = load_valid_dialogues(input_file)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    max_neighbors = cfg["conceptnet"]["max_neighbors"]
+    limit_nodes   = cfg["conceptnet"]["limit_nodes"]
+
+    for idx, entry in enumerate(dialogues, start=1):
         dialogue_id = entry["dialogue_id"]
-        turns = entry.get("turns", [])
-        if not turns:
-            continue
-        process_dialogue(dialogue_id, turns, output_dir, idx)
+        utterances  = [t["utt"] for t in entry["turns"]]
 
-def step2(input_dir, output_dir):
-    os.makedirs(output_dir, exist_ok=True)
+        G, zero_hop_nodes = extract_central_graph(
+            utterances, max_neighbors=max_neighbors, limit_nodes=limit_nodes
+        )
+
+        out = {
+            "dialogue_id":    dialogue_id,
+            "zero_hop_nodes": zero_hop_nodes,
+            "nodes":          list(G.nodes),
+            "edges": [
+                {"source": u, "target": v, "label": d["label"]}
+                for u, v, d in G.edges(data=True)
+            ],
+        }
+        out_path = output_dir / f"{idx}.json"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=2)
+        print(f"[Step1] Saved {out_path}")
+
+
+# ---------------------------------------------------------------------------
+# Step 2 — LLM concept refinement
+# ---------------------------------------------------------------------------
+def step2(input_dir: str | Path, output_dir: str | Path, cfg: dict):
+    input_dir = Path(input_dir)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
     pipe = load_mistral_model()
+    pipe_kwargs = dict(cfg["concept_refinement"])
 
-    input_files = sorted([
-        f for f in os.listdir(input_dir)
-        if f.endswith(".json")
-    ], key=lambda x: int(x.split(".")[0]))  
+    input_files = sorted(
+        [f.name for f in input_dir.glob("*.json")],
+        key=lambda x: int(x.split(".")[0]),
+    )
 
-    for f in input_files:
-        in_path = os.path.join(input_dir, f)
-        with open(in_path, "r", encoding="utf-8") as infile:
-            data = json.load(infile)
+    for fname in input_files:
+        in_path = input_dir / fname
+        with open(in_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
 
-        dialogue_id = data["dialogue_id"]
-        original_nodes = data["zero_hop_nodes"]
-        edges = data["edges"]
-
-        # 简化 context 输入
+        original_nodes   = data["zero_hop_nodes"]
+        edges            = data["edges"]
         dialogue_context = " | ".join(original_nodes)
 
-        # Step 2a: refine concepts
-        refined_dict = refine_concepts_with_mistral(pipe, original_nodes, dialogue_context)
+        refined_dict          = refine_concepts_with_mistral(pipe, original_nodes, dialogue_context, pipe_kwargs=pipe_kwargs)
         mapping, refined_nodes = build_mapping(refined_dict)
 
-        # Step 2b: 替换图中的节点名（在 edge 三元组中）
         original_triples = [f"{e['source']} ─[{e['label']}]→ {e['target']}" for e in edges]
         replaced_triples = replace_graph_nodes(original_triples, mapping)
 
-        # Step 2c: 恢复为结构化 edge 格式
         new_edges = []
         for triple in replaced_triples:
-            match = re.match(r"(.+?) ─\[(.+?)\]→ (.+)", triple)
-            if match:
-                src, label, tgt = match.groups()
+            m = re.match(r"(.+?) ─\[(.+?)\]→ (.+)", triple)
+            if m:
+                src, label, tgt = m.groups()
                 new_edges.append({"source": src, "target": tgt, "label": label})
 
-        # Step 2d: 保存结果
         out_data = {
-            "dialogue_id": dialogue_id,
+            "dialogue_id":   data["dialogue_id"],
             "original_nodes": original_nodes,
-            "refined_nodes": refined_nodes,
-            "mapping": mapping,
-            "edges": new_edges
+            "refined_nodes":  refined_nodes,
+            "mapping":        mapping,
+            "edges":          new_edges,
         }
+        out_path = output_dir / fname
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(out_data, f, ensure_ascii=False, indent=2)
+        print(f"[Step2] Refined & saved: {out_path}")
 
-        out_path = os.path.join(output_dir, f)
-        with open(out_path, "w", encoding="utf-8") as out_f:
-            json.dump(out_data, out_f, ensure_ascii=False, indent=2)
 
-        print(f"Refined & saved: {out_path}")
+# ---------------------------------------------------------------------------
+# Step 3 — SODA retrieval
+# ---------------------------------------------------------------------------
+def step3(input_file: str | Path, output_dir: str | Path, cfg: dict):
+    dialogues = load_valid_dialogues(input_file)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
-def step3(dialogue_dir: str, output_dir: str, k: int = 20, threshold: float = 0.35):
-    with open(input_file, "r", encoding="utf-8") as f:
-        all_dialogues = json.load(f)
+    soda_cfg  = cfg["soda"]
+    retriever = SODARetriever(
+        top_k=soda_cfg["top_k"],
+        threshold=soda_cfg["threshold"],
+        split=soda_cfg["split"],
+    )
 
-    os.makedirs(output_dir, exist_ok=True)
-    retriever = SODARetriever(top_k=k)
+    for idx, entry in enumerate(dialogues, start=1):
+        queries  = [t["utt"] for t in entry["turns"]]
+        results  = retriever.batch_search(queries, k=soda_cfg["top_k"])
+        out_path = output_dir / f"soda_hits_{idx}.json"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(results, f, ensure_ascii=False, indent=2)
+        print(f"[Step3] [{idx}/{len(dialogues)}] Saved {out_path}")
 
-    for idx, entry in enumerate(all_dialogues, start=1):
-        dialogue_id = entry["dialogue_id"]
-        turns = entry.get("turns", [])
-        if not turns:
-            continue
 
-        queries = [turn["utt"] for turn in turns]
-
-        results = retriever.batch_search(queries, k=k)
-
-        out_path = os.path.join(output_dir, f"soda_hits_{idx}.json")
-        with open(out_path, "w", encoding="utf-8") as out_f:
-            json.dump(results, out_f, ensure_ascii=False, indent=2)
-
-        print(f"[{idx}/{len(all_dialogues)}] Saved SODA hits {out_path}")
-
-def step4(refined_dir, soda_dir, dialogue_file, output_dir):
-    os.makedirs(output_dir, exist_ok=True)
-    pipe = load_mistral_model()
-
-    with open(dialogue_file, "r", encoding="utf-8") as f:
-        dialogues = json.load(f)
+# ---------------------------------------------------------------------------
+# Step 4 — Merge ConceptNet + SODA inferences
+# ---------------------------------------------------------------------------
+def step4(refined_dir: str | Path, soda_dir: str | Path, dialogue_file: str | Path, output_dir: str | Path, cfg: dict):
+    refined_dir = Path(refined_dir)
+    soda_dir = Path(soda_dir)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    pipe          = load_mistral_model()
+    dialogues     = load_valid_dialogues(dialogue_file)
+    sim_threshold = cfg["inference"]["sim_threshold"]
+    max_edges     = cfg["inference"]["max_edges"]
 
     for idx, dialogue in enumerate(dialogues, start=1):
-        context = "\n".join([f"{turn['sid']}: {turn['utt']}" for turn in dialogue["turns"]])
+        context = "\n".join([
+            f"{turn.get('sid', 'S')}: {turn.get('utt', '')}"
+            for turn in dialogue["turns"]
+        ])
 
-        refined_path = os.path.join(refined_dir, f"{idx}.json")
-        soda_path = os.path.join(soda_dir, f"soda_hits_{idx}.json")
-        out_path = os.path.join(output_dir, f"{idx}.json")
+        refined_path = refined_dir / f"{idx}.json"
+        soda_path = soda_dir / f"soda_hits_{idx}.json"
+        out_path = output_dir / f"{idx}.json"
+
+        if not refined_path.exists():
+            print(f"[Step4] Missing {refined_path}, skipping.")
+            continue
+        if not soda_path.exists():
+            print(f"[Step4] Missing {soda_path}, skipping.")
+            continue
 
         merge_inference(
             mistral_pipe=pipe,
@@ -146,38 +184,64 @@ def step4(refined_dir, soda_dir, dialogue_file, output_dir):
             soda_infer_path=soda_path,
             dialogue_context=context,
             out_path=out_path,
-            sim_threshold=0.55
+            sim_threshold=sim_threshold,
+            max_edges=max_edges,
         )
 
-def step5(step4_dir, output_dir):
-    os.makedirs(output_dir, exist_ok=True)
-    inference_selection(
-        input_dir=step4_dir,
-        output_dir=output_dir
-    )
 
-def step6(step5_dir, output_dir):
-    os.makedirs(output_dir, exist_ok=True)
-    generate_response(
-        input_dir=step5_dir,
-        output_dir=output_dir
-    )
+# ---------------------------------------------------------------------------
+# Step 5 — Inference selection
+# ---------------------------------------------------------------------------
+def step5(step4_dir: str | Path, output_dir: str | Path, cfg: dict):
+    Path(output_dir).mkdir(parents=True, exist_ok=True)
+    model_kwargs = dict(cfg["inference_selection"])
+    inference_selection(input_dir=step4_dir, output_dir=output_dir, model_kwargs=model_kwargs)
 
+
+# ---------------------------------------------------------------------------
+# Step 6 — Response generation
+# ---------------------------------------------------------------------------
+def step6(step5_dir: str | Path, output_dir: str | Path, cfg: dict):
+    Path(output_dir).mkdir(parents=True, exist_ok=True)
+    model_kwargs = dict(cfg["response_generation"])
+    generate_response(input_dir=step5_dir, output_dir=output_dir, model_kwargs=model_kwargs)
+
+
+# ---------------------------------------------------------------------------
+# Entry point
+# ---------------------------------------------------------------------------
 if __name__ == "__main__":
-    file_path = "intermedia_data"
-    input_file = os.path.join(file_path, "dialogues.json")
+    parser = argparse.ArgumentParser(description="Sense2Say pipeline")
+    parser.add_argument(
+        "--steps", nargs="+", type=int, choices=[1, 2, 3, 4, 5, 6],
+        default=[1, 3, 2, 4, 5, 6],
+        help="Steps to run in order (default: all). Example: --steps 1 3",
+    )
+    parser.add_argument(
+        "--config", default=str(ROOT_DIR / "configs" / "pipeline_config.yaml"),
+        help="Path to config YAML",
+    )
+    args = parser.parse_args()
 
+    cfg = load_config(args.config)
 
-    step1_out = os.path.join(file_path, "step1_outputs")
-    step2_out = os.path.join(file_path, "step2_outputs")
-    step3_out = os.path.join(file_path, "step3_outputs")
-    step4_out = os.path.join(file_path, "step4_outputs")
-    step5_out = os.path.join(file_path, "step5_outputs")
-    step6_out = os.path.join(file_path, "step6_outputs")
+    input_file = ROOT_DIR / "data" / "dialogues.json"
+    step1_out  = ROOT_DIR / "outputs" / "intermediate" / "step1"
+    step2_out  = ROOT_DIR / "outputs" / "intermediate" / "step2"
+    step3_out  = ROOT_DIR / "outputs" / "intermediate" / "step3"
+    step4_out  = ROOT_DIR / "outputs" / "intermediate" / "step4"
+    step5_out  = ROOT_DIR / "outputs" / "intermediate" / "step5"
+    step6_out  = ROOT_DIR / "outputs" / "intermediate" / "step6"
 
-    # step1(input_file, step1_out)
-    # step3(input_file, step3_out)
-    # step2(step1_out, step2_out)
-    # step4(step2_out, step3_out, input_file, step4_out)
-    # step5(step4_out, step5_out)
-    # step6(step5_out, step6_out)
+    runners = {
+        1: lambda: step1(input_file, step1_out, cfg),
+        2: lambda: step2(step1_out,  step2_out, cfg),
+        3: lambda: step3(input_file, step3_out, cfg),
+        4: lambda: step4(step2_out, step3_out, input_file, step4_out, cfg),
+        5: lambda: step5(step4_out,  step5_out, cfg),
+        6: lambda: step6(step5_out,  step6_out, cfg),
+    }
+
+    for step_id in args.steps:
+        print(f"\n{'='*50}\nRunning Step {step_id}\n{'='*50}")
+        runners[step_id]()

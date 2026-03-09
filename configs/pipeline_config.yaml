@@ -1,0 +1,39 @@
+model:
+  id: "mistralai/Mistral-7B-Instruct-v0.3"
+
+conceptnet:
+  max_neighbors: 3
+  limit_nodes: 50
+
+soda:
+  top_k: 20
+  split: "train[:100000]"
+  threshold: 0.35
+
+inference:
+  sim_threshold: 0.55
+  max_edges: 10
+
+# Model params for Step 2 (concept refinement — deterministic, temperature=0)
+concept_refinement:
+  max_new_tokens: 256
+  do_sample: false
+  temperature: 0.0
+
+# Model params for Step 5 (inference selection — deterministic, low temp)
+inference_selection:
+  temperature: 0.3
+  max_new_tokens: 256
+  use_cache: false
+
+# Model params for Step 6 (response generation — creative, higher temp)
+response_generation:
+  temperature: 0.7
+  max_new_tokens: 256
+
+# Model params for baseline generation
+baseline_generation:
+  temperature: 0.7
+  max_new_tokens: 256
+  do_sample: true
+  return_full_text: false

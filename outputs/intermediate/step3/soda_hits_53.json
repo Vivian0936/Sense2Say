@@ -1,0 +1,612 @@
+{
+  "I'm so excited to see my horse!": [
+    {
+      "score": 0.4593299627304077,
+      "head": "PersonX gets up on a horse",
+      "relation": "xAttr",
+      "tail": "courageous"
+    },
+    {
+      "score": 0.45169317722320557,
+      "head": "PersonX buys a new horse",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4489316940307617,
+      "head": "PersonX has a horse",
+      "relation": "xEffect",
+      "tail": "is a horse owner"
+    },
+    {
+      "score": 0.4411170482635498,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xNeed",
+      "tail": "to have money"
+    },
+    {
+      "score": 0.4411170482635498,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4411170482635498,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.4399867057800293,
+      "head": "PersonX and PersonY take care of the horse",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.4399867057800293,
+      "head": "PersonX and PersonY take care of the horse",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.42707639932632446,
+      "head": "PersonX asks for a horse",
+      "relation": "xEffect",
+      "tail": "gets a horse"
+    },
+    {
+      "score": 0.42494404315948486,
+      "head": "PersonX goes to a horse race",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.42487823963165283,
+      "head": "PersonX likes horses",
+      "relation": "xAttr",
+      "tail": "passionate"
+    },
+    {
+      "score": 0.42264795303344727,
+      "head": "PersonX's horse breaks down",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.41462242603302,
+      "head": "PersonX gives his horse away",
+      "relation": "xEffect",
+      "tail": "is heartbroken"
+    },
+    {
+      "score": 0.41462242603302,
+      "head": "PersonX gives his horse away",
+      "relation": "xEffect",
+      "tail": "is very sad"
+    },
+    {
+      "score": 0.41211068630218506,
+      "head": "PersonX and PersonY share a horse",
+      "relation": "xEffect",
+      "tail": "and PersonY are on good terms"
+    },
+    {
+      "score": 0.4105831980705261,
+      "head": "PersonX becomes a fan of horse racing",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.4105831980705261,
+      "head": "PersonX becomes a fan of horse racing",
+      "relation": "xIntent",
+      "tail": "to be a good spectator"
+    },
+    {
+      "score": 0.4105831980705261,
+      "head": "PersonX becomes a fan of horse racing",
+      "relation": "xWant",
+      "tail": "to bet on horses"
+    },
+    {
+      "score": 0.4078582525253296,
+      "head": "PersonX places a saddle on a horse",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.40615344047546387,
+      "head": "PersonX picks a winning horse",
+      "relation": "xEffect",
+      "tail": "wins the race"
+    }
+  ],
+  "Me too man! how long has it been since you've seen her": [
+    {
+      "score": 0.4303874969482422,
+      "head": "PersonX thinks of someone she hasn't seen in years",
+      "relation": "xEffect",
+      "tail": "decides to call her"
+    },
+    {
+      "score": 0.4303874969482422,
+      "head": "PersonX thinks of someone she hasn't seen in years",
+      "relation": "xAttr",
+      "tail": "nostalgic"
+    },
+    {
+      "score": 0.4004276394844055,
+      "head": "PersonX never sees her again",
+      "relation": "xIntent",
+      "tail": "to avoid her"
+    },
+    {
+      "score": 0.39446544647216797,
+      "head": "PersonX says she's doing great",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.39427995681762695,
+      "head": "PersonX hasn't cut her hair in a year",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.39427995681762695,
+      "head": "PersonX hasn't cut her hair in a year",
+      "relation": "xAttr",
+      "tail": "messy"
+    },
+    {
+      "score": 0.39175957441329956,
+      "head": "PersonX looks at her photo album",
+      "relation": "xIntent",
+      "tail": "to remember her family"
+    },
+    {
+      "score": 0.3904125690460205,
+      "head": "PersonX sees the person she met yesterday",
+      "relation": "xWant",
+      "tail": "to see him again"
+    },
+    {
+      "score": 0.3904125690460205,
+      "head": "PersonX sees the person she met yesterday",
+      "relation": "xIntent",
+      "tail": "to see the person again"
+    },
+    {
+      "score": 0.3824259042739868,
+      "head": "PersonX hasn't seen PersonY in a long time",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.3822023868560791,
+      "head": "PersonX never knows where to find her",
+      "relation": "xReact",
+      "tail": "disoriented"
+    },
+    {
+      "score": 0.3822023868560791,
+      "head": "PersonX never knows where to find her",
+      "relation": "xReact",
+      "tail": "helpless"
+    },
+    {
+      "score": 0.3822023868560791,
+      "head": "PersonX never knows where to find her",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.3790997266769409,
+      "head": "PersonX has a new girlfriend",
+      "relation": "xIntent",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.37818479537963867,
+      "head": "PersonX says she has not changed",
+      "relation": "xIntent",
+      "tail": "to be the same person she was before"
+    },
+    {
+      "score": 0.3762274980545044,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xWant",
+      "tail": "to see the friend again"
+    },
+    {
+      "score": 0.3762274384498596,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.3762274384498596,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xEffect",
+      "tail": "and the friend are reconciled"
+    },
+    {
+      "score": 0.3762274384498596,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3740863800048828,
+      "head": "PersonX sees her for the first time",
+      "relation": "xEffect",
+      "tail": "falls in love with her"
+    }
+  ],
+  "It's been at least 6 months. I hope she'll remember me": [
+    {
+      "score": 0.4705628752708435,
+      "head": "PersonX forgets her anniversary",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.45973771810531616,
+      "head": "PersonX remembers her anniversary",
+      "relation": "xWant",
+      "tail": "to celebrate"
+    },
+    {
+      "score": 0.45973771810531616,
+      "head": "PersonX remembers her anniversary",
+      "relation": "xWant",
+      "tail": "to get a gift"
+    },
+    {
+      "score": 0.4250885844230652,
+      "head": "PersonX forgets her date’s name",
+      "relation": "xEffect",
+      "tail": "is embarrassed"
+    },
+    {
+      "score": 0.41207319498062134,
+      "head": "PersonX remembers her past",
+      "relation": "xAttr",
+      "tail": "sentimental"
+    },
+    {
+      "score": 0.4061315059661865,
+      "head": "PersonX remembers to get her passport",
+      "relation": "xWant",
+      "tail": "to go to the airport"
+    },
+    {
+      "score": 0.406131386756897,
+      "head": "PersonX remembers to get her passport",
+      "relation": "xEffect",
+      "tail": "is prepared for a trip"
+    },
+    {
+      "score": 0.406131386756897,
+      "head": "PersonX remembers to get her passport",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.40066516399383545,
+      "head": "PersonX feels like she's forgotten something",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.39209210872650146,
+      "head": "PersonX forgets her mother's birthday",
+      "relation": "xEffect",
+      "tail": "is reprimanded by her mother"
+    },
+    {
+      "score": 0.3906082510948181,
+      "head": "PersonX forgot her mother’s birthday",
+      "relation": "xAttr",
+      "tail": "forgetful"
+    },
+    {
+      "score": 0.38001328706741333,
+      "head": "PersonX doesn't remember where she lives",
+      "relation": "xReact",
+      "tail": "lost"
+    },
+    {
+      "score": 0.37797999382019043,
+      "head": "PersonX remembers the date",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.37395721673965454,
+      "head": "PersonX remembers their anniversary",
+      "relation": "xWant",
+      "tail": "to spend more time with his wife"
+    },
+    {
+      "score": 0.36872947216033936,
+      "head": "PersonX regrets her past",
+      "relation": "xIntent",
+      "tail": "to be more positive"
+    },
+    {
+      "score": 0.368172287940979,
+      "head": "PersonX remembers her dad",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.36623185873031616,
+      "head": "PersonX reminds her friend that the week before",
+      "relation": "xAttr",
+      "tail": "persuasive"
+    },
+    {
+      "score": 0.36337918043136597,
+      "head": "PersonX remembers her mom",
+      "relation": "xWant",
+      "tail": "to call her mom"
+    },
+    {
+      "score": 0.363325297832489,
+      "head": "PersonX forgets that she owes it to herself",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.3604733347892761,
+      "head": "PersonX regrets her visit",
+      "relation": "xEffect",
+      "tail": "returns home"
+    }
+  ],
+  "I'm sure she will horses are loyal": [
+    {
+      "score": 0.4549344778060913,
+      "head": "PersonX and PersonY take care of the horse",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.4549344778060913,
+      "head": "PersonX and PersonY take care of the horse",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.43779218196868896,
+      "head": "PersonX likes horses",
+      "relation": "xAttr",
+      "tail": "passionate"
+    },
+    {
+      "score": 0.43757468461990356,
+      "head": "PersonX and PersonY share a horse",
+      "relation": "xEffect",
+      "tail": "and PersonY are on good terms"
+    },
+    {
+      "score": 0.43043428659439087,
+      "head": "PersonX borrows a horse",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4289003610610962,
+      "head": "PersonX buys a new horse",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.42454856634140015,
+      "head": "PersonX is unable to restrain a horse",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.419863224029541,
+      "head": "PersonX has a horse",
+      "relation": "xEffect",
+      "tail": "is a horse owner"
+    },
+    {
+      "score": 0.4184650182723999,
+      "head": "PersonX asks for a horse",
+      "relation": "xEffect",
+      "tail": "gets a horse"
+    },
+    {
+      "score": 0.41652369499206543,
+      "head": "PersonX is loyal to her friends",
+      "relation": "xWant",
+      "tail": "to be a good friend"
+    },
+    {
+      "score": 0.41652369499206543,
+      "head": "PersonX is loyal to her friends",
+      "relation": "xWant",
+      "tail": "to be a leader"
+    },
+    {
+      "score": 0.41566967964172363,
+      "head": "PersonX gives his horse away",
+      "relation": "xEffect",
+      "tail": "is very sad"
+    },
+    {
+      "score": 0.41566967964172363,
+      "head": "PersonX gives his horse away",
+      "relation": "xEffect",
+      "tail": "is heartbroken"
+    },
+    {
+      "score": 0.4152892231941223,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xReact",
+      "tail": "determined"
+    },
+    {
+      "score": 0.4152892231941223,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xNeed",
+      "tail": "to have money"
+    },
+    {
+      "score": 0.4152892231941223,
+      "head": "PersonX wants to buy a horse",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.411174476146698,
+      "head": "PersonX bets on wrong horse",
+      "relation": "xAttr",
+      "tail": "impulsive"
+    },
+    {
+      "score": 0.40990155935287476,
+      "head": "PersonX frees the horses",
+      "relation": "xIntent",
+      "tail": "to help the horses"
+    },
+    {
+      "score": 0.40990155935287476,
+      "head": "PersonX frees the horses",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.406805157661438,
+      "head": "PersonX bets on a horse",
+      "relation": "xReact",
+      "tail": "relaxed"
+    }
+  ],
+  "I can't wait to ride her either, I've really missed it": [
+    {
+      "score": 0.482729434967041,
+      "head": "PersonX gives a girl a ride",
+      "relation": "xEffect",
+      "tail": "is thanked by the girl"
+    },
+    {
+      "score": 0.482729434967041,
+      "head": "PersonX gives a girl a ride",
+      "relation": "xNeed",
+      "tail": "to be able to drive"
+    },
+    {
+      "score": 0.4444994330406189,
+      "head": "PersonX waits for a ride",
+      "relation": "xReact",
+      "tail": "impatient"
+    },
+    {
+      "score": 0.44073963165283203,
+      "head": "PersonX refuses the ride",
+      "relation": "xAttr",
+      "tail": "independent"
+    },
+    {
+      "score": 0.44073957204818726,
+      "head": "PersonX refuses the ride",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.41908156871795654,
+      "head": "PersonX surprises PersonY with a ride",
+      "relation": "xReact",
+      "tail": "appreciated"
+    },
+    {
+      "score": 0.41908156871795654,
+      "head": "PersonX surprises PersonY with a ride",
+      "relation": "xIntent",
+      "tail": "to be helpful"
+    },
+    {
+      "score": 0.41908156871795654,
+      "head": "PersonX surprises PersonY with a ride",
+      "relation": "xNeed",
+      "tail": "to be in the mood to drive"
+    },
+    {
+      "score": 0.41378164291381836,
+      "head": "PersonX missed her stop",
+      "relation": "xWant",
+      "tail": "to catch the next train"
+    },
+    {
+      "score": 0.4113023281097412,
+      "head": "PersonX gives PersonY’s girlfriend a ride",
+      "relation": "xWant",
+      "tail": "to give a ride to someone else"
+    },
+    {
+      "score": 0.40720754861831665,
+      "head": "PersonX says she isn't going anywhere",
+      "relation": "xAttr",
+      "tail": "determined"
+    },
+    {
+      "score": 0.4071643352508545,
+      "head": "PersonX goes riding",
+      "relation": "xNeed",
+      "tail": "to be able to ride a bike"
+    },
+    {
+      "score": 0.4071643352508545,
+      "head": "PersonX goes riding",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4071643352508545,
+      "head": "PersonX goes riding",
+      "relation": "xEffect",
+      "tail": "gets a sore back"
+    },
+    {
+      "score": 0.4068315029144287,
+      "head": "PersonX starts riding again",
+      "relation": "xNeed",
+      "tail": "to have a bike"
+    },
+    {
+      "score": 0.404951810836792,
+      "head": "PersonX leaves her bike unattended",
+      "relation": "xWant",
+      "tail": "to take better care of her bike"
+    },
+    {
+      "score": 0.404951810836792,
+      "head": "PersonX leaves her bike unattended",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4049517512321472,
+      "head": "PersonX leaves her bike unattended",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.40471428632736206,
+      "head": "PersonX mends her bike",
+      "relation": "xWant",
+      "tail": "to ride her bike"
+    },
+    {
+      "score": 0.40471428632736206,
+      "head": "PersonX mends her bike",
+      "relation": "xAttr",
+      "tail": "responsible"
+    }
+  ]
+}

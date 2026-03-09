@@ -1,0 +1,160 @@
+{
+  "dialogue_id": "Jan and their partner were going to a big new year's party at a bar downtown. Jan decided to leave the car keys at home and take a taxi.",
+  "zero_hop_nodes": [
+    "macy",
+    "new",
+    "party",
+    "bar",
+    "downtown",
+    "car",
+    "key",
+    "home",
+    "taxi"
+  ],
+  "nodes": [
+    "new",
+    "gathering",
+    "drive",
+    "celebration",
+    "party",
+    "car",
+    "downtown",
+    "nest",
+    "taxi",
+    "parking_lot",
+    "open_doors",
+    "macy",
+    "home",
+    "open_lock",
+    "birthday",
+    "key",
+    "city",
+    "modern",
+    "place",
+    "house",
+    "form_of_transportation",
+    "soap",
+    "train_station",
+    "drinking",
+    "baby",
+    "bar",
+    "airport"
+  ],
+  "edges": [
+    {
+      "source": "new",
+      "target": "city",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "new",
+      "target": "modern",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "new",
+      "target": "baby",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "gathering",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drive",
+      "target": "car",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "celebration",
+      "target": "party",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "party",
+      "target": "birthday",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "car",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "car",
+      "target": "parking_lot",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "nest",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "taxi",
+      "target": "airport",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "taxi",
+      "target": "train_station",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "taxi",
+      "target": "form_of_transportation",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "parking_lot",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "open_doors",
+      "target": "key",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "home",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "open_lock",
+      "target": "key",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "key",
+      "target": "open_lock",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "place",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "soap",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drinking",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: My car has been making strange noises all week.\nS2: Did you get it checked?\nS1: Addison checked the car.",
+  "central_words": [
+    "car",
+    "strange_noise",
+    "noise",
+    "time_period",
+    "addison"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/Desires]→ to_buy_a_car",
+    "car ─[/r/HasReaction]→ excited",
+    "car ─[/r/HasReaction]→ happy"
+  ]
+}

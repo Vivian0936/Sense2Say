@@ -1,0 +1,11 @@
+{
+  "dialogue_context": "S1: My knee is hurting so bad right now\nS2: Oh no, are you okay?\nS1: Yeah, I slipped and fell when I was walking outside",
+  "central_words": [
+    "knee"
+  ],
+  "selected_inference_edges": [
+    "broken_leg ─[/r/HasReaction]→ painful",
+    "broken_leg ─[/r/HasReaction]→ uncomfortable",
+    "broken_leg ─[/r/HasReaction]→ annoying"
+  ]
+}

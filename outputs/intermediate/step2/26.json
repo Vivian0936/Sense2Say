@@ -1,0 +1,71 @@
+{
+  "dialogue_id": "lee just got his paycheque, so he decided he would take his friends to buy food.",
+  "original_nodes": [
+    "paycheque",
+    "hard",
+    "work",
+    "friend",
+    "food"
+  ],
+  "refined_nodes": [
+    "paycheck",
+    "difficult_work",
+    "work",
+    "friend",
+    "food"
+  ],
+  "mapping": {
+    "paycheque": "paycheck",
+    "hard": "difficult_work",
+    "work": "work",
+    "friend": "friend",
+    "food": "food"
+  },
+  "edges": [
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "cake",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "rice",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "talk",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "food",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

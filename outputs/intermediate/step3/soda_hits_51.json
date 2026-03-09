@@ -1,0 +1,254 @@
+{
+  "I needed to get high grades on my exam.": [
+    {
+      "score": 0.471305787563324,
+      "head": "PersonX gets a good grade on an exam",
+      "relation": "xIntent",
+      "tail": "to be better than his classmates"
+    },
+    {
+      "score": 0.471305787563324,
+      "head": "PersonX gets a good grade on an exam",
+      "relation": "xNeed",
+      "tail": "to study"
+    },
+    {
+      "score": 0.471305787563324,
+      "head": "PersonX gets a good grade on an exam",
+      "relation": "xIntent",
+      "tail": "to be a good student"
+    },
+    {
+      "score": 0.4536726474761963,
+      "head": "PersonX got an A on a final exam",
+      "relation": "xEffect",
+      "tail": "is proud of his grade"
+    },
+    {
+      "score": 0.4536726474761963,
+      "head": "PersonX got an A on a final exam",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4455479383468628,
+      "head": "PersonX gets a good exam grade",
+      "relation": "xIntent",
+      "tail": "to be good at school"
+    },
+    {
+      "score": 0.4455479383468628,
+      "head": "PersonX gets a good exam grade",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.4426015615463257,
+      "head": "PersonX wishes to get better grades",
+      "relation": "xWant",
+      "tail": "to study harder"
+    },
+    {
+      "score": 0.4346715211868286,
+      "head": "PersonX studies hard for his exam",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4211604595184326,
+      "head": "PersonX takes an important exam",
+      "relation": "xReact",
+      "tail": "tense"
+    },
+    {
+      "score": 0.4180896282196045,
+      "head": "PersonX almost forgets about the exam",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.4180895686149597,
+      "head": "PersonX almost forgets about the exam",
+      "relation": "xAttr",
+      "tail": "forgetful"
+    },
+    {
+      "score": 0.4173327684402466,
+      "head": "PersonX passes a serious exam",
+      "relation": "xWant",
+      "tail": "to get a good grade"
+    },
+    {
+      "score": 0.4155111312866211,
+      "head": "PersonX studies hard for exams",
+      "relation": "xReact",
+      "tail": "stressed"
+    },
+    {
+      "score": 0.4088083505630493,
+      "head": "PersonX had a good grade",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.4067268371582031,
+      "head": "PersonX does well in exam",
+      "relation": "xIntent",
+      "tail": "to do well in the exam"
+    },
+    {
+      "score": 0.4067268371582031,
+      "head": "PersonX does well in exam",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.4067268371582031,
+      "head": "PersonX does well in exam",
+      "relation": "xWant",
+      "tail": "to do well in class"
+    },
+    {
+      "score": 0.4067268371582031,
+      "head": "PersonX does well in exam",
+      "relation": "xEffect",
+      "tail": "gets a good grade"
+    },
+    {
+      "score": 0.4064112901687622,
+      "head": "PersonX passes his exam",
+      "relation": "xReact",
+      "tail": "happy"
+    }
+  ],
+  "So what happened?": [
+    {
+      "score": 0.39140576124191284,
+      "head": "PersonX and PersonY hear what happened",
+      "relation": "xReact",
+      "tail": "sad"
+    }
+  ],
+  "I had to really study hard everyday, for many weeks.": [
+    {
+      "score": 0.5254687070846558,
+      "head": "PersonX gets tired of studying",
+      "relation": "xWant",
+      "tail": "to sleep"
+    },
+    {
+      "score": 0.5204885005950928,
+      "head": "PersonX tells PersonY that he has to study hard",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.5204885005950928,
+      "head": "PersonX tells PersonY that he has to study hard",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.5204885005950928,
+      "head": "PersonX tells PersonY that he has to study hard",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.512729287147522,
+      "head": "PersonX studies hard for exams",
+      "relation": "xReact",
+      "tail": "stressed"
+    },
+    {
+      "score": 0.5096157789230347,
+      "head": "PersonX doesn’t study every day",
+      "relation": "xReact",
+      "tail": "discouraged"
+    },
+    {
+      "score": 0.5073294043540955,
+      "head": "PersonX is lazy about studying",
+      "relation": "xReact",
+      "tail": "bored"
+    },
+    {
+      "score": 0.5058268308639526,
+      "head": "PersonX takes two weeks to study",
+      "relation": "xIntent",
+      "tail": "to get good grades"
+    },
+    {
+      "score": 0.4989604949951172,
+      "head": "PersonX is tired of studying",
+      "relation": "xWant",
+      "tail": "to study less"
+    },
+    {
+      "score": 0.49067115783691406,
+      "head": "PersonX considers studying before giving up",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.48867690563201904,
+      "head": "PersonX forgets to study for an exam",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4878721237182617,
+      "head": "PersonX studies hard for his exam",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.4807661175727844,
+      "head": "PersonX thinks of studying",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.48048335313796997,
+      "head": "PersonX decides to study hard",
+      "relation": "xEffect",
+      "tail": "gets good grades"
+    },
+    {
+      "score": 0.48048335313796997,
+      "head": "PersonX decides to study hard",
+      "relation": "xEffect",
+      "tail": "passes his exams"
+    },
+    {
+      "score": 0.47318220138549805,
+      "head": "PersonX is studying hard",
+      "relation": "xEffect",
+      "tail": "is prepared for the exam"
+    },
+    {
+      "score": 0.47318220138549805,
+      "head": "PersonX is studying hard",
+      "relation": "xIntent",
+      "tail": "to pass the test"
+    },
+    {
+      "score": 0.4708096981048584,
+      "head": "PersonX stays up all night to study",
+      "relation": "xIntent",
+      "tail": "to be prepared for a test"
+    },
+    {
+      "score": 0.4708096981048584,
+      "head": "PersonX stays up all night to study",
+      "relation": "xAttr",
+      "tail": "dedicated"
+    },
+    {
+      "score": 0.4679676294326782,
+      "head": "PersonX is stressed by studying",
+      "relation": "xWant",
+      "tail": "to take a break"
+    }
+  ]
+}

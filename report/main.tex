@@ -1,0 +1,583 @@
+\documentclass{article}
+
+% Language setting
+% Replace `english' with e.g. `spanish' to change the document language
+\usepackage[english]{babel}
+\usepackage[letterpaper,top=3cm,bottom=3cm,left=4cm,right=4cm,marginparwidth=1.75cm]{geometry}
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{ragged2e}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+
+\usepackage{listings}
+\usepackage{float}
+
+\usepackage[UTF8]{ctex}
+
+\usepackage[numbers]{natbib}
+
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+\usepackage{microtype}
+
+
+
+
+\title{Internship Report}
+\author{Yixing Yang}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+In recent years, rapid advances in language models, such as BERT, GPT, Llama, and Deepseek, have been witnessed: this development of (large) language models has largely changed the workflow of NLP from training a specific model for a specific task to fine-tuning the pretrained model for all the downstream tasks, demonstrating remarkable capabilities in open-domain dialogue generation. Later, as the large language models (LLMs) perform better, people tend to use reasoning ability in Chain of Thought (CoT) or prevent out-of-date information from being provided by retrieval-augmented generation (RAG). Then, as the APIs of LLMs become mature, more agentic ways to enhance LLMs have been developed. 
+
+To be specific in the field of dialogue, enhancing the ability of LLM usually means changing the chatting style of the language model, usually done by LORA; making the LLM more sensitive to emotion; and enhancing the LLM to have more commonsense so that it will not produce as many hallucinations. 
+
+Despite enhancing the ability of dialogue systems, their reasoning processes are implicit and opaque, even when using CoT or other methods. Doing explicit reasoning is also an important direction.
+
+To address these limitations, researchers have increasingly turned to the paradigm of \textbf{commonsense augmented open-domain dialogue systems}, which aim to enhance LLMs with external commonsense knowledge and explicit reasoning capabilities. These systems often leverage resources such as knowledge graphs (e.g., ConceptNet\cite{speer2017conceptnet}, ATOMIC\cite{sap2019atomic}) or large-scale synthetic commonsense inference datasets (e.g., ConvoSense\cite{finch2024convosense}, SODA\cite{kim2023soda}). Reasoning is introduced either through fine-tuned generation (e.g., ConvoSenseGenerator), intermediate reasoning steps (e.g., ConvoSense-E/I), or structured prompting techniques (e.g., Chain-of-Thought).
+
+This trend is part of a broader resurgence of interest in \textbf{neuro-symbolic AI}—a research direction that seeks to combine the strengths of neural models (e.g., scalability, flexibility, generalization) with symbolic systems (e.g., explicit reasoning, interpretability)\cite{sheth2023neurosymbolicaiwhy}. While pure symbolic pipelines once dominated tasks such as formal logic and theorem proving, they now often play a complementary role in modern LLM-centered architectures.
+
+However, applying symbolic reasoning to naturalistic dialogue remains challenging. Symbolic systems are brittle in the face of linguistic ambiguity, synonymy, and contextual variation—issues that LLMs are better equipped to handle. On the other hand, LLMs often fail to produce interpretable reasoning steps and may hallucinate or contradict known facts. To reconcile these strengths and weaknesses, hybrid architectures must strike a careful balance between symbolic structure and neural fluency.
+
+In this work, we build upon the paradigm of commonsense-augmented open-domain dialogue systems from a neuro-symbolic perspective. Instead of attempting an exhaustive study of all commonsense types and reasoning strategies, we focus on extending the explicit reasoning framework of ConvoSense-E to examine its applicability beyond proprietary models and to explore the integration of additional commonsense domains. These targeted extensions allow us to investigate, in a controlled setting, the potential and limitations of explicit reasoning in improving dialogue interpretability and robustness.
+
+\subsection*{Research Questions}
+
+Our work is grounded in the explicit reasoning approach proposed in ConvoSense-E~\cite{finch2025leveraging}. Several challenges remain unresolved, motivating the following research questions:
+
+\paragraph{RQ1: Generality Beyond GPT.}
+Current approaches heavily rely on proprietary, high-capacity models such as GPT-3.5~\cite{finch2025leveraging}. This raises a fundamental question: \textit{Can a commonsense-augmented dialogue system be effectively adapted to smaller or open-source models such as LLaMA or Mistral?}
+
+\paragraph{RQ2: Reasoning Strategies for Complex Dialogues.}
+Most existing systems employ single-step inference strategies, which are insufficient for multi-turn, goal-oriented conversations. This motivates the question: \textit{How can we design dynamic reasoning strategies—potentially integrating retrieval-augmented generation (RAG) or multi-inference workflows—to better support complex conversational goals?}
+
+\paragraph{RQ3: Expanding Commonsense Knowledge Sources.}
+We aim to extend the inference generation module with additional, non-social commonsense domains (e.g., temporal reasoning or physical properties) to produce richer and more grounded responses. Moreover, we consider introducing psychological commonsense~\cite{wu-etal-2024-coke}.
+
+Through these questions, we explore specific aspects of the design space for hybrid neuro-symbolic architectures in commonsense-enhanced dialogue systems.
+
+\section{Preliminary}
+\label{sec:preliminary}
+
+In this section, we define the notations and core concepts used throughout the paper. Our testing data are directly using the open-sourced paper of \citet{finch2025leveraging}.
+
+\paragraph{Dialogue Context.}  
+We denote an open-domain dialogue as a sequence of utterances $C = \{u_1, u_2, \dots, u_t\}$, where $u_i$ is the $i$-th utterance. The task is to generate a response $r$ given the context $C$.
+
+\paragraph{Commonsense Knowledge.}  
+We consider and retrieve two major types of external knowledge:
+
+\begin{itemize}
+    \item \textbf{Concept Knowledge Graphs} $\mathcal{K}_c$: symbolic resources such as ConceptNet or Ascent++\cite{ascentpp} containing concepts and their semantic relations (e.g., \textit{IsA}, \textit{UsedFor}, \textit{HasProperty}).
+    \item \textbf{Event Knowledge Bases} $\mathcal{K}_e$: resources such as ATOMIC or ConvoSense that encode event-effect relations (e.g., \textit{CausesDesire}, \textit{Effects}, \textit{Social Norms}).
+\end{itemize}
+
+\paragraph{Explicit Reasoning Pipeline.}
+We design an explicit reasoning module $\mathcal{R}$ that takes the dialogue context $C$ and a set of candidate commonsense inferences $\mathcal{I}$, which are either retrieved from external knowledge bases or generated by a large language model. 
+$\mathcal{R}$ constructs a structured reasoning graph $G = (V, E)$, where nodes $V$ correspond to salient concepts or events extracted from $C$ and $\mathcal{I}$, and edges $E$ encode semantic or causal relations between them. 
+In our current implementation, $G$ primarily captures one-hop or two-hop reasoning relations centered around key concepts in the dialogue, providing a concise yet informative representation of the reasoning context. 
+This intermediate structure is used either as an auxiliary input for reasoning-aware response generation or as a post-hoc explanation of the reasoning process behind the generated response.
+
+\paragraph{ConceptNet Relations}
+ConceptNet contains a large variety of semantic relations.
+To improve graph quality and avoid noise, we first exclude certain outlink relations (e.g., \texttt{/r/dbpedia/}, \texttt{/r/ExternalURL}) and purely linguistic relations (e.g., \texttt{/r/Synonym}, \texttt{/r/DerivedFrom}, \texttt{/r/FormOf}, \texttt{/r/EtymologicallyRelatedTo}).
+We also remove rarely used or less semantically informative relations such as \texttt{/r/CreatedBy}, \texttt{/r/DefinedAs}, and \texttt{/r/NotA}.
+Following the behavior of the ConceptNet API\footnote{\url{https://github.com/commonsense/conceptnet5/wiki/API}}, we retain only the most semantically salient relations:
+\texttt{/r/RelatedTo}, \texttt{/r/IsA}, \texttt{/r/CapableOf}, \texttt{/r/UsedFor}, \texttt{/r/HasProperty}, and \texttt{/r/PartOf}.
+This filtering ensures that the constructed graph preserves the most informative commonsense connections while discarding noisy or overly generic edges.
+
+
+
+
+\section{Related Work (Overview)}
+Commonsense-augmented dialogue systems typically follow a two-step paradigm: a commonsense model first obtains relevant commonsense knowledge given a dialogue context, and then the knowledge is combined with the context to generate a response. Existing methods can be broadly categorized into two main approaches: \textbf{retrieval-based} and \textbf{generation-based}.
+
+\subsection{Retrieval-based and Generation-based Methods before LLMs}
+
+Before the emergence of large language models (LLMs) with strong generative capabilities, commonsense-augmented dialogue relied heavily on static knowledge resources and lightweight neural models. 
+
+\paragraph{Retrieval-based Methods.}  
+Retrieval-based techniques typically extract explicit relationships between entities from static knowledge graphs. Early systems used \textbf{ConceptNet-2017}~\citep{speer2017conceptnet} as the primary knowledge graph, retrieving triples (\textit{head, relation, tail}) to serve as grounded information. Neural response generators, often incorporating GRU-based encoders~\citep{zhang2021grounded}, integrated these retrieved facts into dialogue generation. However, the coverage of static graphs was limited, and irrelevant or overly generic triples were frequently retrieved, making it difficult to align commonsense with conversational goals.
+
+\paragraph{Generation-based Methods.}  
+To overcome the sparsity of static knowledge graphs, generation-based methods emerged, where neural models generate novel commonsense inferences conditioned on dialogue context and knowledge graphs. The initial representative work is \textbf{COMET}\cite{bosselut2019comet}, trained on ATOMIC to produce event-based commonsense inferences (e.g., \textit{CausesDesire}, \textit{Effects}). Subsequent improvements introduced larger backbone models (T5, BART) and broader datasets. The most recent model, \textbf{ConvoSenseGenerator}\cite{finch2024convosense}, was trained on the large-scale ConvoSense dataset to generate detailed commonsense inferences across dialogues. Despite these advances, generation-based methods before LLMs lacked context-awareness and required a separate response generator to filter appropriate commonsense for dialogue.
+
+\subsection{LLM-based Commonsense Augmentation}
+
+With the advent of LLMs, commonsense-augmented dialogue has shifted towards treating LLMs as both inference generators and response generators. 
+
+\paragraph{Retrieval-augmented Generation (RAG).}  
+Modern retrieval-based methods have evolved into \textbf{RAG}-style pipelines, where retrieved facts are dynamically injected into LLM prompts. Unlike early GRU-based models, RAG leverages LLMs’ strong language understanding to better contextualize retrieved knowledge. However, the quality of retrieved knowledge still depends on entity linking and keyword selection, which can propagate irrelevant or noisy information.
+
+\paragraph{Prompting-based Commonsense Generation.}  
+On the generation side, LLMs can directly produce commonsense inferences through \textbf{prompting techniques} or \textbf{few-shot chain-of-thought (CoT)} prompting. This allows LLMs to jointly reason and respond in a single pass. However, these methods often lack explicit control over the reasoning process and may hallucinate commonsense facts.
+
+\subsection{Recent Advances: Explicit Reasoning and Interactive Retrieval}
+
+Recent works attempt to address two critical challenges in commonsense-augmented dialogue: (1) selecting the \textbf{right target information} and (2) making the \textbf{reasoning process explicit}. These works are more like agentic work, to retrieve information and use LLM as a backbone to make the reasoning much better.
+
+\paragraph{DCRAG.}  
+The \textbf{Dynamic Collaborator-based Retrieval-Augmented Generation (DCRAG)}\cite{yu2024dcrag} framework treats LLMs as interactive collaborators, iteratively refining retrieved facts. While effective in improving relevance, DCRAG has several drawbacks. First, it requires multiple API calls (6–7 times per response), which is computationally expensive. Second, fact retrieval is performed at a late stage after determining all keywords, but commonsense knowledge graphs like ConceptNet often still return irrelevant or overly general information even after careful keyword filtering.
+
+\paragraph{ConvoSense-E.}  
+The \textbf{ConvoSense-E}\cite{finch2025leveraging} model explicitly decomposes response generation into three reasoning stages, aiming to separate commonsense inference selection from response generation. This improves interpretability and relevance but is still constrained to social commonsense and depends heavily on GPT-3.5, limiting its generalizability to other LLM architectures.
+
+\subsection{Summary}
+
+In summary, early retrieval-based and generation-based approaches either suffer from sparse knowledge coverage or produce commonsense inferences without considering their suitability for dialogue. LLM-based methods improve contextual reasoning but remain prone to hallucinations and implicit reasoning. Recent explicit reasoning frameworks like DCRAG\cite{yu2024dcrag} and ConvoSense-E\cite{finch2025leveraging} represent promising directions, yet challenges remain in balancing reasoning interpretability, computational efficiency, and cross-model generalizability. These gaps motivate our investigation into hybrid neuro-symbolic strategies for commonsense-augmented open-domain dialogue.
+
+
+
+\section{Methods} 
+Building on the discussions above, we identify two key aspects of commonsense-augmented dialogue systems that warrant further improvement.
+
+First, when augmenting a language model with retrieved information, the quality of that information is critical. High-quality information should be represented in a unified structure, enabling examples to be seamlessly constructed and incorporated into prompts. At the same time, it should be free from noise—where “noise” refers to irrelevant or misleading content, often arising from polysemy—and internally coherent, avoiding contradictions among retrieved facts.
+
+Second, the reasoning process should be made more explicit. We consider a pipeline that separates the steps of inference generation, inference selection, and response generation as  \citet{finch2025leveraging}. While the internal operations of neural models cannot be fully decomposed, breaking the overall process into smaller, specialized modules can make the reasoning more transparent and allow smaller models to perform targeted subtasks more effectively.
+
+The main contribution of our method is the construction of a visualizable and traceable reasoning graph that is built during both the information retrieval and reasoning stages. Large language models are employed as specialized neural components within this pipeline, culminating in response generation at the final step. Unlike prior systems such as ConceptFlow, where LLMs primarily act as passive processors of retrieved information, our approach actively leverages the LLM’s reasoning capabilities to shape the graph structure and guide subsequent dialogue generation.
+
+% \begin{figure}[H]
+%    \centering
+%    \includegraphics[width=0.8\linewidth]{pipeline.png} 
+%    \caption{The overall pipeline of our method, consisting of six main steps.}
+%    \label{fig:pipeline} 
+% \end{figure}
+
+During the method description, we use the following dialogue as a running example:
+
+\begin{quote}
+Speaker 1: "I just got elected to be the President of the club."\\
+Speaker 2: "Wow, that's amazing. What is your role?"\\
+Speaker 1: "I provide financial support to the members."
+\end{quote}
+
+\subsection{Step 1: Central Concept Extraction and Graph Construction}
+The first step is to extract salient concepts from the dialogue. Two considerations guide this stage. First, we adopt the widely used commonsense knowledge base ConceptNet to identify the core meaning of each sentence. ConceptNet offers concise, structured relations without excessive extraneous information. For example, for the concept elephant, we can retrieve its type (animal), typical locations, and salient attributes (e.g., has 4 legs).
+
+This step is inspired by \citet{zhang2021grounded}, where the ConceptFlow framework constructs a central graph and subsequently extends it to two-hop neighborhoods. In our work, we focus only on the central graph. To ensure data quality, we filter the ConceptNet 5.7 knowledge base to obtain a cleaner version, removing weak or noisy relations as discussed in the Preliminary section.
+
+It is worth noting that the authors of ConceptFlow applied their own filtering and restructuring to ConceptNet, producing a highly connected and semantically coherent graph. In our experiments, querying the original ConceptNet API did not yield graphs with the same degree of connectivity. This observation suggests a promising direction for future improvements.
+
+After retrieving information from ConceptNet, we process it using the spaCy NLP library. Specifically, we employ the medium-sized model \texttt{en\_core\_web\_md}, which offers a balance between computational efficiency and linguistic accuracy, and is capable of filtering out semantically irrelevant tokens.
+
+
+\paragraph{(1) Zero-hop extraction.}
+We begin by tokenizing the dialogue and extracting candidate concepts that exactly match entries in ConceptNet. Nouns and adjectives are considered for inclusion, while ConceptFlow\cite{zhang2021grounded} only included nouns. The resulting directly matched concepts are referred to as \textbf{zero-hop nodes} and are stored in the candidate set $V^{(0)}$.
+
+For the running example, the zero-hop nodes are:
+{\textit{president}, \textit{club}, \textit{support}, \textit{member}, \textit{role}, \textit{amazing}, \textit{financial}}.
+
+\paragraph{(2) One-hop expansion.}
+For each noun in $V^{(0)}$, we retrieve all directly connected neighbors in ConceptNet, along with their corresponding relations. These neighbors form the \textbf{one-hop set} $V^{(1)}$, and the associated relations form the candidate edge set $E^{(1)}$.
+
+For example:
+\begin{quote}
+\textit{president} ─[/r/RelatedTo]→ \textit{leader} \
+\textit{member} ─[/r/RelatedTo]→ \textit{group} \
+\end{quote}
+
+\paragraph{(3) Connectivity filtering.}
+To reduce noise, we retain only nodes that are connected to at least one other node within the combined set $V^{(0)} \cup V^{(1)}$. Isolated nodes—those that cannot form any edges with other nodes in the set—are discarded(except for zero-hop adjectives). The remaining nodes and valid edges form the initial central graph $G_0$.
+
+\paragraph{Example.}
+The resulting $G_0$ for the running example is as follows:
+
+\begin{quote}\small\ttfamily
+govern\_nation \([\text{/r/CapableOf}]\) $\to$ president \\
+member \([\text{/r/RelatedTo}]\) club \\
+member \([\text{/r/RelatedTo}]\) group \\
+member \([\text{/r/RelatedTo}]\) person \\
+govern\_country \([\text{/r/CapableOf}]\) president \\
+leader \([\text{/r/RelatedTo}]\) president \\
+column \([\text{/r/RelatedTo}]\) support \\
+support \([\text{/r/RelatedTo}]\) help \\
+role \([\text{/r/RelatedTo}]\) character
+\end{quote}
+
+
+\subsection{Step 2: Concept Refinement with LLMs}
+
+To reduce ambiguity and improve coherence, we employ a large language model (LLM) as a \textit{concept curator}. Throughout the pipeline, we use the Mistral-7B-Instruct-v0.3 model. Given the dialogue and the raw concept list, the LLM rewrites each concept into a precise, self-contained English noun or noun phrase. Concepts that already convey an unambiguous meaning are left unchanged, while those lacking independent semantic clarity (e.g., \textit{financial}) are refined.
+
+For example:
+\begin{quote}
+\textbf{Raw concepts:} \textit{president}, \textit{club}, \textit{support}, \textit{member}, \textit{role}, \textit{amazing}, \textit{financial} \
+\textbf{Refined concepts:} \textit{president}, \textit{club}, \textit{amazing\_role}, \textit{position}, \textit{financial\_support}, \textit{support\_role}, \textit{club\_member}
+\end{quote}
+
+The refinement process helps mitigate issues arising from polysemy and overly general concepts. However, certain cases—particularly those involving adjectives—remain challenging. For instance, in this dialogue, correctly interpreting \textit{financial} as \textit{financial\_support} is crucial for downstream reasoning. 
+Above is the actual result. An ideal refinement for this example would produce:
+\begin{quote}
+\textit{president}, \textit{club}, \textit{leadership\_role}, \textit{financial\_support}, \textit{club\_member}
+\end{quote}
+Achieving such disambiguation consistently remains a limitation of the current implementation and is a target for future improvement.
+
+
+
+\subsection{Step 3: Commonsense Inference Retrieval}
+
+To enrich the reasoning graph with external commonsense knowledge, we retrieve event-based inferences from large-scale inference datasets, primarily \textbf{SODA}\cite{kim2023soda}, with plans to incorporate \textbf{Ascent++}\cite{ascentpp} and \textbf{COKE}~\cite{wu-etal-2024-coke} in future work. Retrieval is performed using a custom \texttt{SODARetriever} module, which operates over the \textit{head} strings in SODA and computes semantic similarity via the sentence-transformers/all-MiniLM-L6-v2 model.
+
+Given a dialogue utterance $u$, we encode its text and compute cosine similarity with all heads in the retrieval corpus. The top-$k$ nearest neighbors (default $k=20$) are returned, subject to a similarity threshold $\tau=0.35$. Each retrieved triple $(\textit{head}, \textit{relation}, \textit{tail})$ is associated with a confidence score from the embedding similarity. Relations follow the ATOMIC/SODA schema (e.g., \texttt{xReact} for emotional reactions, \texttt{xAttr} for attributes, \texttt{xIntent} for intentions).
+
+For example, querying with
+\textit{``I just got elected to be the President of the club.''}
+yields:
+\begin{quote}
+(1) \textit{PersonX is the president of the club} — [\texttt{xEffect}] → \textit{is popular} (0.514) \
+(2) \textit{PersonX becomes the President of PersonY's fan club} — [\texttt{xAttr}] → \textit{good at organization} (0.399) \
+(3) \textit{PersonX becomes the president} — [\texttt{xIntent}] → \textit{to be the leader} (0.371)
+\end{quote}
+
+This retrieval stage provides candidate inferences that are subsequently filtered and merged into the reasoning graph in Steps 4 to 5.
+
+
+\subsection{Step 4: LLM-based Filtering and Graph Merging}
+
+The retrieved inferences from Step~3 may contain redundant, irrelevant, or weakly related information. To integrate only contextually relevant knowledge into the reasoning process, we perform a two-stage filtering and merging procedure.
+
+First, we measure the semantic similarity between each retrieved inference head and the \textit{refined central concepts} from Step~2. Both are encoded using \texttt{all-MiniLM-L6-v2} embeddings, and cosine similarity is computed. An inference is retained if its head has a similarity score above a threshold ($\tau=0.63$ in our experiments) with at least one central concept. This step aligns the retrieved inferences with the dialogue’s key entities and roles.
+
+Second, the remaining candidates are passed to the Mistral-7B model for \textit{LLM-based coherence filtering}. The LLM is prompted with the dialogue context and the list of candidate triples, and instructed to return up to $n=10$ triples that are coherent, non-contradictory, and meaningful in the given context. 
+
+An excerpt of the merged output for the running example is shown below:
+\begin{quote}
+\texttt{club\_member ─[/r/LeadsTo]→ is\_popular} \
+\texttt{president ─[/r/HasProperty]→ influential} \
+\texttt{support\_role ─[/r/HasProperty]→ supportive}
+\end{quote}
+
+This step ensures that $G_2$ contains only inferences that are both semantically aligned with the central concepts and contextually appropriate for the dialogue, thereby reducing noise and improving the interpretability of subsequent reasoning and response generation.
+
+
+\subsection{Step 5: Inference Selection for Response Generation}  
+In this step, we perform \textbf{LLM-guided inference selection} to retain only the top 3 edges that are most relevant and logically consistent with the dialogue context, ensuring that the final response generation is grounded in high-quality commonsense knowledge.  
+
+We adopt a few-shot prompting approach, in which a structured prompt is constructed to include:  
+\begin{enumerate}
+    \item The full dialogue turns.  
+    \item The refined central concept list.  
+    \item The set of candidate commonsense edges from $G_2$.  
+    \item Several few-shot examples demonstrating high-quality selection behavior.  
+\end{enumerate}
+
+
+\subsection{Step 6: Response Generation}  
+Before response generation, the selected edges from Step~5 are verbalized into natural language \textit{hints} $H$ that serve as explicit guidance for the LLM. For example:  
+\begin{quote}
+\textit{``As club president, people often see you as well-organized.''} \\
+\textit{``Providing financial support shows you’re supportive.''}
+\end{quote}  
+
+The final response is then generated by conditioning the LLM on both the dialogue context $C$ and the constructed hints $H$. We adopt a few-shot prompting strategy similar to ConvoSense-E.
+
+\noindent\textbf{Example:}  
+\begin{quote}
+\textit{``That’s incredibly generous of you! Providing financial support shows how supportive and responsible you are—and I’m sure your knack for organization will help the club put those funds to great use.''}
+\end{quote}  
+
+
+
+
+\section{Experiment}
+We make all code, models, and data publicly available on Github.\footnote{\url{https://github.com/Vivian0936/Sense2Say}}
+
+Our experiment is carried out in the following stages. I first constructed the 6-step pipeline and ran a demo task. At this stage of development, the prompts were not carefully designed and were usually zero-shot prompts. I tested the pipeline and compared it using the evaluation phase, and the result is that only 2/10 of the examples can outperform the previous Convosense-E method I reproduced using Mistral-AI 8B.
+
+Then I extract 10 dialogue examples from Convosense-E's example set and run them in the pipeline I constructed. I run them step by step in the baseline and adjust the result manually every step to form proper examples for later prompts.
+
+After I constructed all the prompts. I tested the 100 examples test by the Convosense-E method, and I compared the results. 
+
+There are a few more tests for the pipeline to do:
+First, to solve RQ2, to deal with extended dialogue contexts.
+\paragraph{background information}
+Given a dialogue context $C = \{u_1, u_2, \dots, u_t\}$, here the dialogue context can be very long (t can be very large). But we will only use 1 to 3 latest utterances to generate a useful response; previous dialogue information could be stored in memory. 
+
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+\textbf{DC} 
+  & \textbf{Speaker (Other):} I'm really embarrassed that my brother is so much more successful than I am. \\
+\midrule
+\textbf{Our Method (B)} 
+  & ``I'm sorry to hear that you feel that way. Everyone's path is different, and it's important to remember that success doesn't always have a single definition. Let's focus on your own goals and what makes you feel fulfilled---what are some things you've always wanted to achieve?'' \\
+\midrule
+\textbf{Baseline} 
+  & ``I'm sorry to hear that you're feeling this way. It's important to remember that success means different things to different people, and it's your unique path that matters most. Let's talk more about your goals and how we can work towards them together.'' \\
+\midrule
+\textbf{CS-E} 
+  & ``I can totally relate. Sometimes, it's easy to feel like we're not as successful as others, but it's important to remember that everyone has their own path and their own pace. And if you keep working hard and improving your skills, you'll get there eventually. So don't let this feeling of embarrassment hold you back, use it as motivation to keep going!'' \\
+\bottomrule
+\end{tabularx}
+\caption{Example response outputs for a dialogue context (DC) from each model.}
+\label{tab:example-embarrassed}
+\end{table}
+
+
+
+
+\section{Evaluations} 
+
+Before evaluation, we reviewed the metrics used by the previous method.
+
+
+\begin{table*}[ht]
+\centering
+\footnotesize
+\resizebox{\textwidth}{!}{
+\begin{tabular}{p{4.2cm}ccccc}
+\toprule
+\textbf{Evaluation Method} & \textbf{Zhou et al. 2018}\cite{zhou2018commonsense} & \textbf{Zhang et al. 2020}\cite{zhang2021grounded} & \textbf{Zhong et al. 2021}\cite{zhong2021care} & \textbf{Yu et al. 2024}\cite{yu2024dcrag} & \textbf{Finch \& Choi 2025}\cite{finch2025leveraging} \\
+\midrule
+Perplexity (PPL)                    & \checkmark & \checkmark & \checkmark & ?? & \\
+BLEU / ROUGE / METEOR / NIST       &            & \checkmark &            &    & \\
+Distinct-n / Entropy               &            & \checkmark & \checkmark & \checkmark & \\
+Emotion Accuracy                   &            &            & \checkmark &            & \\
+Commonsense-specific metrics       & \checkmark &            & \checkmark & \checkmark & \\
+GPT-based scoring (e.g. GPT-4)     &            &            &            & \checkmark & \\
+\midrule
+Appropriateness (Human)            & \checkmark & \checkmark & \checkmark &            & \checkmark \\
+Informativeness (Human)            & \checkmark & \checkmark &            & \checkmark & \\
+Naturalness (Human)                &            &            & \checkmark & \checkmark & \checkmark \\
+Engagingness (Human)               &            &            &            & \checkmark & \checkmark \\
+Specificity (Human)                &            &            &            &            & \checkmark \\
+Overall Quality (Human)            &            &            &            & \checkmark & \checkmark \\
+\midrule
+Crowdworkers Used                  & \checkmark & ?          & ?          &            & \checkmark \\
+Human Eval Size                    & 400        & 100        & 200        & 100        & 100 \\
+Dialogue Dataset                   & Reddit     & Reddit     & Reddit, Twitter & DailyDialog, Diamante & Reflect \\
+\bottomrule
+\end{tabular}
+}
+\caption{Evaluation methods used across commonsense-augmented dialogue system papers. \checkmark = used; ?? = mentioned but not reported; ? = unclear.}
+\label{tab:eval-summary}
+\end{table*}
+
+Basic evaluation metrics like BLEU and ROUGE may not be particularly useful in this task, as these methods require ground truth. But for open-domain dialog, it is hard to say that the more similar to human-written ground-truth is the better. Even non-ground-truth-based methods like Distinct-N are usually regarded as features, not quality evaluation. At present, most of the papers still require human evaluation. Meanwhile, people developed some LLM-based evaluations, such as USR, PairEval. But they are not widely used. And normally, when these methods are developed, one crucial metric to say it's good or not is whether it's close to human evaluation or not.
+
+We still need to design for more abstract metrics, like natural, for humans/LLMs to evaluate. But no matter who to evaluate, using pair evaluation (comparing two responses instead of directly giving a score)
+
+Below is the pair-evaluation prompt, we use the GPT-4o model:
+\begin{figure}[H]
+% \resizebox{0.90\linewidth}{!}{%
+% \begin{minipage}{\linewidth}
+\lstdefinestyle{promptstyle}{basicstyle=\ttfamily,breaklines=true}
+\begin{lstlisting}[
+    style=promptstyle,
+    lineskip=0.1em, 
+    caption={The prompt used for expert-based dialogue evaluation.},
+    label={fig:evaluation-prompt},
+    breaklines=true,
+    frame=single,
+    framerule=0.5pt,
+    framesep=6pt]
+You are a dialogue evaluation expert. Your task is to compare two responses (A and B) to the same dialogue context.
+
+Please assess which response is better on the following four aspects:
+1. Naturalness - How fluent and human-like the response is.
+2. Engagingness - How engaging or interesting the response is.
+3. Specificity - How specific and contextually appropriate the response is.
+4. Overall Quality - Which response overall feels better in the conversation.
+
+Then, for each aspect, choose the better response (A or B) and explain your reasoning briefly.
+
+# Dialogue Context:
+{context}
+
+# Response A:
+{response_A}
+
+# Response B:
+{response_B}
+
+Please write your output in the following JSON format:
+{
+  "naturalness": {"preferred": "A", "explanation": "..."},
+  "engagingness": {"preferred": "B", "explanation": "..."},
+  "specificity": {"preferred": "A", "explanation": "..."},
+  "overall": {"preferred": "A", "explanation": "..."}
+}
+\end{lstlisting}
+% \end{minipage}
+% }
+\end{figure}
+
+
+Below is the evaluation result for the 3 methods.
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.2} 
+\begin{tabular}{lcccc}
+\hline
+ & Natural & Engaging & Specific & Quality \\
+\hline
+Baseline & \textbf{86} & 33 & \textbf{93} & \textbf{92} \\
+CS-E       & 14         & \textbf{67}         & 7           & 8           \\
+\hline
+CS-E & \textbf{57} & 10 & \textbf{58} & \textbf{59} \\
+Our-Method          & 43          & \textbf{90}          & 42          & 41          \\
+\hline
+Baseline & \textbf{76} & 4 & \textbf{93} & \textbf{82} \\
+Our-Method & 24          & \textbf{96}         & 7         & 18          \\
+\hline
+\end{tabular}
+\caption{Evaluation results comparing different models across four metrics.}
+\label{tab:conv_eval}
+\end{table}
+
+
+Here is an example of the evaluation:
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+\multirow{3}{*}{\textbf{DC}} 
+  & \textbf{Speaker (Other):} I bought a bike for my daughter. \\
+  & \textbf{Listener (You):} Oh that is lovely! Can she ride it well? \\
+  & \textbf{Speaker (Other):} No, I just taught her how to ride at my prior training time. \\
+\midrule
+\textbf{Mistral-AI} 
+  & ``That's great to hear! I'm sure she'll get better with practice. How was her first ride?'' \\
+  & {\footnotesize\emph{Comparison: Preferred \textbf{B (Our Method)}. More natural and engaging, it invites further discussion of the user's goals and next steps. Although A offers a supportive framing, B flows more smoothly and sustains the conversation.}} \\
+\midrule
+\textbf{Convosense-E} 
+  & ``Oh I see, well, have you considered looking for a job that allows you to work from home or have flexible hours? That way you can have a better work-life balance and still be able to pursue your interests and passions.'' \\
+  & {\footnotesize\emph{Comparison: Preferred \textbf{B (Our Method)}. B stays on-topic and asks about the daughter's first ride, making it more natural, engaging, and specific; A shifts to an unrelated work--life balance topic.}} \\
+\midrule
+\textbf{Our Method} 
+  & ``That's really nice of you! It's great to see parents teaching their kids new skills. How did it go with her first ride?'' \\
+\bottomrule
+\end{tabularx}
+\caption{Example response outputs for a dialogue context (DC) from each model, with brief pairwise evaluations.}
+\label{tab:example-bike}
+\end{table}
+
+
+
+\subsection{Analysis}
+The result shows we actually do not achieve an overall good performance, but do have some improvements in some features.
+
+We first compare the Mistral-AI baseline and the Convosense-E(Mistral-AI); the baseline is much better than the Convosense-E(Mistral-AI). This is exactly mentioned in the \citet{finch2025leveraging} that the Convosense-E method performs poorly on a smaller model. 
+We then compare the Mistral-AI baseline and our method. Sadly, the baseline is still much better than our method, so Research Question 1 remains to be solved.
+Finally, we compare the Convosense-E(Mistral-AI) and our method. It seems that Convosense-E(Mistral-AI) works a little better, but note that the ConvoSense-E method is run on an A100-40G card since the prompt is very long, it can't run on the Titan-12G card, so our model is lighter.
+
+
+\section{Conclusion}
+Up to now, we have constructed a pipeline for commonsense augmented dialogue. Still, significant work remains. 
+
+First, our dataset utilizes the Convosense-E dataset. Next, we plan to extract some dialogues from Topical-Chat to form a new testing dataset. We have several strong reasons to do that. The Convosense-E dataset is extracted and filtered from the SODA dataset's dialogue part. And when we do RAG, we rely on the SODA dataset's inference part. It's better to avoid this.
+
+Second, the intermediate steps can be improved as mentioned in the Method section.
+
+Third, currently, we use LLM Evaluation instead of human evaluation.
+
+
+Our method differs from prior work in two aspects:
+
+\begin{itemize}
+    \item \textbf{Noise Reduction and Coherence:} Concept refinement (Step 2) and LLM-based graph merging (Step 4) explicitly reduce noise and maintain logical coherence.
+    \item \textbf{Explicit Modular Reasoning:} By decomposing the reasoning chain into six explicit steps, we aim to make the reasoning process interpretable and potentially transferable to smaller models. This follows ConvoSense-E but is improved.
+\end{itemize}
+
+\section{Overview of My Internship}
+
+This section provides an overview of my internship, highlighting the main research directions I explored before focusing on commonsense-augmented open-domain dialogue. The timeline is divided into two main stages: (1) the initial two months (April–May), which were primarily dedicated to literature review and topic exploration, and (2) the later stage (June onward), when I focused on the commonsense reasoning and dialogue system topic.
+
+\subsubsection{April: Theory of Mind and Meaning Representation}
+
+During the first month, I followed the original internship proposal. I started with a literature review in the field of \textbf{Theory of Mind (ToM)} and \textbf{Meaning Representation Frameworks (MRFs)}.
+
+
+\paragraph{Theory of Mind}
+I surveyed a range of Theory-of-Mind benchmarks and methods, tracing the field’s evolution from early Bayesian inverse-planning models to modern LLM-augmented approaches. I examined the recent \emph{AutoToM}~\cite{zhang2025autotom}, one of the first neuro-symbolic systems that fuses large language models with symbolic Bayesian reasoning. By automatically proposing, refining, and executing a scenario-specific Bayesian ToM model for each scenario, AutoToM attains state-of-the-art performance across several widely used benchmarks. This case study illustrates how \textbf{neuro-symbolic AI} can marry data-driven pattern recognition with explicit, interpretable reasoning—an insight that later shaped my thinking about commonsense inference.
+
+
+\paragraph{Meaning Representation Frameworks}  
+In the meantime, I attempted to reproduce several semantic frameworks (e.g., AMR, DRS, SRL, UCCA) to understand how meaning is formally represented in NLP.  
+For example, I experimented with \textit{amrlib} and \textit{NeuralBoxer} for AMR and DRS parsing, respectively. However, I found that many MRF tools were outdated, had incompatible environments, and lacked unified interfaces, which made it impractical to build a fully integrated library during the internship.
+Nevertheless, this exploration familiarized me with important tools and concepts, such as the role of semantic roles in PropBank-style SRL and the use of Docker for maintaining isolated parsing environments.
+
+\subsubsection{May: Topic Exploration and Shift Toward Commonsense Reasoning}
+
+May was a turning point in my internship, where I transitioned from reproducing existing meaning representation tools to exploring more feasible and impactful research directions. At the beginning of the month, I summarized the challenges encountered in April, most notably, the impracticality of building a unified MR toolkit due to outdated frameworks and heterogeneous environments. I then brainstormed two possible directions based on my experience with Meaning Representation and Large Language Models:
+
+\begin{enumerate}
+    \item \textbf{MR + LLM experiments:} Fine-tuning or prompting LLMs with MR-augmented data and testing them on general NLP tasks. However, previous studies such as AMRCoT\cite{jin2024amrcot} and SR-LLM\cite{zhang2025srllm} had shown that introducing intermediate symbolic representations often hurts performance, as LLMs are directly optimized on raw text, and LLMs understand word embeddings better than structural information.
+    
+    \item \textbf{Improving an existing neuro-symbolic pipeline:} Focusing on commonsense reasoning by understanding and extending tools like the \textit{social-chemistry-reasoner}\cite{chanin2023amrtofol}. The author constructed a complete pipeline， first translating sentences into AMR structures, then changing AMR structures into first-order logic formulas. Then it does reasoning using first-order logic reasoners.
+\end{enumerate}
+I decided to pursue the second direction and began by analyzing how the \textit{amr-social-chemistry-reasoner}\cite{chanin2023amrtofol} works. I also explored available commonsense knowledge resources, such as \textit{Ascent++}\cite{ascentpp} and \textit{ConceptNet}\cite{speer2017conceptnet}.
+
+\paragraph{Reflections on Commonsense Reasoning.}
+I read and tested the code of \textit{amr-social-chemistry-reasoner}\cite{chanin2023amrtofol}. It is significant for refining my understanding of the nature of commonsense reasoning. Unlike Theory of Mind, where false-belief reasoning can sometimes be formalized, commonsense reasoning—especially in social contexts—is rarely reducible to strict logic.  
+For example, in SocialIQA:
+
+\begin{quote}
+    \textit{Alex spilled the food she had just prepared all over the floor, and it made a huge mess.  
+    What will Alex want to do next?  
+    (a) taste the food  
+    (b) mop up  
+    (c) run around in the mess}
+\end{quote}
+
+The correct answer (b) cannot be deduced by pure logic; it requires background knowledge and social intuition. 
+
+As discussed with my advisors, commonsense reasoning often hinges on contextual nuances, synonymy, and polysemy; purely symbolic reasoners are often insufficient for these phenomena, whereas neural models capture them better. Consequently, symbolic reasoners are more widely used as validators in highly logical or formal domains (e.g., AlphaGeometry~\cite{trinh2024alphageometry}, Proverbot9001~\cite{sanchez-stern2020proverbot9001}).
+
+
+Moreover, I noted that many traditional commonsense Q\&A benchmarks (e.g., SocialIQA) are now largely solved by LLMs, as reflected in the AllenAI and Papers with Code leaderboards.
+
+\paragraph{Motivation for the Shift.}
+These reflections reinforced my motivation to move toward \textbf{commonsense-augmented dialogue}. Dialogue systems naturally benefit from integrating social and physical commonsense, and this direction promises more direct, practical applications than QA systems since it should interact with users.
+
+
+
+\subsubsection{Transition to Commonsense-Augmented Dialogue (June Onward)}
+
+By the end of May, I decided to focus on \textbf{commonsense-augmented open-domain dialogue systems} as my main research topic for the remaining months of the internship. Dialogue naturally benefits from integrating social and emotional commonsense, and recent advancements in LLMs and retrieval-augmented reasoning make this direction both feasible and impactful.
+
+\paragraph{June: Surveying Commonsense Resources and Dialogue Models.}
+At the beginning of June, I systematically reviewed major commonsense knowledge resources and recent dialogue models to lay the groundwork for my approach.  
+
+\textbf{Knowledge Graphs and Resources.}  
+I explored concept-level and event-level knowledge bases:  
+(1) \textit{Ascent++} and \textit{ConceptNet} for disambiguating word meanings through synonyms and related terms, which are particularly useful for entity linking and building explicit concept graphs \(G\);  
+(2) \textit{ATOMIC} and \textit{COMET}, which model event-based commonsense reasoning and have evolved from GPT-2 to T5/BART architectures;  
+(3) \textit{SODA} and \textit{ConvoSense}, two large-scale social dialogue and commonsense inference datasets. Notably, ConvoSenseGenerator—trained on ConvoSense—provides high-quality GPT-generated inferences across 12,000 dialogues.
+
+\textbf{Recent Advances in Commonsense-Augmented Dialogue.}  
+I studied the latest open-domain dialogue work, including \textit{Leveraging Explicit Reasoning for Inference Integration in Commonsense-Augmented Dialogue Models}、\cite{finch2025leveraging}. This work extends ConvoSense by splitting reasoning into smaller subtasks. However, it has limitations:  
+(1) poor generalization to models beyond GPT-3.5 (e.g., Llama2);  
+(2) simplistic explicit reasoning strategies that merely allow LLMs to select information;  
+(3) restricted focus on social commonsense, with potential extensions to temporal and property-based reasoning.
+
+\textbf{Other Considerations.}  
+I also discussed the role of moral commonsense in improving the safety of dialogue models and examined structured text generation techniques (e.g., the \texttt{outlines} library) for integrating symbolic constraints into generation.
+
+These investigations in early June solidified my understanding of the state-of-the-art and highlighted research gaps, which informed the design of my own commonsense-augmented dialogue approach described in the following sections.
+
+
+
+
+\newpage
+\bibliographystyle{plainnat}  
+\bibliography{sample}
+
+\end{document}

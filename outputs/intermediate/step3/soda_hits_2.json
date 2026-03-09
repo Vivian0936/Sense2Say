@@ -1,0 +1,82 @@
+{
+  "I'm really embarrassed that my brother is so much more successful than I am.": [
+    {
+      "score": 0.3952634930610657,
+      "head": "PersonX grins at his little brother",
+      "relation": "xWant",
+      "tail": "to make his little brother smile"
+    },
+    {
+      "score": 0.3952634930610657,
+      "head": "PersonX grins at his little brother",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.3952634930610657,
+      "head": "PersonX grins at his little brother",
+      "relation": "xAttr",
+      "tail": "a happy person"
+    },
+    {
+      "score": 0.3924814462661743,
+      "head": "PersonX stares at his brother",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.3846120834350586,
+      "head": "PersonX wishes he had a brother",
+      "relation": "xNeed",
+      "tail": "to think about having a brother"
+    },
+    {
+      "score": 0.3757873773574829,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "honest"
+    },
+    {
+      "score": 0.37578725814819336,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xNeed",
+      "tail": "to be in a good mood"
+    },
+    {
+      "score": 0.37578725814819336,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.37578725814819336,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xWant",
+      "tail": "to make his brother happy"
+    },
+    {
+      "score": 0.37578725814819336,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xNeed",
+      "tail": "to be able to tell his brother that he loves him"
+    },
+    {
+      "score": 0.37578725814819336,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "a good brother"
+    },
+    {
+      "score": 0.3581223487854004,
+      "head": "PersonX asks PersonY about his brother",
+      "relation": "xReact",
+      "tail": "concerned"
+    },
+    {
+      "score": 0.352128267288208,
+      "head": "PersonX visits his brother’s house",
+      "relation": "xEffect",
+      "tail": "gets to meet his brother"
+    }
+  ]
+}

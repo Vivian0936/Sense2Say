@@ -1,0 +1,16 @@
+{
+  "dialogue_context": "S1: Happy Valentines day Mike!\nS2: Happy Valentines day to you to Alex. I love you.\nS1: I made you this Valentines card.",
+  "central_words": [
+    "happiness",
+    "Valentine's_Day",
+    "Mike",
+    "Alex",
+    "Valentine",
+    "Valentine's_Day_card"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_see_a_doctor",
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/HasProperty]→ knowledgeable"
+  ]
+}

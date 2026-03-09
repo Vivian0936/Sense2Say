@@ -1,0 +1,51 @@
+{
+  "dialogue_id": "Tracy had been hearing gnawing sounds and seeing droppings. Tracy was able to catch the mouse responsible by using some cheese.",
+  "zero_hop_nodes": [
+    "mouse",
+    "responsible",
+    "sound"
+  ],
+  "nodes": [
+    "responsible",
+    "hear",
+    "mouse",
+    "laboratory",
+    "hole_in_wall",
+    "sound",
+    "waves",
+    "noise",
+    "garage"
+  ],
+  "edges": [
+    {
+      "source": "hear",
+      "target": "sound",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mouse",
+      "target": "hole_in_wall",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "mouse",
+      "target": "garage",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "mouse",
+      "target": "laboratory",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "sound",
+      "target": "noise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sound",
+      "target": "waves",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

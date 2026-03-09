@@ -1,0 +1,28 @@
+{
+  "dialogue_context": "S1: I am surprised I was able to catch the ball before the other player!",
+  "central_words": [
+    "surprise",
+    "ability",
+    "ball",
+    "player"
+  ],
+  "final_edges": [
+    "ball ─[/r/HasReaction]→ amazed",
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/Desires]→ to_be_part_of_the_team",
+    "ball ─[/r/HasProperty]→ athletic",
+    "ball ─[/r/Desires]→ to_be_fair",
+    "ball ─[/r/Desires]→ to_see_PersonY_play",
+    "ball ─[/r/Desires]→ to_throw_a_ball",
+    "ball ─[/r/HasReaction]→ joyful",
+    "ball ─[/r/HasReaction]→ good",
+    "ball ─[/r/HasReaction]→ pleased",
+    "ball ─[/r/HasPrerequisite]→ to_be_excited_about_the_game",
+    "ball ─[/r/HasReaction]→ happy",
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/LeadsTo]→ is_angry",
+    "ball ─[/r/LeadsTo]→ is_scolded_by_his_coach",
+    "ball ─[/r/Desires]→ to_see_PersonY_kick_the_ball",
+    "ball ─[/r/LeadsTo]→ is_hurt"
+  ]
+}

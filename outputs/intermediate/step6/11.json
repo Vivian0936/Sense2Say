@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: I heard you were moving and I am here to lend a hand",
+  "central_words": [
+    "hand"
+  ],
+  "selected_inference_edges": [
+    "tired ─[/r/HasReaction]→ grumpy",
+    "tired ─[/r/HasReaction]→ irritable",
+    "tired ─[/r/HasReaction]→ sluggish"
+  ],
+  "hints": [
+    "Tired often makes people feel grumpy.",
+    "Tired often makes people feel irritable.",
+    "Tired often makes people feel sluggish."
+  ],
+  "response": "Congratulations on making it through your first semester! That's"
+}

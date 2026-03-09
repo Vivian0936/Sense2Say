@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I was on a stand up show!\nS2: That's why you moved out there.\nS1: True, LA is amazing.\nS2: You are really funny!\nS1: Thanks, I try my best.",
+  "central_words": [
+    "stand",
+    "truth",
+    "amazing_quality",
+    "funny_quality"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ angry",
+    "car ─[/r/Desires]→ to_be_repaired"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often makes people feel angry.",
+    "Car often comes from a desire to to be repaired."
+  ],
+  "response": "It's great to see your hard work pay off! So, any car trouble lately?"
+}

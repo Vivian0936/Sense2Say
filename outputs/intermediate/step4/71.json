@@ -1,0 +1,27 @@
+{
+  "dialogue_context": "S1: I made a lot of money!\nS2: When and how?\nS1: Yesterday, I'm in sales.\nS2: What kind of sales.\nS1: care sales.",
+  "central_words": [
+    "money",
+    "sale",
+    "care"
+  ],
+  "final_edges": [
+    "money ─[/r/LeadsTo]→ is_richer",
+    "money ─[/r/LeadsTo]→ has_more_money",
+    "sale ─[/r/HasPrerequisite]→ to_be_in_a_job",
+    "sale ─[/r/HasProperty]→ curious",
+    "sale ─[/r/Desires]→ to_see_the_sale",
+    "sale ─[/r/Desires]→ to_see_how_things_are_done",
+    "sale ─[/r/Desires]→ to_sell_more",
+    "sale ─[/r/HasProperty]→ a_good_businessman",
+    "sale ─[/r/HasProperty]→ a_good_negotiator",
+    "sale ─[/r/HasPrerequisite]→ to_be_in_a_job",
+    "sale ─[/r/Desires]→ to_sell_his_products",
+    "sale ─[/r/HasPrerequisite]→ to_have_something_to_buy_or_sell",
+    "sale ─[/r/HasReaction]→ happy",
+    "sale ─[/r/HasProperty]→ curious",
+    "sale ─[/r/Desires]→ to_see_the_sale",
+    "sale ─[/r/Desires]→ to_see_how_things_are_done",
+    "sale ─[/r/HasPrerequisite]→ to_be_in_a_job"
+  ]
+}

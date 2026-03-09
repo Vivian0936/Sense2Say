@@ -1,0 +1,85 @@
+{
+  "dialogue_id": "Jordan and Tracy was married and struggling financially. Jordan told Tracy to get a job.",
+  "zero_hop_nodes": [
+    "tracy",
+    "marriage",
+    "stress",
+    "working",
+    "job"
+  ],
+  "nodes": [
+    "desk",
+    "tracy",
+    "using_computer",
+    "stress",
+    "interview",
+    "job",
+    "marriage",
+    "strain",
+    "stressed_out/a",
+    "work",
+    "servant",
+    "producing",
+    "propose",
+    "ring",
+    "love",
+    "working"
+  ],
+  "edges": [
+    {
+      "source": "using_computer",
+      "target": "working",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "stress",
+      "target": "stressed_out/a",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "stress",
+      "target": "strain",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "interview",
+      "target": "job",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "marriage",
+      "target": "love",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "marriage",
+      "target": "propose",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "marriage",
+      "target": "ring",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "producing",
+      "target": "working",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "working",
+      "target": "desk",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

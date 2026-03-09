@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: Wow, you have a lot of books.\nS2: Yeah, I love to read.\nS1: Me too!",
+  "central_words": [
+    "book"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ focused"
+  ],
+  "hints": [
+    "Coffee often makes people feel energized.",
+    "Coffee often makes people feel alert.",
+    "Coffee often makes people feel focused."
+  ],
+  "response": "That's fantastic! Let's grab a coffee and discuss our favorite books while we enjoy the caffeine boost."
+}

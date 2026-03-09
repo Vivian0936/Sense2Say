@@ -1,0 +1,131 @@
+{
+  "dialogue_id": "Jordan always felt awful seeing stray cats around, so Jordan raised money to help build a bigger animal shelter in their neighborhood.",
+  "zero_hop_nodes": [
+    "goal",
+    "shelter",
+    "able",
+    "large",
+    "money",
+    "unwanted",
+    "cat",
+    "chance",
+    "home"
+  ],
+  "nodes": [
+    "purpose",
+    "unwanted",
+    "bed",
+    "tent",
+    "money",
+    "luck",
+    "nest",
+    "bank",
+    "able",
+    "shelter",
+    "windowsill",
+    "cat",
+    "home",
+    "goal",
+    "soccer",
+    "place",
+    "house",
+    "lap",
+    "opportunity",
+    "profit",
+    "wallet",
+    "large",
+    "chance"
+  ],
+  "edges": [
+    {
+      "source": "purpose",
+      "target": "goal",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "tent",
+      "target": "shelter",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "money",
+      "target": "bank",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "wallet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "profit",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "luck",
+      "target": "chance",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nest",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bank",
+      "target": "money",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shelter",
+      "target": "house",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "windowsill",
+      "target": "cat",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cat",
+      "target": "lap",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cat",
+      "target": "bed",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "home",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "goal",
+      "target": "soccer",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "place",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "opportunity",
+      "target": "chance",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "wallet",
+      "target": "money",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

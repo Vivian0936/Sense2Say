@@ -1,0 +1,247 @@
+{
+  "My knee is hurting so bad right now": [
+    {
+      "score": 0.6225085258483887,
+      "head": "PersonX's right knee hurts",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.6225085258483887,
+      "head": "PersonX's right knee hurts",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.5407005548477173,
+      "head": "PersonX hurts his knee",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.5214341878890991,
+      "head": "PersonX hurt her knee",
+      "relation": "xReact",
+      "tail": "in pain"
+    },
+    {
+      "score": 0.4728519320487976,
+      "head": "PersonX repairs his knee",
+      "relation": "xReact",
+      "tail": "relieved"
+    },
+    {
+      "score": 0.47285187244415283,
+      "head": "PersonX repairs his knee",
+      "relation": "xIntent",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.47285187244415283,
+      "head": "PersonX repairs his knee",
+      "relation": "xEffect",
+      "tail": "can walk again"
+    },
+    {
+      "score": 0.4173741340637207,
+      "head": "PersonX strokes PersonY's knee",
+      "relation": "xAttr",
+      "tail": "romantic"
+    },
+    {
+      "score": 0.4173740744590759,
+      "head": "PersonX strokes PersonY's knee",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4098682403564453,
+      "head": "PersonX sprains a tendon",
+      "relation": "xReact",
+      "tail": "sore"
+    },
+    {
+      "score": 0.40986812114715576,
+      "head": "PersonX sprains a tendon",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.401225209236145,
+      "head": "PersonX's leg gets hurt",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.39896976947784424,
+      "head": "PersonX falls down and skin his knee",
+      "relation": "xAttr",
+      "tail": "clumsy"
+    },
+    {
+      "score": 0.39853358268737793,
+      "head": "PersonX gets down on one knee",
+      "relation": "xIntent",
+      "tail": "to propose to his girlfriend"
+    },
+    {
+      "score": 0.39853358268737793,
+      "head": "PersonX gets down on one knee",
+      "relation": "xWant",
+      "tail": "to propose"
+    },
+    {
+      "score": 0.38646912574768066,
+      "head": "PersonX scratches his knee",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.38290905952453613,
+      "head": "PersonX's right arm hurts",
+      "relation": "xReact",
+      "tail": "uncomfortable"
+    },
+    {
+      "score": 0.38290905952453613,
+      "head": "PersonX's right arm hurts",
+      "relation": "xReact",
+      "tail": "pain"
+    },
+    {
+      "score": 0.38183486461639404,
+      "head": "PersonX kneels",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.38183486461639404,
+      "head": "PersonX kneels",
+      "relation": "xNeed",
+      "tail": "to be willing to kneel"
+    }
+  ],
+  "Oh no, are you okay?": [],
+  "Yeah, I slipped and fell when I was walking outside": [
+    {
+      "score": 0.487929105758667,
+      "head": "PersonX slips and falls",
+      "relation": "xWant",
+      "tail": "to be careful"
+    },
+    {
+      "score": 0.45391976833343506,
+      "head": "PersonX falls on a slippery floor",
+      "relation": "xEffect",
+      "tail": "hurts his knee"
+    },
+    {
+      "score": 0.4417576789855957,
+      "head": "PersonX fell on the sidewalk",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.44175755977630615,
+      "head": "PersonX fell on the sidewalk",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.44175755977630615,
+      "head": "PersonX fell on the sidewalk",
+      "relation": "xWant",
+      "tail": "to go to the hospital"
+    },
+    {
+      "score": 0.43709081411361694,
+      "head": "PersonX gets hurt by falling off a tree",
+      "relation": "xEffect",
+      "tail": "is taken to the hospital"
+    },
+    {
+      "score": 0.43709081411361694,
+      "head": "PersonX gets hurt by falling off a tree",
+      "relation": "xAttr",
+      "tail": "clumsy"
+    },
+    {
+      "score": 0.4064940810203552,
+      "head": "PersonX fell from a great height",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.3951534032821655,
+      "head": "PersonX falls and gets hurt",
+      "relation": "xWant",
+      "tail": "to be careful"
+    },
+    {
+      "score": 0.3951534032821655,
+      "head": "PersonX falls and gets hurt",
+      "relation": "xEffect",
+      "tail": "is taken to the hospital"
+    },
+    {
+      "score": 0.38769954442977905,
+      "head": "PersonX almost fell in the water",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.38684260845184326,
+      "head": "PersonX falls down and skin his knee",
+      "relation": "xAttr",
+      "tail": "clumsy"
+    },
+    {
+      "score": 0.3840456008911133,
+      "head": "PersonX falls in a faint",
+      "relation": "xReact",
+      "tail": "weak"
+    },
+    {
+      "score": 0.3840456008911133,
+      "head": "PersonX falls in a faint",
+      "relation": "xWant",
+      "tail": "to be healthy"
+    },
+    {
+      "score": 0.38252049684524536,
+      "head": "PersonX falls in a puddle",
+      "relation": "xWant",
+      "tail": "to be careful"
+    },
+    {
+      "score": 0.3801562190055847,
+      "head": "PersonX recovers from his fall",
+      "relation": "xIntent",
+      "tail": "to live"
+    },
+    {
+      "score": 0.3794456124305725,
+      "head": "PersonX slips and falls down the stair",
+      "relation": "xWant",
+      "tail": "to be careful"
+    },
+    {
+      "score": 0.3794456124305725,
+      "head": "PersonX slips and falls down the stair",
+      "relation": "xWant",
+      "tail": "to stay away from stairs"
+    },
+    {
+      "score": 0.3696194887161255,
+      "head": "PersonX has fallen and can't get up",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3670997619628906,
+      "head": "PersonX experiences a fall",
+      "relation": "xReact",
+      "tail": "afraid"
+    }
+  ]
+}

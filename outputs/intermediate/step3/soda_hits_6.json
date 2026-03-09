@@ -1,0 +1,260 @@
+{
+  "My car has been making strange noises all week.": [
+    {
+      "score": 0.4355565309524536,
+      "head": "PersonX makes noise at night",
+      "relation": "xIntent",
+      "tail": "to be heard"
+    },
+    {
+      "score": 0.4355565309524536,
+      "head": "PersonX makes noise at night",
+      "relation": "xEffect",
+      "tail": "is woken up by the noise"
+    },
+    {
+      "score": 0.4329410791397095,
+      "head": "PersonX is the cause of the noise",
+      "relation": "xAttr",
+      "tail": "annoying"
+    },
+    {
+      "score": 0.4312654733657837,
+      "head": "PersonX makes a strange noise",
+      "relation": "xAttr",
+      "tail": "crazy"
+    },
+    {
+      "score": 0.4236868619918823,
+      "head": "PersonX complains about a mysterious noise",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4173896312713623,
+      "head": "PersonX hears noises at night",
+      "relation": "xWant",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.4166092872619629,
+      "head": "PersonX experiences a strange noise",
+      "relation": "xWant",
+      "tail": "to see what is making the noise"
+    },
+    {
+      "score": 0.41213470697402954,
+      "head": "PersonX makes a nasty noise",
+      "relation": "xAttr",
+      "tail": "rude"
+    },
+    {
+      "score": 0.40934717655181885,
+      "head": "PersonX listens to a strange noise",
+      "relation": "xAttr",
+      "tail": "curious"
+    },
+    {
+      "score": 0.40651261806488037,
+      "head": "PersonX starts making noises",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.40651261806488037,
+      "head": "PersonX starts making noises",
+      "relation": "xAttr",
+      "tail": "active"
+    },
+    {
+      "score": 0.40504324436187744,
+      "head": "PersonX hears noises in the house",
+      "relation": "xIntent",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.4032409191131592,
+      "head": "PersonX asks about a strange sound",
+      "relation": "xReact",
+      "tail": "confused"
+    },
+    {
+      "score": 0.4010627269744873,
+      "head": "PersonX makes a terrible noise",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.3955589532852173,
+      "head": "PersonX makes noise with music",
+      "relation": "xNeed",
+      "tail": "to be playing music"
+    },
+    {
+      "score": 0.3950955867767334,
+      "head": "PersonX hears a strange sound",
+      "relation": "xIntent",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.3937641382217407,
+      "head": "PersonX hears sounds coming from somewhere",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.3899819254875183,
+      "head": "PersonX is noisy",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.38799434900283813,
+      "head": "PersonX is startled by a sudden noise",
+      "relation": "xEffect",
+      "tail": "falls over"
+    },
+    {
+      "score": 0.38799434900283813,
+      "head": "PersonX is startled by a sudden noise",
+      "relation": "xEffect",
+      "tail": "jumps out of his chair"
+    }
+  ],
+  "Did you get it checked?": [
+    {
+      "score": 0.368960976600647,
+      "head": "PersonX went to the doctor",
+      "relation": "xEffect",
+      "tail": "got a flu shot"
+    },
+    {
+      "score": 0.3603704571723938,
+      "head": "PersonX and PersonY go to the doctor",
+      "relation": "xEffect",
+      "tail": "and PersonY get sick"
+    }
+  ],
+  "Addison checked the car.": [
+    {
+      "score": 0.5538885593414307,
+      "head": "PersonX looks after his car",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5392895936965942,
+      "head": "PersonX notices the car",
+      "relation": "xEffect",
+      "tail": "is impressed by the car"
+    },
+    {
+      "score": 0.536932647228241,
+      "head": "PersonX tests his new car",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.5296292304992676,
+      "head": "PersonX finds out about the car",
+      "relation": "xWant",
+      "tail": "to take the car"
+    },
+    {
+      "score": 0.5296292304992676,
+      "head": "PersonX finds out about the car",
+      "relation": "xEffect",
+      "tail": "is angry"
+    },
+    {
+      "score": 0.5232638120651245,
+      "head": "PersonX looks at a new car",
+      "relation": "xAttr",
+      "tail": "curious"
+    },
+    {
+      "score": 0.5166743397712708,
+      "head": "PersonX notices a car problem",
+      "relation": "xEffect",
+      "tail": "fixes the car"
+    },
+    {
+      "score": 0.5166743397712708,
+      "head": "PersonX notices a car problem",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.5135506391525269,
+      "head": "PersonX took the car",
+      "relation": "xEffect",
+      "tail": "was driving the car"
+    },
+    {
+      "score": 0.5135506391525269,
+      "head": "PersonX took the car",
+      "relation": "xWant",
+      "tail": "to drive"
+    },
+    {
+      "score": 0.511037290096283,
+      "head": "PersonX shows off his car",
+      "relation": "xWant",
+      "tail": "to drive his car"
+    },
+    {
+      "score": 0.5102964639663696,
+      "head": "PersonX searches the car for clues",
+      "relation": "xIntent",
+      "tail": "to find the culprit"
+    },
+    {
+      "score": 0.5097557306289673,
+      "head": "PersonX discovers his car is gone",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.5097557306289673,
+      "head": "PersonX discovers his car is gone",
+      "relation": "xWant",
+      "tail": "to get a new car"
+    },
+    {
+      "score": 0.5077787637710571,
+      "head": "PersonX sees the car",
+      "relation": "xEffect",
+      "tail": "is impressed by the car"
+    },
+    {
+      "score": 0.5077787637710571,
+      "head": "PersonX sees the car",
+      "relation": "xNeed",
+      "tail": "to be looking for a car"
+    },
+    {
+      "score": 0.5048913955688477,
+      "head": "PersonX looks at the car with disgust",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.5048913955688477,
+      "head": "PersonX looks at the car with disgust",
+      "relation": "xEffect",
+      "tail": "doesn’t buy the car"
+    },
+    {
+      "score": 0.49716418981552124,
+      "head": "PersonX lost his car",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.49710696935653687,
+      "head": "PersonX searches the car",
+      "relation": "xNeed",
+      "tail": "to be curious"
+    }
+  ]
+}

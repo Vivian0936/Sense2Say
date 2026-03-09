@@ -1,0 +1,86 @@
+{
+  "dialogue_id": "Taylor left their toys in Austin's room.  They could not get them back because the door was locked.",
+  "zero_hop_nodes": [
+    "austin",
+    "door",
+    "toy",
+    "room"
+  ],
+  "nodes": [
+    "house",
+    "toy",
+    "austin",
+    "entrance",
+    "class",
+    "texas",
+    "opening",
+    "plaything",
+    "space",
+    "doll",
+    "door",
+    "room",
+    "yo_yo"
+  ],
+  "edges": [
+    {
+      "source": "house",
+      "target": "room",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "toy",
+      "target": "yo_yo",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "toy",
+      "target": "doll",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "toy",
+      "target": "plaything",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "austin",
+      "target": "texas",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "entrance",
+      "target": "door",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "class",
+      "target": "room",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "opening",
+      "target": "door",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "plaything",
+      "target": "doll",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "space",
+      "target": "room",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "doll",
+      "target": "toy",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "door",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "dialogue_id": "Taylor solved the nation's debt problem with a genius accounting move that was not seen before.",
+  "original_nodes": [
+    "glad",
+    "able",
+    "nation",
+    "debt",
+    "genius",
+    "accounting"
+  ],
+  "refined_nodes": [
+    "happiness",
+    "capability",
+    "nation",
+    "debt",
+    "genius",
+    "accounting_field"
+  ],
+  "mapping": {
+    "glad": "happiness",
+    "able": "capability",
+    "nation": "nation",
+    "debt": "debt",
+    "genius": "genius",
+    "accounting": "accounting_field"
+  },
+  "edges": [
+    {
+      "source": "accounting_field",
+      "target": "general_ledger",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "debt",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "debt",
+      "target": "owe",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "debt",
+      "target": "owing",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "united",
+      "target": "nation",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "united",
+      "target": "country",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "owe",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "smoke_joint",
+      "target": "genius",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "nation",
+      "target": "country",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

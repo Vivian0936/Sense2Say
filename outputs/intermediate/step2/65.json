@@ -1,0 +1,71 @@
+{
+  "dialogue_id": "Jan wanted to eat eggs as part of his breakfast so he made an egg bread toast.",
+  "original_nodes": [
+    "egg",
+    "breakfast",
+    "bread",
+    "soft",
+    "crispy"
+  ],
+  "refined_nodes": [
+    "egg",
+    "breakfast",
+    "bread",
+    "soft_texture",
+    "crispy_texture"
+  ],
+  "mapping": {
+    "egg": "egg",
+    "breakfast": "breakfast",
+    "bread": "bread",
+    "soft": "soft_texture",
+    "crispy": "crispy_texture"
+  },
+  "edges": [
+    {
+      "source": "bread",
+      "target": "food",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bread",
+      "target": "breadbox",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bread",
+      "target": "loaf",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "chicken",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meal",
+      "target": "breakfast",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "breadbox",
+      "target": "loaf",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "egg",
+      "target": "oval",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breakfast",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breakfast",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

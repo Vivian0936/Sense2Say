@@ -1,0 +1,99 @@
+{
+  "dialogue_id": "After forgetting to set an alarm, Lee was late to work.",
+  "original_nodes": [
+    "god",
+    "late",
+    "office",
+    "night",
+    "movie",
+    "alarm"
+  ],
+  "refined_nodes": [
+    "god",
+    "late_time",
+    "office",
+    "night",
+    "movie",
+    "alarm_clock"
+  ],
+  "mapping": {
+    "god": "god",
+    "late": "late_time",
+    "office": "office",
+    "night": "night",
+    "movie": "movie",
+    "alarm": "alarm_clock"
+  },
+  "edges": [
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "heaven",
+      "target": "god",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "film",
+      "target": "movie",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "theater",
+      "target": "movie",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "office",
+      "target": "computers",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "office",
+      "target": "chair",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "office",
+      "target": "pen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "concept",
+      "target": "god",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "movie",
+      "target": "actor",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "religion",
+      "target": "god",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "alarm_clock",
+      "target": "bell",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

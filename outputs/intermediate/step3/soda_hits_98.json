@@ -1,0 +1,82 @@
+{
+  "I cannot believe Ash's got away with it, his parents were so angry with him!": [
+    {
+      "score": 0.3927350640296936,
+      "head": "PersonX's father gets angry",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38953226804733276,
+      "head": "PersonX's father is angry",
+      "relation": "xWant",
+      "tail": "to make his father happy"
+    },
+    {
+      "score": 0.37876176834106445,
+      "head": "PersonX tells his parents to leave",
+      "relation": "xEffect",
+      "tail": "'s parents leave"
+    },
+    {
+      "score": 0.37633633613586426,
+      "head": "PersonX is angered by his mother's sharpness",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.37633633613586426,
+      "head": "PersonX is angered by his mother's sharpness",
+      "relation": "xWant",
+      "tail": "to be a nicer person"
+    },
+    {
+      "score": 0.373046875,
+      "head": "PersonX’s mother throws him out",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.3625931739807129,
+      "head": "PersonX's father gets angry at PersonX",
+      "relation": "xEffect",
+      "tail": "is punished"
+    },
+    {
+      "score": 0.3618205189704895,
+      "head": "PersonX picks up the ashes",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.3573055863380432,
+      "head": "PersonX's father is disgraced",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.356911301612854,
+      "head": "PersonX's kid gets kicked out of school",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3543281555175781,
+      "head": "PersonX overhears his parents fighting",
+      "relation": "xAttr",
+      "tail": "observant"
+    },
+    {
+      "score": 0.3507024645805359,
+      "head": "PersonX has a fight with his dad",
+      "relation": "xEffect",
+      "tail": "is punished by his dad"
+    },
+    {
+      "score": 0.3507024645805359,
+      "head": "PersonX has a fight with his dad",
+      "relation": "xReact",
+      "tail": "upset"
+    }
+  ]
+}

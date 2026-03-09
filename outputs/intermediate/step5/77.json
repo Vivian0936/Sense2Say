@@ -1,0 +1,14 @@
+{
+  "dialogue_context": "S1: Taylor was sick.  I gave him my leftover medicine from when I was sick.",
+  "central_words": [
+    "Taylor",
+    "illness",
+    "remaining_food",
+    "medication"
+  ],
+  "selected_inference_edges": [
+    "sick ─[/r/Desires]→ to_see_a_doctor",
+    "sick ─[/r/HasReaction]→ unhappy",
+    "sick ─[/r/HasReaction]→ sad"
+  ]
+}

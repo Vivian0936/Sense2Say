@@ -1,0 +1,338 @@
+{
+  "I couldn't hear anything in here this morning.": [
+    {
+      "score": 0.42439836263656616,
+      "head": "PersonX can barely hear",
+      "relation": "xEffect",
+      "tail": "is diagnosed with hearing loss"
+    },
+    {
+      "score": 0.391528844833374,
+      "head": "PersonX hears sounds in the night",
+      "relation": "xEffect",
+      "tail": "gets insomnia"
+    },
+    {
+      "score": 0.391528844833374,
+      "head": "PersonX hears sounds in the night",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.372847318649292,
+      "head": "PersonX hears a terrible sound",
+      "relation": "xWant",
+      "tail": "to hear a better sound"
+    },
+    {
+      "score": 0.3708382844924927,
+      "head": "PersonX slept soundly",
+      "relation": "xEffect",
+      "tail": "is rested"
+    },
+    {
+      "score": 0.37054383754730225,
+      "head": "PersonX listens to no music",
+      "relation": "xIntent",
+      "tail": "to focus on his work"
+    },
+    {
+      "score": 0.3658475875854492,
+      "head": "PersonX turned up the volume",
+      "relation": "xEffect",
+      "tail": "'s music is louder"
+    },
+    {
+      "score": 0.3638770580291748,
+      "head": "PersonX cannot stand to hear PersonY talk",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3638770580291748,
+      "head": "PersonX cannot stand to hear PersonY talk",
+      "relation": "xIntent",
+      "tail": "to stop PersonY from talking"
+    },
+    {
+      "score": 0.3623836040496826,
+      "head": "PersonX hears the sound of thunder",
+      "relation": "xEffect",
+      "tail": "feels frightened"
+    },
+    {
+      "score": 0.36215364933013916,
+      "head": "PersonX hears something on the radio",
+      "relation": "xWant",
+      "tail": "to listen to the radio"
+    },
+    {
+      "score": 0.36176979541778564,
+      "head": "PersonX hears a scary sound",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.359653115272522,
+      "head": "PersonX loses his hearing",
+      "relation": "xWant",
+      "tail": "to be able to hear"
+    },
+    {
+      "score": 0.3568788170814514,
+      "head": "PersonX finally hears a noise",
+      "relation": "xWant",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.3521479368209839,
+      "head": "PersonX hears a strange sound",
+      "relation": "xIntent",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.35094642639160156,
+      "head": "PersonX hears noises at night",
+      "relation": "xWant",
+      "tail": "to investigate"
+    }
+  ],
+  "I know. I asked your brother to turn the music down but he didn't want to.": [
+    {
+      "score": 0.4278833866119385,
+      "head": "PersonX turns his music down",
+      "relation": "xReact",
+      "tail": "peaceful"
+    },
+    {
+      "score": 0.37329328060150146,
+      "head": "PersonX asks PersonY about his brother",
+      "relation": "xReact",
+      "tail": "concerned"
+    },
+    {
+      "score": 0.36926597356796265,
+      "head": "PersonX tells his friend to make a song",
+      "relation": "xEffect",
+      "tail": "is thanked by his friend"
+    },
+    {
+      "score": 0.36484992504119873,
+      "head": "PersonX finds the apartment’s music objectionable",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.36484992504119873,
+      "head": "PersonX finds the apartment’s music objectionable",
+      "relation": "xEffect",
+      "tail": "leaves the apartment"
+    },
+    {
+      "score": 0.36462104320526123,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xNeed",
+      "tail": "to be able to tell his brother that he loves him"
+    },
+    {
+      "score": 0.36462104320526123,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xWant",
+      "tail": "to make his brother happy"
+    },
+    {
+      "score": 0.36462104320526123,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "a good brother"
+    },
+    {
+      "score": 0.36462104320526123,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "honest"
+    },
+    {
+      "score": 0.36462098360061646,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.36462098360061646,
+      "head": "PersonX tells his brother that he loves him",
+      "relation": "xNeed",
+      "tail": "to be in a good mood"
+    },
+    {
+      "score": 0.35929930210113525,
+      "head": "PersonX wishes he had a brother",
+      "relation": "xNeed",
+      "tail": "to think about having a brother"
+    },
+    {
+      "score": 0.3591764569282532,
+      "head": "PersonX won't stop the music",
+      "relation": "xIntent",
+      "tail": "to play his music"
+    },
+    {
+      "score": 0.3536057472229004,
+      "head": "PersonX listens to music on his radio",
+      "relation": "xIntent",
+      "tail": "to be distracted"
+    },
+    {
+      "score": 0.3528905510902405,
+      "head": "PersonX criticizes a brother",
+      "relation": "xAttr",
+      "tail": "negative"
+    },
+    {
+      "score": 0.35212939977645874,
+      "head": "PersonX talks with his brother",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.35212939977645874,
+      "head": "PersonX talks with his brother",
+      "relation": "xIntent",
+      "tail": "to keep his brother close"
+    },
+    {
+      "score": 0.35180097818374634,
+      "head": "PersonX asks for music",
+      "relation": "xWant",
+      "tail": "to hear the music"
+    },
+    {
+      "score": 0.35180091857910156,
+      "head": "PersonX asks for music",
+      "relation": "xWant",
+      "tail": "to dance"
+    }
+  ],
+  "I know, when he does that you can only try talking louder.": [
+    {
+      "score": 0.4313415288925171,
+      "head": "PersonX talks more loudly",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.4313415288925171,
+      "head": "PersonX talks more loudly",
+      "relation": "xIntent",
+      "tail": "to be heard"
+    },
+    {
+      "score": 0.42466408014297485,
+      "head": "PersonX thinks he hears a noise",
+      "relation": "xIntent",
+      "tail": "to investigate"
+    },
+    {
+      "score": 0.4041593074798584,
+      "head": "PersonX talks with a loud voice",
+      "relation": "xNeed",
+      "tail": "to be angry"
+    },
+    {
+      "score": 0.4014686346054077,
+      "head": "PersonX speaks loudly on the phone",
+      "relation": "xEffect",
+      "tail": "gets a ticket"
+    },
+    {
+      "score": 0.40146851539611816,
+      "head": "PersonX speaks loudly on the phone",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.39735251665115356,
+      "head": "PersonX speaks too loudly",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.39465999603271484,
+      "head": "PersonX speaks loudly to PersonY",
+      "relation": "xEffect",
+      "tail": "is asked to speak more quietly"
+    },
+    {
+      "score": 0.39465999603271484,
+      "head": "PersonX speaks loudly to PersonY",
+      "relation": "xAttr",
+      "tail": "arrogant"
+    },
+    {
+      "score": 0.3946358561515808,
+      "head": "PersonX speaks loudly",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.392458438873291,
+      "head": "PersonX says that PersonY talks too much",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.3920590877532959,
+      "head": "PersonX speaks too loud",
+      "relation": "xAttr",
+      "tail": "boisterous"
+    },
+    {
+      "score": 0.38686925172805786,
+      "head": "PersonX talks with his mouth full",
+      "relation": "xEffect",
+      "tail": "says something stupid"
+    },
+    {
+      "score": 0.37660515308380127,
+      "head": "PersonX is speaking loudly",
+      "relation": "xAttr",
+      "tail": "opinionated"
+    },
+    {
+      "score": 0.37660515308380127,
+      "head": "PersonX is speaking loudly",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.37438684701919556,
+      "head": "PersonX tells PersonY not to talk too much",
+      "relation": "xAttr",
+      "tail": "controlling"
+    },
+    {
+      "score": 0.3714413642883301,
+      "head": "PersonX speaks loudly in class",
+      "relation": "xAttr",
+      "tail": "arrogant"
+    },
+    {
+      "score": 0.3691885471343994,
+      "head": "PersonX plays his music loudly",
+      "relation": "xNeed",
+      "tail": "to have a music preference"
+    },
+    {
+      "score": 0.3691885471343994,
+      "head": "PersonX plays his music loudly",
+      "relation": "xAttr",
+      "tail": "bold"
+    },
+    {
+      "score": 0.3631840944290161,
+      "head": "PersonX becomes even louder",
+      "relation": "xNeed",
+      "tail": "to be loud"
+    }
+  ]
+}

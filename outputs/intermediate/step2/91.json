@@ -1,0 +1,84 @@
+{
+  "dialogue_id": "After a long night of drinking and feeling exhausted, Ash got home.",
+  "original_nodes": [
+    "bed",
+    "asap",
+    "terrible",
+    "night",
+    "eye",
+    "open"
+  ],
+  "refined_nodes": [
+    "bed",
+    "immediate",
+    "terrible_night",
+    "night",
+    "eye",
+    "open_eye"
+  ],
+  "mapping": {
+    "bed": "bed",
+    "asap": "immediate",
+    "terrible": "terrible_night",
+    "night": "night",
+    "eye": "eye",
+    "open": "open_eye"
+  },
+  "edges": [
+    {
+      "source": "furniture",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "sleeping",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bed",
+      "target": "sleeping",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "organ",
+      "target": "eye",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "seeing",
+      "target": "eye",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "eye",
+      "target": "face",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

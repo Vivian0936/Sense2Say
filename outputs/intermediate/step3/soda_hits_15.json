@@ -1,0 +1,368 @@
+{
+  "Do you want a Mimosa with breakfast?": [
+    {
+      "score": 0.46146541833877563,
+      "head": "PersonX enjoys a good breakfast",
+      "relation": "xWant",
+      "tail": "to eat a lot of food"
+    },
+    {
+      "score": 0.46146541833877563,
+      "head": "PersonX enjoys a good breakfast",
+      "relation": "xReact",
+      "tail": "full"
+    },
+    {
+      "score": 0.45390188694000244,
+      "head": "PersonX wonders what PersonY eats for breakfast",
+      "relation": "xReact",
+      "tail": "interested"
+    },
+    {
+      "score": 0.44117093086242676,
+      "head": "PersonX has a very healthy breakfast",
+      "relation": "xEffect",
+      "tail": "is very energetic"
+    },
+    {
+      "score": 0.438035786151886,
+      "head": "PersonX has already had breakfast",
+      "relation": "xIntent",
+      "tail": "to eat a healthy breakfast"
+    },
+    {
+      "score": 0.429926335811615,
+      "head": "PersonX eats eggs for breakfast",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.42961400747299194,
+      "head": "PersonX has breakfast at a diner",
+      "relation": "xEffect",
+      "tail": "eats a lot"
+    },
+    {
+      "score": 0.4240322709083557,
+      "head": "PersonX eats good breakfast",
+      "relation": "xEffect",
+      "tail": "feels good"
+    },
+    {
+      "score": 0.41638612747192383,
+      "head": "PersonX and PersonY have breakfast",
+      "relation": "xIntent",
+      "tail": "to have breakfast with PersonY"
+    },
+    {
+      "score": 0.4163860082626343,
+      "head": "PersonX and PersonY have breakfast",
+      "relation": "xIntent",
+      "tail": "to be with PersonY"
+    },
+    {
+      "score": 0.4163860082626343,
+      "head": "PersonX and PersonY have breakfast",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.41558611392974854,
+      "head": "PersonX has PersonY for breakfast",
+      "relation": "xIntent",
+      "tail": "to be able to see PersonY"
+    },
+    {
+      "score": 0.41558611392974854,
+      "head": "PersonX has PersonY for breakfast",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.41324740648269653,
+      "head": "PersonX has breakfast with PersonY",
+      "relation": "xIntent",
+      "tail": "to be social"
+    },
+    {
+      "score": 0.4093778729438782,
+      "head": "PersonX is getting ready to have breakfast",
+      "relation": "xIntent",
+      "tail": "to have breakfast"
+    },
+    {
+      "score": 0.4093778729438782,
+      "head": "PersonX is getting ready to have breakfast",
+      "relation": "xAttr",
+      "tail": "organized"
+    },
+    {
+      "score": 0.40582430362701416,
+      "head": "PersonX eats the breakfast",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4033561944961548,
+      "head": "PersonX had breakfast",
+      "relation": "xIntent",
+      "tail": "to have a good breakfast"
+    },
+    {
+      "score": 0.4015665054321289,
+      "head": "PersonX cooks PersonY breakfast",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.4015665054321289,
+      "head": "PersonX cooks PersonY breakfast",
+      "relation": "xAttr",
+      "tail": "hospitable"
+    }
+  ],
+  "No way, I feel sick from drinking so much last night.": [
+    {
+      "score": 0.47798430919647217,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xIntent",
+      "tail": "to stop drinking"
+    },
+    {
+      "score": 0.47798430919647217,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xEffect",
+      "tail": "feels guilty"
+    },
+    {
+      "score": 0.47798430919647217,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xWant",
+      "tail": "to stop drinking"
+    },
+    {
+      "score": 0.47798430919647217,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xEffect",
+      "tail": "feels better when not drinking"
+    },
+    {
+      "score": 0.4779842495918274,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.467773973941803,
+      "head": "PersonX has too much to drink in the morning",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4581677317619324,
+      "head": "PersonX has been drinking all day",
+      "relation": "xWant",
+      "tail": "to drink more"
+    },
+    {
+      "score": 0.4435316324234009,
+      "head": "PersonX has been drinking too much",
+      "relation": "xReact",
+      "tail": "in trouble"
+    },
+    {
+      "score": 0.4435316324234009,
+      "head": "PersonX has been drinking too much",
+      "relation": "xWant",
+      "tail": "to drink less"
+    },
+    {
+      "score": 0.4435316324234009,
+      "head": "PersonX has been drinking too much",
+      "relation": "xEffect",
+      "tail": "is drunk"
+    },
+    {
+      "score": 0.4404853582382202,
+      "head": "PersonX has a very bad hangover",
+      "relation": "xEffect",
+      "tail": "feels sick"
+    },
+    {
+      "score": 0.4404853582382202,
+      "head": "PersonX has a very bad hangover",
+      "relation": "xReact",
+      "tail": "groggy"
+    },
+    {
+      "score": 0.4314042329788208,
+      "head": "PersonX helps PersonY get over a hangover",
+      "relation": "xAttr",
+      "tail": "sympathetic"
+    },
+    {
+      "score": 0.4306061863899231,
+      "head": "PersonX stops drinking so much",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.4285542368888855,
+      "head": "PersonX drinks after midnight",
+      "relation": "xIntent",
+      "tail": "to be able to have fun"
+    },
+    {
+      "score": 0.42359721660614014,
+      "head": "PersonX was hurt from drinking",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.4221380949020386,
+      "head": "PersonX had too much to drink",
+      "relation": "xEffect",
+      "tail": "gets drunk"
+    },
+    {
+      "score": 0.4175300598144531,
+      "head": "PersonX suffers from a hangover",
+      "relation": "xReact",
+      "tail": "sick"
+    },
+    {
+      "score": 0.41076427698135376,
+      "head": "PersonX starts binge drinking",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.40948450565338135,
+      "head": "PersonX drinks nothing in the morning",
+      "relation": "xIntent",
+      "tail": "to start the day fresh"
+    }
+  ],
+  "Sometimes, a little alcohol can actually cure a hangover!": [
+    {
+      "score": 0.6937775015830994,
+      "head": "PersonX helps PersonY get over a hangover",
+      "relation": "xAttr",
+      "tail": "sympathetic"
+    },
+    {
+      "score": 0.6296037435531616,
+      "head": "PersonX has a very bad hangover",
+      "relation": "xEffect",
+      "tail": "feels sick"
+    },
+    {
+      "score": 0.6296036243438721,
+      "head": "PersonX has a very bad hangover",
+      "relation": "xReact",
+      "tail": "groggy"
+    },
+    {
+      "score": 0.6065992712974548,
+      "head": "PersonX suffers from a hangover",
+      "relation": "xReact",
+      "tail": "sick"
+    },
+    {
+      "score": 0.5698152780532837,
+      "head": "PersonX gets a hangover",
+      "relation": "xEffect",
+      "tail": "has a headache"
+    },
+    {
+      "score": 0.5314524173736572,
+      "head": "PersonX and PersonY drink a lot of alcohol",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.4915400743484497,
+      "head": "PersonX suggests a drink after work",
+      "relation": "xAttr",
+      "tail": "a good friend"
+    },
+    {
+      "score": 0.479648232460022,
+      "head": "PersonX must stop drinking alcohol",
+      "relation": "xIntent",
+      "tail": "to live a healthy life"
+    },
+    {
+      "score": 0.4712010622024536,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xEffect",
+      "tail": "feels better when not drinking"
+    },
+    {
+      "score": 0.4712010622024536,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xIntent",
+      "tail": "to stop drinking"
+    },
+    {
+      "score": 0.4712010622024536,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xReact",
+      "tail": "ashamed"
+    },
+    {
+      "score": 0.4712010622024536,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xWant",
+      "tail": "to stop drinking"
+    },
+    {
+      "score": 0.4712010622024536,
+      "head": "PersonX feels bad when drinking",
+      "relation": "xEffect",
+      "tail": "feels guilty"
+    },
+    {
+      "score": 0.46863746643066406,
+      "head": "PersonX has taken to alcohol",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.46863746643066406,
+      "head": "PersonX has taken to alcohol",
+      "relation": "xIntent",
+      "tail": "to forget his problems"
+    },
+    {
+      "score": 0.46861135959625244,
+      "head": "PersonX has a drink in the evening",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4673452377319336,
+      "head": "PersonX \"drinks to get drunk\"",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.46628570556640625,
+      "head": "PersonX has too much to drink in the morning",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4559842348098755,
+      "head": "PersonX stops drinking heavily",
+      "relation": "xIntent",
+      "tail": "to stop drinking"
+    },
+    {
+      "score": 0.4559842348098755,
+      "head": "PersonX stops drinking heavily",
+      "relation": "xIntent",
+      "tail": "to stay sober"
+    }
+  ]
+}

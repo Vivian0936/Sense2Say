@@ -1,0 +1,161 @@
+{
+  "Taylore has really beenstrictt on me when it comes to my studies.": [
+    {
+      "score": 0.3606296181678772,
+      "head": "PersonX thinks about her dissertation",
+      "relation": "xEffect",
+      "tail": "writes her dissertation"
+    },
+    {
+      "score": 0.35431551933288574,
+      "head": "PersonX thinks of studying",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    }
+  ],
+  "I think he just wants to see you do well.": [],
+  "I understand. But sometimes it gets a little tiring.": [
+    {
+      "score": 0.43579161167144775,
+      "head": "PersonX thinks it is tiring",
+      "relation": "xEffect",
+      "tail": "gets tired"
+    },
+    {
+      "score": 0.3753443956375122,
+      "head": "PersonX understands the feeling of letting it all out",
+      "relation": "xNeed",
+      "tail": "to talk to someone"
+    }
+  ],
+  "How has your grades been?": [
+    {
+      "score": 0.4867560863494873,
+      "head": "PersonX is sad about their grades",
+      "relation": "xEffect",
+      "tail": "is worried about their grades"
+    },
+    {
+      "score": 0.4867560863494873,
+      "head": "PersonX is sad about their grades",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4668463468551636,
+      "head": "PersonX's grades are great",
+      "relation": "xWant",
+      "tail": "to study harder"
+    },
+    {
+      "score": 0.4615798592567444,
+      "head": "PersonX's grades go up",
+      "relation": "xWant",
+      "tail": "to get better grades"
+    },
+    {
+      "score": 0.4615798592567444,
+      "head": "PersonX's grades go up",
+      "relation": "xAttr",
+      "tail": "smart"
+    },
+    {
+      "score": 0.4354947805404663,
+      "head": "PersonX's grades are down",
+      "relation": "xAttr",
+      "tail": "lazy"
+    },
+    {
+      "score": 0.42259806394577026,
+      "head": "PersonX's grades soar",
+      "relation": "xEffect",
+      "tail": "gets into college"
+    },
+    {
+      "score": 0.41440534591674805,
+      "head": "PersonX does not get good grades",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.414340078830719,
+      "head": "PersonX gets really bad grades",
+      "relation": "xAttr",
+      "tail": "a poor student"
+    },
+    {
+      "score": 0.414340078830719,
+      "head": "PersonX gets really bad grades",
+      "relation": "xAttr",
+      "tail": "a bad student"
+    },
+    {
+      "score": 0.41086047887802124,
+      "head": "PersonX gets his final grades",
+      "relation": "xEffect",
+      "tail": "has a high GPA"
+    },
+    {
+      "score": 0.4093504548072815,
+      "head": "PersonX has terrible grades",
+      "relation": "xAttr",
+      "tail": "a failure"
+    },
+    {
+      "score": 0.40646302700042725,
+      "head": "PersonX wishes to get better grades",
+      "relation": "xWant",
+      "tail": "to study harder"
+    },
+    {
+      "score": 0.39990413188934326,
+      "head": "PersonX is proud of his grades",
+      "relation": "xIntent",
+      "tail": "to be smart"
+    },
+    {
+      "score": 0.39424532651901245,
+      "head": "PersonX has good grades",
+      "relation": "xNeed",
+      "tail": "to get good grades"
+    },
+    {
+      "score": 0.3935401439666748,
+      "head": "PersonX gets good grades",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3935401439666748,
+      "head": "PersonX gets good grades",
+      "relation": "xIntent",
+      "tail": "to be a good student"
+    },
+    {
+      "score": 0.3918250799179077,
+      "head": "PersonX gets bad grades",
+      "relation": "xAttr",
+      "tail": "stupid"
+    },
+    {
+      "score": 0.39124196767807007,
+      "head": "PersonX had a good grade",
+      "relation": "xIntent",
+      "tail": "to be successful"
+    },
+    {
+      "score": 0.3881641626358032,
+      "head": "PersonX has excellent grades",
+      "relation": "xIntent",
+      "tail": "to be smart"
+    }
+  ],
+  "My efficiency at school has increased.": [
+    {
+      "score": 0.36934077739715576,
+      "head": "PersonX gets tired of school",
+      "relation": "xEffect",
+      "tail": "stops going to school"
+    }
+  ]
+}

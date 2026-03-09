@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I didn't really think love at first sight happened.\nS2: Now your telling me it did?\nS1: Yes, I knew the moment I saw here that I loved her.",
+  "central_words": [
+    "love",
+    "visual_perception",
+    "moment"
+  ],
+  "selected_inference_edges": [
+    "snow ─[/r/Desires]→ to_play_in_the_snow",
+    "snow ─[/r/HasReaction]→ cold",
+    "snow ─[/r/HasReaction]→ fun"
+  ]
+}

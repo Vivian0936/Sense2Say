@@ -1,0 +1,86 @@
+{
+  "dialogue_id": "Even though we were all still hungover, Lee got us to drink.",
+  "zero_hop_nodes": [
+    "mimosa",
+    "breakfast",
+    "sick",
+    "night",
+    "alcohol",
+    "hangover"
+  ],
+  "nodes": [
+    "sleep",
+    "dream",
+    "meal",
+    "hangover",
+    "night",
+    "morning_after/n",
+    "wine",
+    "egg",
+    "breakfast",
+    "morning",
+    "bar",
+    "alcohol",
+    "mimosa",
+    "sick",
+    "cloud_judgement",
+    "evening"
+  ],
+  "edges": [
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meal",
+      "target": "breakfast",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "hangover",
+      "target": "morning_after/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breakfast",
+      "target": "egg",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "breakfast",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "alcohol",
+      "target": "cloud_judgement",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "alcohol",
+      "target": "wine",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "alcohol",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

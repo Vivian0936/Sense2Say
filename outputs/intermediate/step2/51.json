@@ -1,0 +1,65 @@
+{
+  "dialogue_id": "After studying hard for many weeks, Quinn aced the test.",
+  "original_nodes": [
+    "grade",
+    "exam",
+    "week"
+  ],
+  "refined_nodes": [
+    "grade",
+    "exam",
+    "week"
+  ],
+  "mapping": {
+    "grade": "grade",
+    "exam": "exam",
+    "week": "week"
+  },
+  "edges": [
+    {
+      "source": "days",
+      "target": "week",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "seven",
+      "target": "week",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "midterm",
+      "target": "exam",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "seven_days",
+      "target": "week",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "a/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "fail",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "test",
+      "target": "exam",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "exam",
+      "target": "bar",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

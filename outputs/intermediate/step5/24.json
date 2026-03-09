@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I decided to show off my cooking skills today. I love to cook!\nS2: Oh really? What did you make to show off your cooking skills?\nS1: I made fish. It was really good!",
+  "central_words": [
+    "cooking_skill",
+    "cooking_skill",
+    "fish"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/Desires]→ to_be_fixed",
+    "car ─[/r/Desires]→ to_get_a_new_car"
+  ]
+}

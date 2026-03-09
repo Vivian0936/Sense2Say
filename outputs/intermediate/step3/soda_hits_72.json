@@ -1,0 +1,247 @@
+{
+  "I think we have come far already. Let's get back to the base.": [],
+  "No way. We are close to the top of the mountain.": [
+    {
+      "score": 0.4616923928260803,
+      "head": "PersonX is at the top of a mountain",
+      "relation": "xIntent",
+      "tail": "to feel free"
+    },
+    {
+      "score": 0.4616923928260803,
+      "head": "PersonX is at the top of a mountain",
+      "relation": "xNeed",
+      "tail": "to be in a place where he could see the mountain"
+    },
+    {
+      "score": 0.4515511393547058,
+      "head": "PersonX is on the top of a mountain",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.44679874181747437,
+      "head": "PersonX looks to the top of the mountain",
+      "relation": "xEffect",
+      "tail": "gets a good view"
+    },
+    {
+      "score": 0.44679874181747437,
+      "head": "PersonX looks to the top of the mountain",
+      "relation": "xIntent",
+      "tail": "to see the view"
+    },
+    {
+      "score": 0.4467986822128296,
+      "head": "PersonX looks to the top of the mountain",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.4274140000343323,
+      "head": "PersonX yearns for the mountains",
+      "relation": "xEffect",
+      "tail": "moves to Colorado"
+    },
+    {
+      "score": 0.42147260904312134,
+      "head": "PersonX has been to the mountain",
+      "relation": "xEffect",
+      "tail": "has a great time"
+    },
+    {
+      "score": 0.42147254943847656,
+      "head": "PersonX has been to the mountain",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.42013418674468994,
+      "head": "PersonX looks at the mountains",
+      "relation": "xIntent",
+      "tail": "to be in nature"
+    },
+    {
+      "score": 0.4192526936531067,
+      "head": "PersonX crosses a mountain range",
+      "relation": "xEffect",
+      "tail": "gets to the other side"
+    },
+    {
+      "score": 0.41587334871292114,
+      "head": "PersonX shouts from the top of the mountain",
+      "relation": "xIntent",
+      "tail": "to be heard"
+    },
+    {
+      "score": 0.40650779008865356,
+      "head": "PersonX looks up at the mountains",
+      "relation": "xIntent",
+      "tail": "to see the mountains"
+    },
+    {
+      "score": 0.40544676780700684,
+      "head": "PersonX visits the mountains",
+      "relation": "xNeed",
+      "tail": "to have a mountain trip planned"
+    },
+    {
+      "score": 0.40544676780700684,
+      "head": "PersonX visits the mountains",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.40534740686416626,
+      "head": "PersonX visits a mountain",
+      "relation": "xIntent",
+      "tail": "to get away from the city"
+    },
+    {
+      "score": 0.4045844078063965,
+      "head": "PersonX and PersonY go to the mountains",
+      "relation": "xIntent",
+      "tail": "to go to the mountains"
+    },
+    {
+      "score": 0.4045844078063965,
+      "head": "PersonX and PersonY go to the mountains",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4032723903656006,
+      "head": "PersonX climbs to the top of a mountain",
+      "relation": "xIntent",
+      "tail": "to achieve a goal"
+    },
+    {
+      "score": 0.4018251895904541,
+      "head": "PersonX gets to the mountain top",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ],
+  "You know that I am scared of heights.": [
+    {
+      "score": 0.6581900715827942,
+      "head": "PersonX is scared of heights",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.6112329363822937,
+      "head": "PersonX fears heights",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.48466283082962036,
+      "head": "PersonX avoids heights",
+      "relation": "xIntent",
+      "tail": "to avoid injury"
+    },
+    {
+      "score": 0.4104735851287842,
+      "head": "PersonX reaches new heights",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4104735851287842,
+      "head": "PersonX reaches new heights",
+      "relation": "xReact",
+      "tail": "accomplished"
+    },
+    {
+      "score": 0.40908557176589966,
+      "head": "PersonX fell from a great height",
+      "relation": "xReact",
+      "tail": "afraid"
+    },
+    {
+      "score": 0.4043564796447754,
+      "head": "PersonX faces great fear",
+      "relation": "xWant",
+      "tail": "to avoid the situation"
+    },
+    {
+      "score": 0.4023045301437378,
+      "head": "PersonX's fear is assuaged",
+      "relation": "xNeed",
+      "tail": "to talk to someone"
+    },
+    {
+      "score": 0.4023045301437378,
+      "head": "PersonX's fear is assuaged",
+      "relation": "xEffect",
+      "tail": "feels better"
+    },
+    {
+      "score": 0.40022915601730347,
+      "head": "PersonX is filled with fear",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.39817488193511963,
+      "head": "PersonX tells PersonY about my fears",
+      "relation": "xAttr",
+      "tail": "trustworthy"
+    },
+    {
+      "score": 0.39650923013687134,
+      "head": "PersonX falls from height",
+      "relation": "xEffect",
+      "tail": "is hospitalized"
+    },
+    {
+      "score": 0.3921513557434082,
+      "head": "PersonX becomes tall",
+      "relation": "xEffect",
+      "tail": "is taller than his father"
+    },
+    {
+      "score": 0.3897714614868164,
+      "head": "PersonX becomes taller",
+      "relation": "xAttr",
+      "tail": "athletic"
+    },
+    {
+      "score": 0.3852778673171997,
+      "head": "PersonX is afraid of flying",
+      "relation": "xAttr",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.3846288323402405,
+      "head": "PersonX is terrified by the earthquake",
+      "relation": "xWant",
+      "tail": "to stay in bed"
+    },
+    {
+      "score": 0.3846288323402405,
+      "head": "PersonX is terrified by the earthquake",
+      "relation": "xWant",
+      "tail": "to be in a safe place"
+    },
+    {
+      "score": 0.38111424446105957,
+      "head": "PersonX does not get scared",
+      "relation": "xAttr",
+      "tail": "brave"
+    },
+    {
+      "score": 0.38111424446105957,
+      "head": "PersonX does not get scared",
+      "relation": "xIntent",
+      "tail": "to get the job done"
+    },
+    {
+      "score": 0.3764827251434326,
+      "head": "PersonX appears frightened",
+      "relation": "xWant",
+      "tail": "to feel safe"
+    }
+  ]
+}

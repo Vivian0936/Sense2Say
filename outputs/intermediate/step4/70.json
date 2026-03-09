@@ -1,0 +1,35 @@
+{
+  "dialogue_context": "S1: I'm glad I was able to save the nation's debt problem.\nS2: How did you do that?\nS1: I used a genius accounting move that had not been seen before.",
+  "central_words": [
+    "happiness",
+    "capability",
+    "nation",
+    "debt",
+    "genius",
+    "accounting_field"
+  ],
+  "final_edges": [
+    "debt ─[/r/LeadsTo]→ has_more_money",
+    "debt ─[/r/Desires]→ to_do_good_things",
+    "debt ─[/r/HasReaction]→ safe",
+    "debt ─[/r/HasProperty]→ responsible",
+    "debt ─[/r/HasProperty]→ irresponsible",
+    "debt ─[/r/HasReaction]→ sad",
+    "debt ─[/r/HasProperty]→ honest",
+    "debt ─[/r/Desires]→ to_be_debt_free",
+    "debt ─[/r/Desires]→ to_get_the_money",
+    "debt ─[/r/LeadsTo]→ is_free",
+    "debt ─[/r/HasReaction]→ guilty",
+    "debt ─[/r/HasReaction]→ ashamed",
+    "debt ─[/r/HasReaction]→ happy",
+    "debt ─[/r/HasReaction]→ guilty",
+    "debt ─[/r/HasReaction]→ in_debt",
+    "debt ─[/r/LeadsTo]→ is_fined",
+    "debt ─[/r/HasProperty]→ responsible",
+    "debt ─[/r/Desires]→ to_help_PersonY",
+    "debt ─[/r/HasReaction]→ satisfied",
+    "debt ─[/r/LeadsTo]→ is_forced_to_pay_back_the_money",
+    "accounting_field ─[/r/HasReaction]→ excited",
+    "accounting_field ─[/r/LeadsTo]→ learns_to_balance_a_checkbook"
+  ]
+}

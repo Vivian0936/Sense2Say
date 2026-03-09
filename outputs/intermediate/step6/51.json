@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I needed to get high grades on my exam.\nS2: So what happened?\nS1: I had to really study hard everyday, for many weeks.",
+  "central_words": [
+    "grade",
+    "exam",
+    "week"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ broken",
+    "car ─[/r/Desires]→ to_get_fixed",
+    "car ─[/r/HasReaction]→ frustrated"
+  ],
+  "hints": [
+    "Car often makes people feel broken.",
+    "Car often comes from a desire to to get fixed.",
+    "Car often makes people feel frustrated."
+  ],
+  "response": "I can imagine how tough that must've been for you to study so much. You should be proud of your hard work—maybe take a break and give yourself a pat on the back now that the exams are over."
+}

@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Oh my gosh. The weather outside is just terrible.\nS2: I know. I stayed in all day. What have you been up to?\nS1: I was going to stay in, but I took a trip to the mall.",
+  "central_words": [
+    "weather",
+    "poor_weather",
+    "trip",
+    "mall"
+  ],
+  "selected_inference_edges": [
+    "noise ─[/r/HasReaction]→ annoyed",
+    "noise ─[/r/HasReaction]→ frustrated",
+    "noise ─[/r/HasReaction]→ angry"
+  ],
+  "hints": [
+    "Noise often makes people feel annoyed.",
+    "Noise often makes people feel frustrated.",
+    "Noise often makes people feel angry."
+  ],
+  "response": "I can imagine that the mall would be quite noisy during bad weather. How did you manage to handle all the noise?"
+}

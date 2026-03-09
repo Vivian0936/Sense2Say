@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: We were in overtime, I got the ball, and saw Joe open in the corner.",
+  "central_words": [
+    "overtime",
+    "ball",
+    "person_named_joe",
+    "corner"
+  ],
+  "selected_inference_edges": [
+    "basketball ─[/r/Requires]→ teamwork",
+    "basketball ─[/r/Desires]→ to_win_a_game",
+    "basketball ─[/r/HasReaction]→ excited"
+  ],
+  "hints": [
+    "Basketball often comes from a desire to to win a game.",
+    "Basketball often makes people feel excited."
+  ],
+  "response": "That sounds intense! Did you make the shot to win the game? If so, that must have been an amazing feeling!"
+}

@@ -1,0 +1,75 @@
+{
+  "dialogue_id": "Skylar was always the first to class because she loved school so she arrived extra early and took a seat in the front row.",
+  "original_nodes": [
+    "spot",
+    "morning",
+    "school"
+  ],
+  "refined_nodes": [
+    "location",
+    "morning_time",
+    "school"
+  ],
+  "mapping": {
+    "spot": "location",
+    "morning": "morning_time",
+    "school": "school"
+  },
+  "edges": [
+    {
+      "source": "school",
+      "target": "children",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "location",
+      "target": "mole",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "location",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "location",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "day",
+      "target": "morning_time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "day",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning_time",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning_time",
+      "target": "early",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "place",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

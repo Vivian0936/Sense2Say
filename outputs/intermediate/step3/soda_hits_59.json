@@ -1,0 +1,372 @@
+{
+  "This is such a classic procedure I cant wait to try it out and impress everyone.": [
+    {
+      "score": 0.38674330711364746,
+      "head": "PersonX explains the whole procedure",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.38214564323425293,
+      "head": "PersonX follows the directions carefully",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.38214564323425293,
+      "head": "PersonX follows the directions carefully",
+      "relation": "xIntent",
+      "tail": "to be a good employee"
+    },
+    {
+      "score": 0.3756515383720398,
+      "head": "PersonX has to have it done immediately",
+      "relation": "xReact",
+      "tail": "anxious"
+    },
+    {
+      "score": 0.3756515383720398,
+      "head": "PersonX has to have it done immediately",
+      "relation": "xEffect",
+      "tail": "gets a procedure done"
+    },
+    {
+      "score": 0.3652430772781372,
+      "head": "PersonX found the exercise to be very helpful",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.36258065700531006,
+      "head": "PersonX is great at giving directions",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.36258065700531006,
+      "head": "PersonX is great at giving directions",
+      "relation": "xEffect",
+      "tail": "is asked for directions"
+    },
+    {
+      "score": 0.3617556095123291,
+      "head": "PersonX explains the instructions",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.36091482639312744,
+      "head": "PersonX is delighted with the results",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3522989749908447,
+      "head": "PersonX has done it before",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3522988557815552,
+      "head": "PersonX has done it before",
+      "relation": "xEffect",
+      "tail": "has learned from experience"
+    },
+    {
+      "score": 0.3522988557815552,
+      "head": "PersonX has done it before",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.35098326206207275,
+      "head": "PersonX thinks this will impress PersonY",
+      "relation": "xWant",
+      "tail": "to be cool"
+    }
+  ],
+  "Oh I know I'm so excited to hear about it and see it": [
+    {
+      "score": 0.41660070419311523,
+      "head": "PersonX is so excited",
+      "relation": "xWant",
+      "tail": "to go to the party"
+    },
+    {
+      "score": 0.41660070419311523,
+      "head": "PersonX is so excited",
+      "relation": "xIntent",
+      "tail": "to go to the party"
+    },
+    {
+      "score": 0.4147077798843384,
+      "head": "PersonX is really excited",
+      "relation": "xWant",
+      "tail": "to dance"
+    },
+    {
+      "score": 0.4147077798843384,
+      "head": "PersonX is really excited",
+      "relation": "xIntent",
+      "tail": "to go to the concert"
+    },
+    {
+      "score": 0.4147077798843384,
+      "head": "PersonX is really excited",
+      "relation": "xAttr",
+      "tail": "happy"
+    },
+    {
+      "score": 0.40664875507354736,
+      "head": "PersonX is very excited",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.40664875507354736,
+      "head": "PersonX is very excited",
+      "relation": "xIntent",
+      "tail": "to do something new"
+    },
+    {
+      "score": 0.37822425365448,
+      "head": "PersonX feels very excited",
+      "relation": "xIntent",
+      "tail": "to feel happy"
+    },
+    {
+      "score": 0.37822425365448,
+      "head": "PersonX feels very excited",
+      "relation": "xWant",
+      "tail": "to stay up all night"
+    },
+    {
+      "score": 0.37822425365448,
+      "head": "PersonX feels very excited",
+      "relation": "xAttr",
+      "tail": "energetic"
+    },
+    {
+      "score": 0.37822425365448,
+      "head": "PersonX feels very excited",
+      "relation": "xIntent",
+      "tail": "to see her boyfriend"
+    },
+    {
+      "score": 0.37559181451797485,
+      "head": "PersonX gets excited about the book",
+      "relation": "xWant",
+      "tail": "to read the book"
+    },
+    {
+      "score": 0.37512123584747314,
+      "head": "PersonX excited for something new",
+      "relation": "xIntent",
+      "tail": "to experience something new"
+    },
+    {
+      "score": 0.3751211166381836,
+      "head": "PersonX excited for something new",
+      "relation": "xWant",
+      "tail": "to learn more"
+    },
+    {
+      "score": 0.3751211166381836,
+      "head": "PersonX excited for something new",
+      "relation": "xIntent",
+      "tail": "to feel happy"
+    },
+    {
+      "score": 0.37357985973358154,
+      "head": "PersonX has heard about the event",
+      "relation": "xEffect",
+      "tail": "has decided to go"
+    },
+    {
+      "score": 0.37357985973358154,
+      "head": "PersonX has heard about the event",
+      "relation": "xIntent",
+      "tail": "to go to the event"
+    },
+    {
+      "score": 0.37357985973358154,
+      "head": "PersonX has heard about the event",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.37357985973358154,
+      "head": "PersonX has heard about the event",
+      "relation": "xIntent",
+      "tail": "to be involved"
+    },
+    {
+      "score": 0.37357985973358154,
+      "head": "PersonX has heard about the event",
+      "relation": "xReact",
+      "tail": "interested"
+    }
+  ],
+  "Yeah it really hits home and reminds me of so many things that I used to have as a child.  It's really great": [
+    {
+      "score": 0.35909605026245117,
+      "head": "PersonX reminds PersonY of home",
+      "relation": "xAttr",
+      "tail": "warm"
+    },
+    {
+      "score": 0.35679495334625244,
+      "head": "PersonX remembers what it is like to have a child",
+      "relation": "xWant",
+      "tail": "to have a child"
+    }
+  ],
+  "yeah I get it.  Austin Texas must've been good": [
+    {
+      "score": 0.440049946308136,
+      "head": "PersonX moves to Austin",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.3984663486480713,
+      "head": "PersonX moves to Texas",
+      "relation": "xIntent",
+      "tail": "to be close to his family"
+    },
+    {
+      "score": 0.3984663486480713,
+      "head": "PersonX moves to Texas",
+      "relation": "xEffect",
+      "tail": "is happier"
+    },
+    {
+      "score": 0.3984663486480713,
+      "head": "PersonX moves to Texas",
+      "relation": "xWant",
+      "tail": "to live in Texas"
+    }
+  ],
+  "Most definitely Austin Texas is home": [
+    {
+      "score": 0.5502212047576904,
+      "head": "PersonX moves to Austin",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.5050848722457886,
+      "head": "PersonX moves to Texas",
+      "relation": "xEffect",
+      "tail": "is happier"
+    },
+    {
+      "score": 0.5050848722457886,
+      "head": "PersonX moves to Texas",
+      "relation": "xIntent",
+      "tail": "to be close to his family"
+    },
+    {
+      "score": 0.5050848722457886,
+      "head": "PersonX moves to Texas",
+      "relation": "xWant",
+      "tail": "to live in Texas"
+    },
+    {
+      "score": 0.4063252806663513,
+      "head": "PersonX moves to Dallas",
+      "relation": "xIntent",
+      "tail": "to be closer to her mother"
+    },
+    {
+      "score": 0.40087461471557617,
+      "head": "PersonX is glad to be going home",
+      "relation": "xEffect",
+      "tail": "feels better"
+    },
+    {
+      "score": 0.40087461471557617,
+      "head": "PersonX is glad to be going home",
+      "relation": "xAttr",
+      "tail": "content"
+    },
+    {
+      "score": 0.3947077989578247,
+      "head": "PersonX returns to Dallas",
+      "relation": "xIntent",
+      "tail": "to see his family"
+    },
+    {
+      "score": 0.3947077989578247,
+      "head": "PersonX returns to Dallas",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.38610273599624634,
+      "head": "PersonX's coming home",
+      "relation": "xAttr",
+      "tail": "happy"
+    },
+    {
+      "score": 0.38610273599624634,
+      "head": "PersonX's coming home",
+      "relation": "xEffect",
+      "tail": "is pleased to see his parents"
+    },
+    {
+      "score": 0.38610273599624634,
+      "head": "PersonX's coming home",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.38265037536621094,
+      "head": "PersonX picked a nice place to live",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.38058793544769287,
+      "head": "PersonX is actually back home",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.3685183525085449,
+      "head": "PersonX misses home",
+      "relation": "xAttr",
+      "tail": "sentimental"
+    },
+    {
+      "score": 0.3685183525085449,
+      "head": "PersonX misses home",
+      "relation": "xEffect",
+      "tail": "misses his family"
+    },
+    {
+      "score": 0.3673959970474243,
+      "head": "PersonX is happy to come home",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.365975558757782,
+      "head": "PersonX stayed home",
+      "relation": "xIntent",
+      "tail": "to be home with his family"
+    },
+    {
+      "score": 0.365975558757782,
+      "head": "PersonX stayed home",
+      "relation": "xIntent",
+      "tail": "to avoid conflict"
+    },
+    {
+      "score": 0.36218804121017456,
+      "head": "PersonX actually returns home",
+      "relation": "xEffect",
+      "tail": "is praised by his parents"
+    }
+  ]
+}

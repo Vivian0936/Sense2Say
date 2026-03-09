@@ -1,0 +1,35 @@
+{
+  "dialogue_id": "Aubrey leant towards lee and told them a secret that they were not supposed to tell.",
+  "zero_hop_nodes": [
+    "fine",
+    "lee",
+    "confidential",
+    "secret"
+  ],
+  "nodes": [
+    "confidential",
+    "lee",
+    "agent",
+    "fine",
+    "secret",
+    "surprise",
+    "private"
+  ],
+  "edges": [
+    {
+      "source": "agent",
+      "target": "secret",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "secret",
+      "target": "private",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "secret",
+      "target": "surprise",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

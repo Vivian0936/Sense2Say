@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I love piano so much! I like all instruments, but there's nothing like tickling the ivories!",
+  "central_words": [
+    "piano",
+    "musical_instrument",
+    "ivory_keys"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/Desires]→ to_buy_a_car",
+    "car ─[/r/HasReaction]→ excited",
+    "car ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Car often comes from a desire to to buy a car.",
+    "Car often makes people feel excited.",
+    "Car often makes people feel happy."
+  ],
+  "response": "That's wonderful! There's something special about music that brings us joy. How about you find a nice car to play your favorite tunes in as you drive?"
+}

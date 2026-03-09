@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I couldn't hear anything in here this morning.\nS2: I know. I asked your brother to turn the music down but he didn't want to.\nS1: I know, when he does that you can only try talking louder.",
+  "central_words": [
+    "morning",
+    "brother",
+    "music"
+  ],
+  "selected_inference_edges": [
+    "sick ─[/r/Desires]→ to_get_better",
+    "sick ─[/r/Desires]→ to_see_a_doctor",
+    "sick ─[/r/HasReaction]→ worried"
+  ],
+  "hints": [
+    "Sick often comes from a desire to to get better.",
+    "Sick often comes from a desire to to see a doctor.",
+    "Sick often makes people feel worried."
+  ],
+  "response": "I'm sorry you're feeling that way. If you need to see a doctor, maybe ask your brother if you could borrow his car or if he could give you a ride?"
+}

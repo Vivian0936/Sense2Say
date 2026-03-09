@@ -1,0 +1,70 @@
+{
+  "dialogue_id": "Robin gave them money for lunch. They liked to buy from the cafeteria.",
+  "original_nodes": [
+    "money",
+    "lunch",
+    "fortune"
+  ],
+  "refined_nodes": [
+    "money",
+    "lunch",
+    "fortune"
+  ],
+  "mapping": {
+    "money": "money",
+    "lunch": "lunch",
+    "fortune": "fortune"
+  },
+  "edges": [
+    {
+      "source": "bank",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "meal",
+      "target": "breakfast",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "cookie",
+      "target": "fortune",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "wallet",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fortune",
+      "target": "luck",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fortune",
+      "target": "bank",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "lunch",
+      "target": "meal",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "lunch",
+      "target": "breakfast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "lunch",
+      "target": "break",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "money",
+      "target": "profit",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dialogue_context": "S1: It's time for me to go to work this morning, but my car is surrounded with snow. It snowed all night.",
+  "central_words": [
+    "work",
+    "morning",
+    "car",
+    "snow",
+    "night"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ anxious",
+    "car ─[/r/Desires]→ to_be_unstuck"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often makes people feel anxious.",
+    "Car often comes from a desire to to be unstuck."
+  ],
+  "response": "I can see why you're feeling anxious. Let's see if we can dig out your car and get you on your way. If that's too much, maybe you can catch a ride with someone or take public transportation—it's important to be careful in this kind of weather."
+}

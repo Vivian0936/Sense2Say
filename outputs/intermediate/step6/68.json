@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I went all out for this date.\nS2: Really what did you do?\nS1: Got a limo, flowers, and chocolates.",
+  "central_words": [
+    "date",
+    "limousine",
+    "flower",
+    "chocolate"
+  ],
+  "selected_inference_edges": [
+    "chocolate ─[/r/Desires]→ to_give_chocolate",
+    "chocolate ─[/r/LeadsTo]→ makes_happy",
+    "chocolate ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Chocolate often comes from a desire to to give chocolate.",
+    "Chocolate can lead to makes happy.",
+    "Chocolate often makes people feel happy."
+  ],
+  "response": "Wow, that sounds like such a romantic gesture! I bet she'll be thrilled—I hope everything goes well tonight and you both have a fantastic time together."
+}

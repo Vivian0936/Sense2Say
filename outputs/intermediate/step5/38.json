@@ -1,0 +1,15 @@
+{
+  "dialogue_context": "S1: So a part of my tooth fell out and Kendall as a joke put money under my pillow.",
+  "central_words": [
+    "tooth",
+    "kendall",
+    "joke",
+    "money",
+    "pillow"
+  ],
+  "selected_inference_edges": [
+    "sick ─[/r/HasReaction]→ worried",
+    "sick ─[/r/HasReaction]→ scared",
+    "sick ─[/r/Desires]→ to_get_better"
+  ]
+}

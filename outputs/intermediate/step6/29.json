@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: Kendall just rubbed my chin.\nS2: Why did he do that?\nS1: He said it is a good luck but I find it weird.",
+  "central_words": [
+    "Kendall",
+    "chin",
+    "luck",
+    "weird_occurrence"
+  ],
+  "selected_inference_edges": [
+    "parking ─[/r/Desires]→ to_find_a_parking_spot",
+    "parking ─[/r/HasReaction]→ frustrated",
+    "parking_garage ─[/r/HasReaction]→ expensive"
+  ],
+  "hints": [
+    "Parking often comes from a desire to to find a parking spot.",
+    "Parking often makes people feel frustrated.",
+    "Parking garage often makes people feel expensive."
+  ],
+  "response": "It's an odd gesture, but maybe he thinks it brings you good luck in finding a parking spot. Do you usually get frustrated with parking?"
+}

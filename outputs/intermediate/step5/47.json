@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I feel really bad about something I did today\nS2: what did you do to feel bad?\nS1: I was being really mean to people at work, I just felt angry",
+  "central_words": [
+    "rude_behavior",
+    "occupation",
+    "angry_emotion"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_see_a_doctor",
+    "doctor ─[/r/HasReaction]→ reassured",
+    "doctor ─[/r/HasReaction]→ concerned"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "I've been nervous and depressed all day.": [
+    {
+      "score": 0.4877324104309082,
+      "head": "PersonX has been feeling depressed",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.46150487661361694,
+      "head": "PersonX feels depressed",
+      "relation": "xEffect",
+      "tail": "takes antidepressants"
+    },
+    {
+      "score": 0.45341432094573975,
+      "head": "PersonX has been depressed lately",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.44881492853164673,
+      "head": "PersonX feels a bit depressed",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.44881486892700195,
+      "head": "PersonX feels a bit depressed",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4350373148918152,
+      "head": "PersonX gets really depressed",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.4340558648109436,
+      "head": "PersonX is nervous about his first day at work",
+      "relation": "xWant",
+      "tail": "to be calm"
+    },
+    {
+      "score": 0.43365567922592163,
+      "head": "PersonX is no longer nervous",
+      "relation": "xNeed",
+      "tail": "to have gotten over her fear"
+    },
+    {
+      "score": 0.43365567922592163,
+      "head": "PersonX is no longer nervous",
+      "relation": "xIntent",
+      "tail": "to feel more confident"
+    },
+    {
+      "score": 0.43365561962127686,
+      "head": "PersonX is no longer nervous",
+      "relation": "xEffect",
+      "tail": "is relaxed"
+    },
+    {
+      "score": 0.43365561962127686,
+      "head": "PersonX is no longer nervous",
+      "relation": "xIntent",
+      "tail": "to be calm"
+    },
+    {
+      "score": 0.43314826488494873,
+      "head": "PersonX becomes depressed",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.43314826488494873,
+      "head": "PersonX becomes depressed",
+      "relation": "xEffect",
+      "tail": "seeks help"
+    },
+    {
+      "score": 0.4197016954421997,
+      "head": "PersonX shows a very nervous disposition",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.4187415838241577,
+      "head": "PersonX gets depressed",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.41864776611328125,
+      "head": "PersonX seems depressed",
+      "relation": "xWant",
+      "tail": "to feel better"
+    },
+    {
+      "score": 0.417755663394928,
+      "head": "PersonX hates to be depressed",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.4157923460006714,
+      "head": "PersonX begins to get nervous",
+      "relation": "xAttr",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.41561996936798096,
+      "head": "PersonX acts extremely depressed",
+      "relation": "xWant",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.41561996936798096,
+      "head": "PersonX acts extremely depressed",
+      "relation": "xAttr",
+      "tail": "sad"
+    }
+  ],
+  "What's wrong? You could have called me, when ever you need me": [
+    {
+      "score": 0.3897010087966919,
+      "head": "PersonX says, 'Let me call you back'",
+      "relation": "xAttr",
+      "tail": "dependable"
+    },
+    {
+      "score": 0.3897010087966919,
+      "head": "PersonX says, 'Let me call you back'",
+      "relation": "xIntent",
+      "tail": "to be polite"
+    },
+    {
+      "score": 0.3824051022529602,
+      "head": "PersonX wonders why PersonY never calls",
+      "relation": "xAttr",
+      "tail": "curious"
+    },
+    {
+      "score": 0.3696020841598511,
+      "head": "PersonX is busy, but PersonY does not call",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.36180824041366577,
+      "head": "PersonX calls to say sorry",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.36044806241989136,
+      "head": "PersonX says, \"I'll call you back\"",
+      "relation": "xIntent",
+      "tail": "to keep the conversation going"
+    },
+    {
+      "score": 0.35748207569122314,
+      "head": "PersonX wonders why PersonY doesn’t call",
+      "relation": "xEffect",
+      "tail": "gets upset"
+    },
+    {
+      "score": 0.35278594493865967,
+      "head": "PersonX lets PersonY say what is wrong",
+      "relation": "xAttr",
+      "tail": "supportive"
+    },
+    {
+      "score": 0.35186290740966797,
+      "head": "PersonX says \"I'll leave for a while\"",
+      "relation": "xIntent",
+      "tail": "to get away from the stress"
+    },
+    {
+      "score": 0.35186290740966797,
+      "head": "PersonX says \"I'll leave for a while\"",
+      "relation": "xAttr",
+      "tail": "adventurous"
+    },
+    {
+      "score": 0.3505924344062805,
+      "head": "PersonX wants to know what is wrong",
+      "relation": "xEffect",
+      "tail": "learns the truth"
+    }
+  ],
+  "I know. Everything just seems to be going wrong.": [
+    {
+      "score": 0.427489697933197,
+      "head": "PersonX thinks everything will be all right",
+      "relation": "xReact",
+      "tail": "secure"
+    },
+    {
+      "score": 0.427489697933197,
+      "head": "PersonX thinks everything will be all right",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.40746384859085083,
+      "head": "PersonX says he's doing fine",
+      "relation": "xIntent",
+      "tail": "to appear strong"
+    },
+    {
+      "score": 0.4055546522140503,
+      "head": "PersonX believes that everything will be fine",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.4001184105873108,
+      "head": "PersonX thinks everything's fine",
+      "relation": "xAttr",
+      "tail": "confident"
+    },
+    {
+      "score": 0.39682912826538086,
+      "head": "PersonX reports that everything is normal",
+      "relation": "xIntent",
+      "tail": "to reassure the others"
+    },
+    {
+      "score": 0.39682912826538086,
+      "head": "PersonX reports that everything is normal",
+      "relation": "xAttr",
+      "tail": "honest"
+    },
+    {
+      "score": 0.39682912826538086,
+      "head": "PersonX reports that everything is normal",
+      "relation": "xReact",
+      "tail": "safe"
+    },
+    {
+      "score": 0.3926265239715576,
+      "head": "PersonX feels that everything is fine",
+      "relation": "xNeed",
+      "tail": "to be happy"
+    },
+    {
+      "score": 0.38523030281066895,
+      "head": "PersonX wants to know what is wrong",
+      "relation": "xEffect",
+      "tail": "learns the truth"
+    },
+    {
+      "score": 0.37133389711380005,
+      "head": "PersonX talks about what's wrong",
+      "relation": "xIntent",
+      "tail": "to be heard"
+    },
+    {
+      "score": 0.3637886047363281,
+      "head": "PersonX feels like something is wrong",
+      "relation": "xWant",
+      "tail": "to go to the doctor"
+    },
+    {
+      "score": 0.3633905053138733,
+      "head": "PersonX says he or she has been doing bad things",
+      "relation": "xIntent",
+      "tail": "to stop doing bad things"
+    },
+    {
+      "score": 0.3633905053138733,
+      "head": "PersonX says he or she has been doing bad things",
+      "relation": "xEffect",
+      "tail": "is in trouble"
+    },
+    {
+      "score": 0.3612569570541382,
+      "head": "PersonX is doing OK, really",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3612569570541382,
+      "head": "PersonX is doing OK, really",
+      "relation": "xIntent",
+      "tail": "to keep going"
+    },
+    {
+      "score": 0.3612569570541382,
+      "head": "PersonX is doing OK, really",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3511319160461426,
+      "head": "PersonX thinks things will be okay",
+      "relation": "xWant",
+      "tail": "to be optimistic"
+    }
+  ],
+  "I understand I have been there before. You know it's only a temporary thing.": [],
+  "It doesn't seem temporary. I've been just wringing my hands all day trying to think about anything else.": []
+}

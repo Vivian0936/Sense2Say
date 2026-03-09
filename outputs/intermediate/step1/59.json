@@ -1,0 +1,82 @@
+{
+  "dialogue_id": "Casey used the Austin, Texas procedure at work and it impressed everyone.",
+  "zero_hop_nodes": [
+    "classic",
+    "procedure",
+    "excited",
+    "child",
+    "austin",
+    "texas",
+    "home"
+  ],
+  "nodes": [
+    "house",
+    "school",
+    "state",
+    "austin",
+    "daughter",
+    "place",
+    "procedure",
+    "texas",
+    "toy",
+    "nest",
+    "home",
+    "excited",
+    "child",
+    "ranch_house",
+    "operation",
+    "classic"
+  ],
+  "edges": [
+    {
+      "source": "house",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "austin",
+      "target": "texas",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "daughter",
+      "target": "child",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "procedure",
+      "target": "operation",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "texas",
+      "target": "state",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "texas",
+      "target": "ranch_house",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "nest",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "child",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "child",
+      "target": "school",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

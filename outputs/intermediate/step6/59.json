@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: This is such a classic procedure I cant wait to try it out and impress everyone.\nS2: Oh I know I'm so excited to hear about it and see it\nS1: Yeah it really hits home and reminds me of so many things that I used to have as a child.  It's really great\nS2: yeah I get it.  Austin Texas must've been good\nS1: Most definitely Austin Texas is home",
+  "central_words": [
+    "classic_item",
+    "procedure",
+    "excitement",
+    "child",
+    "Austin",
+    "Texas",
+    "home"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_go_for_a_walk",
+    "dog ─[/r/HasReaction]→ happy",
+    "dog ─[/r/HasReaction]→ excited"
+  ],
+  "hints": [
+    "Dog often comes from a desire to to go for a walk.",
+    "Dog often makes people feel happy.",
+    "Dog often makes people feel excited."
+  ],
+  "response": "Sounds like you're really passionate about this procedure! It's always exciting to find something that brings back memories from home. Maybe you could find a dog to take for a walk nearby and connect with your childhood memories more?"
+}

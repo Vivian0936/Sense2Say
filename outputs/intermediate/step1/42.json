@@ -1,0 +1,72 @@
+{
+  "dialogue_id": "Cameron was out with friends for a while before Sydney's mother found Sydney unresponsive. Cameron regrets not being with Sydney. Sydney's mother wasn't happy either.",
+  "zero_hop_nodes": [
+    "guilty",
+    "friend",
+    "sydney",
+    "mother",
+    "unresponsive"
+  ],
+  "nodes": [
+    "daughter",
+    "friend",
+    "dog",
+    "female",
+    "unresponsive",
+    "guilty",
+    "mother",
+    "talk",
+    "parent",
+    "eastie/n",
+    "curl_curl",
+    "confiding",
+    "sydney"
+  ],
+  "edges": [
+    {
+      "source": "daughter",
+      "target": "female",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "talk",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "mother",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mother",
+      "target": "female",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mother",
+      "target": "daughter",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "curl_curl",
+      "target": "sydney",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "sydney",
+      "target": "eastie/n",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

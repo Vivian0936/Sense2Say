@@ -1,0 +1,29 @@
+{
+  "dialogue_id": "Cameron loved reading as well. They had a large collection of books.",
+  "zero_hop_nodes": [
+    "book"
+  ],
+  "nodes": [
+    "page",
+    "book",
+    "learning",
+    "reading"
+  ],
+  "edges": [
+    {
+      "source": "page",
+      "target": "book",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "book",
+      "target": "reading",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "book",
+      "target": "learning",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

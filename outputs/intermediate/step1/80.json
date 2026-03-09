@@ -1,0 +1,116 @@
+{
+  "dialogue_id": "Austin was homeless and broke. Austin made money washing dishes.",
+  "zero_hop_nodes": [
+    "job",
+    "dishwasher",
+    "position",
+    "noon",
+    "excellent",
+    "pay"
+  ],
+  "nodes": [
+    "dishwasher",
+    "time_of_day",
+    "pay",
+    "major_domo/n",
+    "money",
+    "interview",
+    "job",
+    "evening",
+    "washing_dishes",
+    "noon",
+    "rank",
+    "excellent",
+    "morning",
+    "kitchen",
+    "chief",
+    "position",
+    "check",
+    "work",
+    "give",
+    "servant",
+    "cup"
+  ],
+  "edges": [
+    {
+      "source": "dishwasher",
+      "target": "cup",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dishwasher",
+      "target": "kitchen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dishwasher",
+      "target": "washing_dishes",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "time_of_day",
+      "target": "noon",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "pay",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "pay",
+      "target": "check",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pay",
+      "target": "give",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "major_domo/n",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "interview",
+      "target": "job",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "noon",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "noon",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "rank",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "major_domo/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I need to get to bed asap. I've got to sleep.\nS2: You look terrible!\nS1: Yeah, I've been drinking all night and I can barely keep my eyes open now. I'm going straight to bed.",
+  "central_words": [
+    "bed",
+    "immediate",
+    "terrible_night",
+    "night",
+    "eye",
+    "open_eye"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/Desires]→ to_be_fixed",
+    "car ─[/r/HasReaction]→ annoyed"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often comes from a desire to to be fixed.",
+    "Car often makes people feel annoyed."
+  ],
+  "response": "I'm sorry to hear that you had a rough night. Try to get some rest and avoid driving—you don't want to risk putting yourself or others in danger because of your exhaustion."
+}

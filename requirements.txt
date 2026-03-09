@@ -1,0 +1,20 @@
+# Core ML
+torch>=2.0
+transformers>=4.40
+accelerate>=0.27
+
+# Knowledge / Retrieval
+spacy>=3.7
+requests>=2.31
+networkx>=3.0
+datasets>=2.18
+sentence-transformers>=2.6
+scikit-learn>=1.4
+
+# Evaluation
+openai>=1.0
+
+# Utilities
+tqdm
+numpy
+pyyaml

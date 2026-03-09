@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: I just got elected to be the President of the club.\nS2: Wow, that's amazing. What is your role?\nS1: I provide financial support to the members.",
+  "central_words": [
+    "president",
+    "club",
+    "amazing_role",
+    "position",
+    "financial_aspect",
+    "support_role",
+    "club_member"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ satisfied"
+  ]
+}

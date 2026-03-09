@@ -1,0 +1,76 @@
+{
+  "dialogue_id": "The car has been making strange noises all week, so Addison checked Skylar's car.",
+  "original_nodes": [
+    "car",
+    "strange",
+    "noise",
+    "week",
+    "addison"
+  ],
+  "refined_nodes": [
+    "car",
+    "strange_noise",
+    "noise",
+    "time_period",
+    "addison"
+  ],
+  "mapping": {
+    "car": "car",
+    "strange": "strange_noise",
+    "noise": "noise",
+    "week": "time_period",
+    "addison": "addison"
+  },
+  "edges": [
+    {
+      "source": "days",
+      "target": "time_period",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "car",
+      "target": "drive",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "car",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "car",
+      "target": "parking_lot",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "seven",
+      "target": "time_period",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "seven_days",
+      "target": "time_period",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sound",
+      "target": "noise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "thunder",
+      "target": "noise",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "noise",
+      "target": "voice",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parking_lot",
+      "target": "city",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

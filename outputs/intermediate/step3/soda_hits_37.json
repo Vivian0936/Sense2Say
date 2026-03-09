@@ -1,0 +1,67 @@
+{
+  "It is literally worrying how many pills I have to take.": [
+    {
+      "score": 0.4159314036369324,
+      "head": "PersonX often takes pills",
+      "relation": "xWant",
+      "tail": "to stop taking pills"
+    },
+    {
+      "score": 0.40062230825424194,
+      "head": "PersonX takes two more sleeping pills",
+      "relation": "xReact",
+      "tail": "peaceful"
+    },
+    {
+      "score": 0.40062230825424194,
+      "head": "PersonX takes two more sleeping pills",
+      "relation": "xIntent",
+      "tail": "to be able to sleep"
+    },
+    {
+      "score": 0.3988160490989685,
+      "head": "PersonX takes the pills",
+      "relation": "xIntent",
+      "tail": "to be able to think clearly"
+    },
+    {
+      "score": 0.3988160490989685,
+      "head": "PersonX takes the pills",
+      "relation": "xReact",
+      "tail": "calm"
+    },
+    {
+      "score": 0.3664138913154602,
+      "head": "PersonX takes too many pain killers",
+      "relation": "xAttr",
+      "tail": "addicted"
+    },
+    {
+      "score": 0.36641383171081543,
+      "head": "PersonX takes too many pain killers",
+      "relation": "xReact",
+      "tail": "tired"
+    },
+    {
+      "score": 0.36287420988082886,
+      "head": "PersonX takes too much medication",
+      "relation": "xWant",
+      "tail": "to stop taking the medication"
+    },
+    {
+      "score": 0.35883957147598267,
+      "head": "PersonX runs out of pain pills",
+      "relation": "xReact",
+      "tail": "sad"
+    }
+  ],
+  "What are those all for?": [
+    {
+      "score": 0.36549389362335205,
+      "head": "PersonX wonders what’s in the box",
+      "relation": "xWant",
+      "tail": "to open the box"
+    }
+  ],
+  "I am not sure myself. But I have to bring them all in to my doctor today so that he can figure out what's wrong with me.": []
+}

@@ -1,0 +1,56 @@
+{
+  "dialogue_id": "Quinn viewed the contract in simple terms so they wouldn't be confused by all the extra jargon.",
+  "original_nodes": [
+    "contract",
+    "tough",
+    "fine",
+    "technical",
+    "talk"
+  ],
+  "refined_nodes": [
+    "contract",
+    "challenging_contract",
+    "agreement",
+    "technical_aspect",
+    "discussion"
+  ],
+  "mapping": {
+    "contract": "contract",
+    "tough": "challenging_contract",
+    "fine": "agreement",
+    "technical": "technical_aspect",
+    "talk": "discussion"
+  },
+  "edges": [
+    {
+      "source": "friend",
+      "target": "discussion",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "agreement_enforceable_at_law",
+      "target": "contract",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "speak",
+      "target": "discussion",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "insurance",
+      "target": "contract",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "discussion",
+      "target": "communication",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "contract",
+      "target": "muscle",
+      "label": "/r/CapableOf"
+    }
+  ]
+}

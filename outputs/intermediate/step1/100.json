@@ -1,0 +1,86 @@
+{
+  "dialogue_id": "Taylor has taken up himself to ensure Kai study properly thus increasing his efficiency at school.",
+  "zero_hop_nodes": [
+    "taylore",
+    "study",
+    "tiring",
+    "grade",
+    "efficiency",
+    "school"
+  ],
+  "nodes": [
+    "school",
+    "efficiency",
+    "human",
+    "class",
+    "effectual/a",
+    "children",
+    "effective/a",
+    "fail",
+    "learn_things",
+    "student",
+    "grade",
+    "taylore",
+    "tiring",
+    "a/n",
+    "study",
+    "science"
+  ],
+  "edges": [
+    {
+      "source": "school",
+      "target": "children",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "school",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "school",
+      "target": "human",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "efficiency",
+      "target": "effective/a",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "efficiency",
+      "target": "effectual/a",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "learn_things",
+      "target": "study",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "grade",
+      "target": "a/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "class",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "grade",
+      "target": "fail",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "study",
+      "target": "student",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "study",
+      "target": "science",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

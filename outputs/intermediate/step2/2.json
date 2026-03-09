@@ -1,0 +1,40 @@
+{
+  "dialogue_id": "Cameron was much older than his brother so he was embarrassed his brother was more successful.",
+  "original_nodes": [
+    "embarrassed",
+    "brother",
+    "successful"
+  ],
+  "refined_nodes": [
+    "embarrassment",
+    "brother",
+    "success"
+  ],
+  "mapping": {
+    "embarrassed": "embarrassment",
+    "brother": "brother",
+    "successful": "success"
+  },
+  "edges": [
+    {
+      "source": "brother",
+      "target": "sibling",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "male",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "brother",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sibling",
+      "target": "sister",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

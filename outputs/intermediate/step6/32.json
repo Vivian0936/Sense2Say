@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: Man that party last weekend was awesome.\nS2: Dude I did so much cocaine that night.\nS1: My parents totally flipped when they saw the mess that was left.",
+  "central_words": [
+    "party",
+    "weekend",
+    "positive_experience",
+    "cocaine",
+    "night",
+    "parent",
+    "mess"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ sad",
+    "car ─[/r/Desires]→ to_be_fixed"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often makes people feel sad.",
+    "Car often comes from a desire to to be fixed."
+  ],
+  "response": "Wow, I can only imagine how frustrated your parents must have been. Let's clean up the mess together, and maybe talk to them about ways to make sure something like this doesn't happen again."
+}

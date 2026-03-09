@@ -1,0 +1,42 @@
+{
+  "dialogue_context": "S1: Happy Valentines day Mike!\nS2: Happy Valentines day to you to Alex. I love you.\nS1: I made you this Valentines card.",
+  "central_words": [
+    "happiness",
+    "Valentine's_Day",
+    "Mike",
+    "Alex",
+    "Valentine",
+    "Valentine's_Day_card"
+  ],
+  "final_edges": [
+    "Valentine ─[/r/Desires]→ to_show_his_love",
+    "Valentine ─[/r/Desires]→ to_be_loved",
+    "Valentine's_Day_card ─[/r/Desires]→ to_show_PersonY_that_he_cares",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_with_PersonY",
+    "Mike ─[/r/Desires]→ to_be_with_Mike",
+    "Valentine's_Day_card ─[/r/HasPrerequisite]→ to_buy_a_greeting_card",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_liked",
+    "Valentine ─[/r/Desires]→ to_be_loved",
+    "Valentine ─[/r/Desires]→ to_show_his_love",
+    "Alex ─[/r/HasProperty]→ intelligent",
+    "Alex ─[/r/Desires]→ to_be_a_leader",
+    "Alex ─[/r/HasProperty]→ friendly",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_with_PersonY",
+    "Valentine's_Day_card ─[/r/Desires]→ to_show_PersonY_that_he_cares",
+    "happiness ─[/r/HasPrerequisite]→ to_be_in_a_relationship",
+    "Valentine's_Day_card ─[/r/Desires]→ to_show_PersonY_that_he_cares",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_with_PersonY",
+    "Valentine ─[/r/Desires]→ to_show_his_love",
+    "Valentine ─[/r/Desires]→ to_be_loved",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_liked",
+    "Valentine's_Day_card ─[/r/HasPrerequisite]→ to_buy_a_greeting_card",
+    "Valentine's_Day_card ─[/r/Desires]→ to_make_a_connection_with_people",
+    "Valentine's_Day_card ─[/r/HasReaction]→ appreciated",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_considerate",
+    "Valentine's_Day_card ─[/r/HasReaction]→ surprised",
+    "Valentine's_Day_card ─[/r/Desires]→ to_be_a_good_friend",
+    "Valentine's_Day_card ─[/r/LeadsTo]→ is_happy",
+    "Valentine's_Day_card ─[/r/LeadsTo]→ is_thanked_by_PersonY",
+    "Valentine's_Day_card ─[/r/HasReaction]→ appreciated"
+  ]
+}

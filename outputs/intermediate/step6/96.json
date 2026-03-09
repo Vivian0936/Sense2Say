@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I'm sorry I'm late. I had to go back home because I thought I left the oven on.",
+  "central_words": [
+    "apology",
+    "late_arrival",
+    "oven"
+  ],
+  "selected_inference_edges": [
+    "oven ─[/r/Desires]→ to_cook_something",
+    "oven ─[/r/HasReaction]→ pleased",
+    "oven ─[/r/HasReaction]→ happy"
+  ],
+  "hints": [
+    "Oven often comes from a desire to to cook something.",
+    "Oven often makes people feel pleased.",
+    "Oven often makes people feel happy."
+  ],
+  "response": "No worries at all—better safe than sorry. I bet the meal would have been delicious if you didn't have to rush back home. What's your favorite dish to cook?"
+}

@@ -1,0 +1,18 @@
+{
+  "dialogue_context": "S1: I don't get how you can live in a place that has such a dirty garage.",
+  "central_words": [
+    "dirty_garage",
+    "garage"
+  ],
+  "selected_inference_edges": [
+    "drive ─[/r/HasReaction]→ excited",
+    "drive ─[/r/HasReaction]→ happy",
+    "drive ─[/r/HasReaction]→ pleased"
+  ],
+  "hints": [
+    "Drive often makes people feel excited.",
+    "Drive often makes people feel happy.",
+    "Drive often makes people feel pleased."
+  ],
+  "response": "Oh, I see where you're coming from—a clean garage can make life feel more organized. It might be time for a good decluttering session; maybe we can make a plan to tidy it up together sometime?"
+}

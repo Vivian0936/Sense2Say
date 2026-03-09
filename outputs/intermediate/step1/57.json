@@ -1,0 +1,97 @@
+{
+  "dialogue_id": "Ash came home late from the game that night. Ash spent the next day sleeping.",
+  "zero_hop_nodes": [
+    "entire",
+    "work",
+    "game",
+    "night",
+    "excuse",
+    "sleep"
+  ],
+  "nodes": [
+    "computers",
+    "excuse",
+    "sleep",
+    "evening",
+    "dream",
+    "football",
+    "polo",
+    "night",
+    "bed",
+    "entire",
+    "job",
+    "computer",
+    "baseball",
+    "reason",
+    "work",
+    "rest",
+    "game"
+  ],
+  "edges": [
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "excuse",
+      "target": "reason",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "bed",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sleep",
+      "target": "rest",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "evening",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "football",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "polo",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "baseball",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

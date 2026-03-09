@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: Hello, I saved you a spot next to me.\nS2: You must have got here early in the morning to get me a spot.\nS1: I did, I was the first one in, I love school so much.",
+  "central_words": [
+    "location",
+    "morning_time",
+    "school"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/Desires]→ to_diagnose",
+    "doctor ─[/r/Desires]→ to_prescribe_medication"
+  ],
+  "hints": [
+    "Doctor often makes people feel concerned.",
+    "Doctor often comes from a desire to to diagnose.",
+    "Doctor often comes from a desire to to prescribe medication."
+  ],
+  "response": "That's great dedication! School can be a really rewarding place—is there a specific class or subject you're excited about today?"
+}

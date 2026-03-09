@@ -1,0 +1,55 @@
+{
+  "dialogue_id": "Jan took her pills to the doctor so he could see which pills she was currently taking.",
+  "zero_hop_nodes": [
+    "pill",
+    "sure",
+    "doctor"
+  ],
+  "nodes": [
+    "stethoscope",
+    "cabinet",
+    "medical",
+    "medicine",
+    "sure",
+    "pill",
+    "doctor",
+    "examination_table"
+  ],
+  "edges": [
+    {
+      "source": "stethoscope",
+      "target": "doctor",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "medical",
+      "target": "doctor",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "medicine",
+      "target": "doctor",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "medicine",
+      "target": "pill",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pill",
+      "target": "cabinet",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "pill",
+      "target": "medicine",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "doctor",
+      "target": "examination_table",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

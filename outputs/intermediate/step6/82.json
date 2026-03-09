@@ -1,0 +1,24 @@
+{
+  "dialogue_context": "S1: I was at the meeting and my partner on the program didn't show up, so I had to give Casey's interpretation of the situation to the guests on behalf of Casey.",
+  "central_words": [
+    "meeting",
+    "partner",
+    "program",
+    "Casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "representative_role"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_help_the_patient",
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/HasReaction]→ worried"
+  ],
+  "hints": [
+    "Doctor often comes from a desire to to help the patient.",
+    "Doctor often makes people feel concerned.",
+    "Doctor often makes people feel worried."
+  ],
+  "response": "I'm sorry to hear that your partner didn't show up. You did a great job taking the lead and helping the guests understand the situation. It's important to be flexible and step-up when needed. Is Casey okay? If you have any concerns, I'd be happy to talk it out with you."
+}

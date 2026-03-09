@@ -1,0 +1,23 @@
+{
+  "dialogue_id": "It was icy and slippery outside, so Riley slipped, fell and dropped their bag.",
+  "zero_hop_nodes": [
+    "knee"
+  ],
+  "nodes": [
+    "joint",
+    "knee",
+    "leg"
+  ],
+  "edges": [
+    {
+      "source": "joint",
+      "target": "knee",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "knee",
+      "target": "leg",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

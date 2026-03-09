@@ -1,0 +1,115 @@
+{
+  "dialogue_id": "Quinn waited an hour after work, but was never on time in the first place.",
+  "original_nodes": [
+    "bus",
+    "route",
+    "late",
+    "sure",
+    "entire",
+    "work",
+    "ride",
+    "home"
+  ],
+  "refined_nodes": [
+    "bus",
+    "bus_route",
+    "delay",
+    "certainty",
+    "entire_journey",
+    "work",
+    "ride",
+    "home"
+  ],
+  "mapping": {
+    "bus": "bus",
+    "route": "bus_route",
+    "late": "delay",
+    "sure": "certainty",
+    "entire": "entire_journey",
+    "work": "work",
+    "ride": "ride",
+    "home": "home"
+  },
+  "edges": [
+    {
+      "source": "bus_stop",
+      "target": "bus",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bus_route",
+      "target": "map",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "bus_route",
+      "target": "knowledge/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bus_route",
+      "target": "course",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "computer",
+      "target": "house",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "form_of_public_transportation",
+      "target": "bus",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "nest",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ride",
+      "target": "carnival",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "ride",
+      "target": "horse",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ride",
+      "target": "car",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "bus_seat",
+      "target": "bus",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "home",
+      "target": "house",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "home",
+      "target": "place",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

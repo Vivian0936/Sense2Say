@@ -1,0 +1,274 @@
+{
+  "I love to gossip.": [
+    {
+      "score": 0.5681889057159424,
+      "head": "PersonX gossips a lot",
+      "relation": "xNeed",
+      "tail": "to talk about people"
+    },
+    {
+      "score": 0.5681889057159424,
+      "head": "PersonX gossips a lot",
+      "relation": "xEffect",
+      "tail": "gets a reputation"
+    },
+    {
+      "score": 0.5595808029174805,
+      "head": "PersonX and PersonY gossip",
+      "relation": "xEffect",
+      "tail": "and PersonY are told to stop"
+    },
+    {
+      "score": 0.539592981338501,
+      "head": "PersonX engages in gossip",
+      "relation": "xEffect",
+      "tail": "is criticized by her friends"
+    },
+    {
+      "score": 0.539592981338501,
+      "head": "PersonX engages in gossip",
+      "relation": "xEffect",
+      "tail": "is called a gossip"
+    },
+    {
+      "score": 0.539592981338501,
+      "head": "PersonX engages in gossip",
+      "relation": "xIntent",
+      "tail": "to be the center of attention"
+    },
+    {
+      "score": 0.5340671539306641,
+      "head": "PersonX brings up some gossip",
+      "relation": "xEffect",
+      "tail": "is scolded by someone"
+    },
+    {
+      "score": 0.5312319993972778,
+      "head": "PersonX is gossiping",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.5312319397926331,
+      "head": "PersonX is gossiping",
+      "relation": "xEffect",
+      "tail": "is embarrassed"
+    },
+    {
+      "score": 0.5299257636070251,
+      "head": "PersonX has heard some good gossip",
+      "relation": "xReact",
+      "tail": "intrigued"
+    },
+    {
+      "score": 0.5299257040023804,
+      "head": "PersonX has heard some good gossip",
+      "relation": "xWant",
+      "tail": "to spread the gossip"
+    },
+    {
+      "score": 0.5299256443977356,
+      "head": "PersonX has heard some good gossip",
+      "relation": "xWant",
+      "tail": "to hear more"
+    },
+    {
+      "score": 0.5291662216186523,
+      "head": "PersonX is the target of gossip",
+      "relation": "xAttr",
+      "tail": "insecure"
+    },
+    {
+      "score": 0.5212101936340332,
+      "head": "PersonX gossips about PersonY",
+      "relation": "xAttr",
+      "tail": "nosy"
+    },
+    {
+      "score": 0.5212101936340332,
+      "head": "PersonX gossips about PersonY",
+      "relation": "xIntent",
+      "tail": "to make PersonY look bad"
+    },
+    {
+      "score": 0.5212100148200989,
+      "head": "PersonX gossips about PersonY",
+      "relation": "xIntent",
+      "tail": "to gossip"
+    },
+    {
+      "score": 0.5132411122322083,
+      "head": "PersonX considers a bit of gossip",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.5132411122322083,
+      "head": "PersonX considers a bit of gossip",
+      "relation": "xReact",
+      "tail": "interested"
+    },
+    {
+      "score": 0.5041972398757935,
+      "head": "PersonX cannot stop gossiping",
+      "relation": "xAttr",
+      "tail": "jealous"
+    },
+    {
+      "score": 0.49436283111572266,
+      "head": "PersonX is a gossip",
+      "relation": "xEffect",
+      "tail": "gets the blame"
+    }
+  ],
+  "That's fine as long you are not talking about me.": [],
+  "I wasn't talking about you but I had something that I wanted to tell Lee.": [],
+  "Something confidential?": [
+    {
+      "score": 0.48693156242370605,
+      "head": "PersonX wants to talk about a secret",
+      "relation": "xAttr",
+      "tail": "sensitive"
+    },
+    {
+      "score": 0.4639102816581726,
+      "head": "PersonX discloses an awful secret",
+      "relation": "xEffect",
+      "tail": "is shocked"
+    },
+    {
+      "score": 0.4578357934951782,
+      "head": "PersonX and PersonY talk about secrets",
+      "relation": "xEffect",
+      "tail": "tells PersonY about his secret"
+    },
+    {
+      "score": 0.4578357934951782,
+      "head": "PersonX and PersonY talk about secrets",
+      "relation": "xIntent",
+      "tail": "to talk about secrets"
+    },
+    {
+      "score": 0.4578357934951782,
+      "head": "PersonX and PersonY talk about secrets",
+      "relation": "xIntent",
+      "tail": "to tell PersonY about his secrets"
+    },
+    {
+      "score": 0.4472273588180542,
+      "head": "PersonX wonders if PersonY can keep a secret",
+      "relation": "xEffect",
+      "tail": "finds out that PersonY can keep a secret"
+    },
+    {
+      "score": 0.44431793689727783,
+      "head": "PersonX can keep a secret",
+      "relation": "xAttr",
+      "tail": "trustworthy"
+    },
+    {
+      "score": 0.4429699182510376,
+      "head": "PersonX says he doesn’t have a secret",
+      "relation": "xAttr",
+      "tail": "honest"
+    },
+    {
+      "score": 0.4352434277534485,
+      "head": "PersonX maintains a secret",
+      "relation": "xIntent",
+      "tail": "to keep a secret"
+    },
+    {
+      "score": 0.43438005447387695,
+      "head": "PersonX does not disclose secrets",
+      "relation": "xEffect",
+      "tail": "is trusted"
+    },
+    {
+      "score": 0.43438005447387695,
+      "head": "PersonX does not disclose secrets",
+      "relation": "xIntent",
+      "tail": "to be a trustworthy person"
+    },
+    {
+      "score": 0.43304479122161865,
+      "head": "PersonX entrusts PersonY with a private secret",
+      "relation": "xEffect",
+      "tail": "is grateful to PersonY"
+    },
+    {
+      "score": 0.43265217542648315,
+      "head": "PersonX discussed about a secret with PersonY",
+      "relation": "xEffect",
+      "tail": "told PersonY about the secret"
+    },
+    {
+      "score": 0.43148940801620483,
+      "head": "PersonX tells someone a secret",
+      "relation": "xIntent",
+      "tail": "to tell someone a secret"
+    },
+    {
+      "score": 0.42705488204956055,
+      "head": "PersonX is willing to divulge information",
+      "relation": "xIntent",
+      "tail": "to be trusted"
+    },
+    {
+      "score": 0.4264073371887207,
+      "head": "PersonX swears to secrecy",
+      "relation": "xIntent",
+      "tail": "to keep his secret"
+    },
+    {
+      "score": 0.42640334367752075,
+      "head": "PersonX claims to know a secret",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.42384088039398193,
+      "head": "PersonX keeps things secret",
+      "relation": "xAttr",
+      "tail": "dishonest"
+    },
+    {
+      "score": 0.41982126235961914,
+      "head": "PersonX confesses a dirty secret",
+      "relation": "xEffect",
+      "tail": "is embarrassed"
+    },
+    {
+      "score": 0.4198211431503296,
+      "head": "PersonX confesses a dirty secret",
+      "relation": "xAttr",
+      "tail": "a bad boy"
+    }
+  ],
+  "I leaned towards Lee with a secret that we were not supposed to tell.": [
+    {
+      "score": 0.36426281929016113,
+      "head": "PersonX decided to reveal a secret",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.35581260919570923,
+      "head": "PersonX confesses a secret",
+      "relation": "xReact",
+      "tail": "vulnerable"
+    },
+    {
+      "score": 0.35495316982269287,
+      "head": "PersonX told everyone her secret",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.35203301906585693,
+      "head": "PersonX thinks about telling a secret",
+      "relation": "xWant",
+      "tail": "to keep the secret"
+    }
+  ]
+}

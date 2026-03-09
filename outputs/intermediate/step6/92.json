@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I had to give them all money for lunch, cost a me a fortune!",
+  "central_words": [
+    "money",
+    "lunch",
+    "fortune"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_be_adopted",
+    "dog ─[/r/HasReaction]→ happy",
+    "dog ─[/r/HasReaction]→ excited"
+  ],
+  "hints": [
+    "Dog often comes from a desire to to be adopted.",
+    "Dog often makes people feel happy.",
+    "Dog often makes people feel excited."
+  ],
+  "response": "Wow, that sounds expensive. Hey, let's distract you for a bit—do you have any dog videos you can share? I love watching dogs play and it's a great way to cheer up."
+}

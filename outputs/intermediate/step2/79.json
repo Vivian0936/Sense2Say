@@ -1,0 +1,37 @@
+{
+  "dialogue_id": "Quinn also turned the page when the narrator did so he could follow along with the story.",
+  "original_nodes": [
+    "page",
+    "narrator"
+  ],
+  "refined_nodes": [
+    "page",
+    "narrator"
+  ],
+  "mapping": {
+    "page": "page",
+    "narrator": "narrator"
+  },
+  "edges": [
+    {
+      "source": "page",
+      "target": "book",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "page",
+      "target": "paper",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "page",
+      "target": "sheet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "paper",
+      "target": "sheet",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

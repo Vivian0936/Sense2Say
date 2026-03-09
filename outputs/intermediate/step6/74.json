@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I am throwing a birthday party for my friend.\nS2: That's nice of you. Is it a surprise party?\nS1: No, she knows about it. She wanted to keep it low cost.\nS2: Why, is she is paying for it herself?\nS1: I don't want her to.  I really want it to be very nice, so I got a really good cake.",
+  "central_words": [
+    "birthday",
+    "birthday_party",
+    "friend",
+    "surprise",
+    "cost",
+    "birthday_cake"
+  ],
+  "selected_inference_edges": [
+    "dog ─[/r/Desires]→ to_go_for_a_walk",
+    "dog ─[/r/HasReaction]→ energetic",
+    "dog ─[/r/HasReaction]→ friendly"
+  ],
+  "hints": [
+    "Dog often comes from a desire to to go for a walk.",
+    "Dog often makes people feel energetic.",
+    "Dog often makes people feel friendly."
+  ],
+  "response": "It's great that you're wanting to show your friend a nice time without putting her in a difficult financial position. A good cake will definitely make the party feel special; maybe consider planning some fun games or activities for everyone to enjoy?"
+}

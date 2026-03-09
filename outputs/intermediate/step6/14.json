@@ -1,0 +1,27 @@
+{
+  "dialogue_context": "S1: Would you like to help me bake a cake?\nS2: Sure what are we baking a cake for?\nS1: I'm planning a surprise party for my mom.\nS2: That sounds like fun!\nS1: I already got the eggs, milk, flour, sugar, vanilla and the frosting.",
+  "central_words": [
+    "cake",
+    "surprise",
+    "party",
+    "mother",
+    "fun",
+    "egg",
+    "milk",
+    "flour",
+    "sugar",
+    "vanilla_extract",
+    "frosting"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/Desires]→ to_drink_coffee",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ focused"
+  ],
+  "hints": [
+    "Coffee often comes from a desire to to drink coffee.",
+    "Coffee often makes people feel alert.",
+    "Coffee often makes people feel focused."
+  ],
+  "response": "That sounds wonderful! Your mom will love the surprise. Let's get started on the cake. I bet the coffee flavor would go great in it, would you like to add a bit of coffee to the mix? It'll make a nice pick-me-up for everyone at the party."
+}

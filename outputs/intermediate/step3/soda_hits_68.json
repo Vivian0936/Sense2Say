@@ -1,0 +1,247 @@
+{
+  "I went all out for this date.": [
+    {
+      "score": 0.43771475553512573,
+      "head": "PersonX went on a bad date",
+      "relation": "xWant",
+      "tail": "to avoid bad dates"
+    },
+    {
+      "score": 0.4181826114654541,
+      "head": "PersonX goes for a date",
+      "relation": "xIntent",
+      "tail": "to be with someone"
+    },
+    {
+      "score": 0.4181826114654541,
+      "head": "PersonX goes for a date",
+      "relation": "xIntent",
+      "tail": "to be in a relationship"
+    },
+    {
+      "score": 0.416779100894928,
+      "head": "PersonX gets asked out on a date",
+      "relation": "xEffect",
+      "tail": "is dating"
+    },
+    {
+      "score": 0.4130133390426636,
+      "head": "PersonX and PersonY go out on a date",
+      "relation": "xEffect",
+      "tail": "and PersonY kiss"
+    },
+    {
+      "score": 0.4130133390426636,
+      "head": "PersonX and PersonY go out on a date",
+      "relation": "xAttr",
+      "tail": "romantic"
+    },
+    {
+      "score": 0.4117239713668823,
+      "head": "PersonX goes out on a blind date",
+      "relation": "xIntent",
+      "tail": "to be single"
+    },
+    {
+      "score": 0.4067612886428833,
+      "head": "PersonX asks a person out on a date",
+      "relation": "xIntent",
+      "tail": "to be more social"
+    },
+    {
+      "score": 0.40421801805496216,
+      "head": "PersonX asks her girlfriend to go on a date",
+      "relation": "xIntent",
+      "tail": "to be more social"
+    },
+    {
+      "score": 0.4024566411972046,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xEffect",
+      "tail": "is glad she went on the date"
+    },
+    {
+      "score": 0.4024566411972046,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xAttr",
+      "tail": "romantic"
+    },
+    {
+      "score": 0.40245652198791504,
+      "head": "PersonX had a great date with PersonY",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.4014977812767029,
+      "head": "PersonX is going to have a date",
+      "relation": "xIntent",
+      "tail": "to be attractive"
+    },
+    {
+      "score": 0.4014977812767029,
+      "head": "PersonX is going to have a date",
+      "relation": "xNeed",
+      "tail": "to ask someone out"
+    },
+    {
+      "score": 0.3993369936943054,
+      "head": "PersonX has a good date",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.3970344066619873,
+      "head": "PersonX asks PersonY out on a date",
+      "relation": "xAttr",
+      "tail": "a romantic"
+    },
+    {
+      "score": 0.39626967906951904,
+      "head": "PersonX is going on a date",
+      "relation": "xIntent",
+      "tail": "to be attractive"
+    },
+    {
+      "score": 0.39626961946487427,
+      "head": "PersonX is going on a date",
+      "relation": "xWant",
+      "tail": "to have a good time"
+    },
+    {
+      "score": 0.39626961946487427,
+      "head": "PersonX is going on a date",
+      "relation": "xNeed",
+      "tail": "to ask someone out"
+    },
+    {
+      "score": 0.39418160915374756,
+      "head": "PersonX agrees to go on a date",
+      "relation": "xEffect",
+      "tail": "and Michelle have a great time"
+    }
+  ],
+  "Really what did you do?": [],
+  "Got a limo, flowers, and chocolates.": [
+    {
+      "score": 0.430279016494751,
+      "head": "PersonX gives PersonY a box of chocolates",
+      "relation": "xIntent",
+      "tail": "to be nice to PersonY"
+    },
+    {
+      "score": 0.430279016494751,
+      "head": "PersonX gives PersonY a box of chocolates",
+      "relation": "xReact",
+      "tail": "generous"
+    },
+    {
+      "score": 0.4273102283477783,
+      "head": "PersonX buys a box of chocolates",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4233078956604004,
+      "head": "PersonX wants some chocolate",
+      "relation": "xEffect",
+      "tail": "gets a piece of chocolate"
+    },
+    {
+      "score": 0.41458022594451904,
+      "head": "PersonX gives another person a box of chocolates",
+      "relation": "xWant",
+      "tail": "to give more chocolates"
+    },
+    {
+      "score": 0.41458022594451904,
+      "head": "PersonX gives another person a box of chocolates",
+      "relation": "xReact",
+      "tail": "kind"
+    },
+    {
+      "score": 0.41458016633987427,
+      "head": "PersonX gives another person a box of chocolates",
+      "relation": "xIntent",
+      "tail": "to be kind"
+    },
+    {
+      "score": 0.39882200956344604,
+      "head": "PersonX gifts PersonY a teddy bear",
+      "relation": "xIntent",
+      "tail": "to show PersonY that he cares"
+    },
+    {
+      "score": 0.39732784032821655,
+      "head": "PersonX and PersonY buy flowers",
+      "relation": "xIntent",
+      "tail": "to show PersonY that he cares"
+    },
+    {
+      "score": 0.3930956721305847,
+      "head": "PersonX finds a box of chocolates",
+      "relation": "xEffect",
+      "tail": "is delighted"
+    },
+    {
+      "score": 0.3870830535888672,
+      "head": "PersonX gives a chocolate to PersonY",
+      "relation": "xIntent",
+      "tail": "to give PersonY a gift"
+    },
+    {
+      "score": 0.38708293437957764,
+      "head": "PersonX gives a chocolate to PersonY",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.3839561343193054,
+      "head": "PersonX buys chocolate for PersonY",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.38395607471466064,
+      "head": "PersonX buys chocolate for PersonY",
+      "relation": "xIntent",
+      "tail": "to be a good friend"
+    },
+    {
+      "score": 0.38395607471466064,
+      "head": "PersonX buys chocolate for PersonY",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.37912267446517944,
+      "head": "PersonX opens a box of chocolates",
+      "relation": "xEffect",
+      "tail": "gets chocolate on his face"
+    },
+    {
+      "score": 0.3776140809059143,
+      "head": "PersonX orders a chocolate",
+      "relation": "xReact",
+      "tail": "hungry"
+    },
+    {
+      "score": 0.37749195098876953,
+      "head": "PersonX and PersonY give flowers",
+      "relation": "xReact",
+      "tail": "loved"
+    },
+    {
+      "score": 0.3765435218811035,
+      "head": "PersonX gives PersonY chocolate",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.37635958194732666,
+      "head": "PersonX receives a basket of flowers",
+      "relation": "xReact",
+      "tail": "pleased"
+    }
+  ]
+}

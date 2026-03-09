@@ -1,0 +1,558 @@
+{
+  "I literally slept the entire day today.": [
+    {
+      "score": 0.5163366198539734,
+      "head": "PersonX has slept during the day",
+      "relation": "xIntent",
+      "tail": "to get a good night's sleep"
+    },
+    {
+      "score": 0.5163366198539734,
+      "head": "PersonX has slept during the day",
+      "relation": "xReact",
+      "tail": "rested"
+    },
+    {
+      "score": 0.4547993540763855,
+      "head": "PersonX spends all day in bed",
+      "relation": "xReact",
+      "tail": "miserable"
+    },
+    {
+      "score": 0.4547992944717407,
+      "head": "PersonX spends all day in bed",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.4434954524040222,
+      "head": "PersonX sleeps during the day",
+      "relation": "xIntent",
+      "tail": "to get enough sleep"
+    },
+    {
+      "score": 0.431621789932251,
+      "head": "PersonX has already slept through the night",
+      "relation": "xReact",
+      "tail": "peaceful"
+    },
+    {
+      "score": 0.42911720275878906,
+      "head": "PersonX sleeps the whole night",
+      "relation": "xAttr",
+      "tail": "a good sleeper"
+    },
+    {
+      "score": 0.42911720275878906,
+      "head": "PersonX sleeps the whole night",
+      "relation": "xEffect",
+      "tail": "is rested"
+    },
+    {
+      "score": 0.4291171431541443,
+      "head": "PersonX sleeps the whole night",
+      "relation": "xEffect",
+      "tail": "gets more sleep"
+    },
+    {
+      "score": 0.426244854927063,
+      "head": "PersonX took sleeping pills",
+      "relation": "xIntent",
+      "tail": "to be relaxed"
+    },
+    {
+      "score": 0.41570019721984863,
+      "head": "PersonX finally sleeps well",
+      "relation": "xAttr",
+      "tail": "a good sleeper"
+    },
+    {
+      "score": 0.4153292179107666,
+      "head": "PersonX never sleeps in the morning",
+      "relation": "xReact",
+      "tail": "exhausted"
+    },
+    {
+      "score": 0.41303521394729614,
+      "head": "PersonX stays in bed all day",
+      "relation": "xEffect",
+      "tail": "doesn’t go to school"
+    },
+    {
+      "score": 0.4049133062362671,
+      "head": "PersonX finds it very hard to sleep",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.4034348726272583,
+      "head": "PersonX sleeps in on weekends",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.40247905254364014,
+      "head": "PersonX feels better after a nap",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4021710753440857,
+      "head": "PersonX finally went to sleep",
+      "relation": "xIntent",
+      "tail": "to be rested"
+    },
+    {
+      "score": 0.4021710753440857,
+      "head": "PersonX finally went to sleep",
+      "relation": "xReact",
+      "tail": "refreshed"
+    },
+    {
+      "score": 0.4021710157394409,
+      "head": "PersonX finally went to sleep",
+      "relation": "xEffect",
+      "tail": "slept well"
+    },
+    {
+      "score": 0.4016372561454773,
+      "head": "PersonX feels like going to bed",
+      "relation": "xEffect",
+      "tail": "goes to bed"
+    }
+  ],
+  "Why did you waste an entire work day?": [
+    {
+      "score": 0.43194127082824707,
+      "head": "PersonX misses a day's work",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.4300088882446289,
+      "head": "PersonX regrets having to go to work",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4255025386810303,
+      "head": "PersonX got bored at work",
+      "relation": "xAttr",
+      "tail": "restless"
+    },
+    {
+      "score": 0.4255024194717407,
+      "head": "PersonX got bored at work",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.40238142013549805,
+      "head": "PersonX has a day off from work",
+      "relation": "xEffect",
+      "tail": "has a nice day off"
+    },
+    {
+      "score": 0.40000396966934204,
+      "head": "PersonX feels it was all a waste of time",
+      "relation": "xEffect",
+      "tail": "gets depressed"
+    },
+    {
+      "score": 0.3927549123764038,
+      "head": "PersonX takes two days off work",
+      "relation": "xAttr",
+      "tail": "irresponsible"
+    },
+    {
+      "score": 0.39173877239227295,
+      "head": "PersonX was busy day and night",
+      "relation": "xWant",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.3870135545730591,
+      "head": "PersonX has a lazy day",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.38364559412002563,
+      "head": "PersonX saves the day at work",
+      "relation": "xAttr",
+      "tail": "competent"
+    },
+    {
+      "score": 0.38364559412002563,
+      "head": "PersonX saves the day at work",
+      "relation": "xEffect",
+      "tail": "is praised by his boss"
+    },
+    {
+      "score": 0.38344597816467285,
+      "head": "PersonX spends a couple of hours at work",
+      "relation": "xAttr",
+      "tail": "efficient"
+    },
+    {
+      "score": 0.38344597816467285,
+      "head": "PersonX spends a couple of hours at work",
+      "relation": "xAttr",
+      "tail": "hardworking"
+    },
+    {
+      "score": 0.38344597816467285,
+      "head": "PersonX spends a couple of hours at work",
+      "relation": "xIntent",
+      "tail": "to be efficient"
+    },
+    {
+      "score": 0.38344597816467285,
+      "head": "PersonX spends a couple of hours at work",
+      "relation": "xAttr",
+      "tail": "reliable"
+    },
+    {
+      "score": 0.3826165795326233,
+      "head": "PersonX has a bad day at work",
+      "relation": "xAttr",
+      "tail": "negative"
+    },
+    {
+      "score": 0.3820745348930359,
+      "head": "PersonX is lazy at work",
+      "relation": "xReact",
+      "tail": "lazy"
+    },
+    {
+      "score": 0.3820745348930359,
+      "head": "PersonX is lazy at work",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.37987184524536133,
+      "head": "PersonX gets the day off from work",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.3773611783981323,
+      "head": "PersonX spent the whole day at the street corner",
+      "relation": "xEffect",
+      "tail": "is exhausted"
+    }
+  ],
+  "I was out at the game last night.": [
+    {
+      "score": 0.42547065019607544,
+      "head": "PersonX went to a baseball game",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.42547065019607544,
+      "head": "PersonX went to a baseball game",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.42222481966018677,
+      "head": "PersonX lost a baseball game",
+      "relation": "xAttr",
+      "tail": "sad"
+    },
+    {
+      "score": 0.38217633962631226,
+      "head": "PersonX was too tired to go out",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.3631027340888977,
+      "head": "PersonX was not there that night",
+      "relation": "xEffect",
+      "tail": "did not witness the crime"
+    },
+    {
+      "score": 0.3631027340888977,
+      "head": "PersonX was not there that night",
+      "relation": "xEffect",
+      "tail": "did not attend the party"
+    },
+    {
+      "score": 0.36031967401504517,
+      "head": "PersonX was out of town",
+      "relation": "xEffect",
+      "tail": "was not at the meeting"
+    },
+    {
+      "score": 0.3589778542518616,
+      "head": "PersonX and PersonY go to a baseball game",
+      "relation": "xIntent",
+      "tail": "to be a part of a team"
+    },
+    {
+      "score": 0.3589778542518616,
+      "head": "PersonX and PersonY go to a baseball game",
+      "relation": "xEffect",
+      "tail": "and PersonY are friends"
+    },
+    {
+      "score": 0.3589778542518616,
+      "head": "PersonX and PersonY go to a baseball game",
+      "relation": "xNeed",
+      "tail": "to have a ticket"
+    },
+    {
+      "score": 0.35635948181152344,
+      "head": "PersonX goes out for the night",
+      "relation": "xEffect",
+      "tail": "meets a girl"
+    },
+    {
+      "score": 0.35635948181152344,
+      "head": "PersonX goes out for the night",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.35411393642425537,
+      "head": "PersonX went out for a walk",
+      "relation": "xIntent",
+      "tail": "to enjoy the day"
+    },
+    {
+      "score": 0.35229140520095825,
+      "head": "PersonX was busy day and night",
+      "relation": "xWant",
+      "tail": "to relax"
+    }
+  ],
+  "That's not really an excuse though to sleep in.": [
+    {
+      "score": 0.4160314202308655,
+      "head": "PersonX is afraid of going to bed",
+      "relation": "xReact",
+      "tail": "frightened"
+    },
+    {
+      "score": 0.3986421823501587,
+      "head": "PersonX makes up an excuse to stay home",
+      "relation": "xIntent",
+      "tail": "to be alone"
+    },
+    {
+      "score": 0.3950275182723999,
+      "head": "PersonX finds a good excuse",
+      "relation": "xEffect",
+      "tail": "gets out of trouble"
+    },
+    {
+      "score": 0.38033562898635864,
+      "head": "PersonX decides to sleep in",
+      "relation": "xEffect",
+      "tail": "gets up late"
+    },
+    {
+      "score": 0.3696737289428711,
+      "head": "PersonX gets caught sleeping",
+      "relation": "xEffect",
+      "tail": "is punished"
+    },
+    {
+      "score": 0.36661767959594727,
+      "head": "PersonX took sleeping pills",
+      "relation": "xIntent",
+      "tail": "to be relaxed"
+    },
+    {
+      "score": 0.36558640003204346,
+      "head": "PersonX had a good excuse",
+      "relation": "xIntent",
+      "tail": "to avoid punishment"
+    },
+    {
+      "score": 0.3649395704269409,
+      "head": "PersonX has already slept through the night",
+      "relation": "xReact",
+      "tail": "peaceful"
+    },
+    {
+      "score": 0.36400771141052246,
+      "head": "PersonX likes to sleep late",
+      "relation": "xIntent",
+      "tail": "to have more time to sleep"
+    },
+    {
+      "score": 0.36051350831985474,
+      "head": "PersonX lies about sleepwalking",
+      "relation": "xEffect",
+      "tail": "is accused of lying"
+    },
+    {
+      "score": 0.36051350831985474,
+      "head": "PersonX lies about sleepwalking",
+      "relation": "xAttr",
+      "tail": "a liar"
+    },
+    {
+      "score": 0.36045992374420166,
+      "head": "PersonX finds out that he can't sleep",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.35823798179626465,
+      "head": "PersonX pretends to be sleeping",
+      "relation": "xIntent",
+      "tail": "to avoid being disturbed"
+    },
+    {
+      "score": 0.3549938201904297,
+      "head": "PersonX sleeps in on weekends",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.35273146629333496,
+      "head": "PersonX takes some sleeping pills",
+      "relation": "xIntent",
+      "tail": "to sleep"
+    },
+    {
+      "score": 0.35273146629333496,
+      "head": "PersonX takes some sleeping pills",
+      "relation": "xEffect",
+      "tail": "sleeps through the night"
+    },
+    {
+      "score": 0.35216736793518066,
+      "head": "PersonX sleeps through his alarm",
+      "relation": "xAttr",
+      "tail": "lazy"
+    }
+  ],
+  "Well I got home at like 2 am and there was no way to get any sleep.": [
+    {
+      "score": 0.4540276527404785,
+      "head": "PersonX doesn't get any sleep",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.4540276527404785,
+      "head": "PersonX doesn't get any sleep",
+      "relation": "xAttr",
+      "tail": "restless"
+    },
+    {
+      "score": 0.453954815864563,
+      "head": "PersonX gets more than five hours of sleep",
+      "relation": "xIntent",
+      "tail": "to be rested"
+    },
+    {
+      "score": 0.453954815864563,
+      "head": "PersonX gets more than five hours of sleep",
+      "relation": "xEffect",
+      "tail": "feels rested"
+    },
+    {
+      "score": 0.4493330121040344,
+      "head": "PersonX sleeps for an hour",
+      "relation": "xIntent",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.44779884815216064,
+      "head": "PersonX gets no sleep",
+      "relation": "xAttr",
+      "tail": "lazy"
+    },
+    {
+      "score": 0.4454464912414551,
+      "head": "PersonX can't have a good sleep",
+      "relation": "xReact",
+      "tail": "irritated"
+    },
+    {
+      "score": 0.44544631242752075,
+      "head": "PersonX can't have a good sleep",
+      "relation": "xAttr",
+      "tail": "restless"
+    },
+    {
+      "score": 0.44318199157714844,
+      "head": "PersonX doesn't get sleep",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.43876850605010986,
+      "head": "PersonX doesn't enjoy sleep",
+      "relation": "xAttr",
+      "tail": "restless"
+    },
+    {
+      "score": 0.43672049045562744,
+      "head": "PersonX has slept during the day",
+      "relation": "xReact",
+      "tail": "rested"
+    },
+    {
+      "score": 0.43672049045562744,
+      "head": "PersonX has slept during the day",
+      "relation": "xIntent",
+      "tail": "to get a good night's sleep"
+    },
+    {
+      "score": 0.43634843826293945,
+      "head": "PersonX doesn’t get much sleep",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.4358184337615967,
+      "head": "PersonX likes to sleep late",
+      "relation": "xIntent",
+      "tail": "to have more time to sleep"
+    },
+    {
+      "score": 0.43549054861068726,
+      "head": "PersonX doesn’t sleep very well",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.433282732963562,
+      "head": "PersonX doesn't sleep much",
+      "relation": "xWant",
+      "tail": "to sleep more"
+    },
+    {
+      "score": 0.43240177631378174,
+      "head": "PersonX can't go to sleep",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.43234121799468994,
+      "head": "PersonX finds it very hard to sleep",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.43233156204223633,
+      "head": "PersonX went to sleep",
+      "relation": "xReact",
+      "tail": "refreshed"
+    },
+    {
+      "score": 0.43102067708969116,
+      "head": "PersonX can't get to sleep",
+      "relation": "xReact",
+      "tail": "frustrated"
+    }
+  ]
+}

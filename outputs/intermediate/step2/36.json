@@ -1,0 +1,53 @@
+{
+  "dialogue_id": "Sydney shot the ball in the goal. Sydney scored the winning goal for the team.",
+  "original_nodes": [
+    "overtime",
+    "ball",
+    "joe",
+    "corner"
+  ],
+  "refined_nodes": [
+    "overtime",
+    "ball",
+    "person_named_joe",
+    "corner"
+  ],
+  "mapping": {
+    "overtime": "overtime",
+    "ball": "ball",
+    "joe": "person_named_joe",
+    "corner": "corner"
+  },
+  "edges": [
+    {
+      "source": "ball",
+      "target": "round",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "ball",
+      "target": "toy",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "right_angle",
+      "target": "corner",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dust",
+      "target": "corner",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "corner",
+      "target": "edge",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "joes/n",
+      "target": "person_named_joe",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

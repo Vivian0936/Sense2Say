@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: I just got elected to be the President of the club.\nS2: Wow, that's amazing. What is your role?\nS1: I provide financial support to the members.",
+  "central_words": [
+    "president",
+    "club",
+    "amazing_role",
+    "position",
+    "financial_aspect",
+    "support_role",
+    "club_member"
+  ],
+  "selected_inference_edges": [
+    "pizza ─[/r/Desires]→ to_eat_pizza",
+    "pizza ─[/r/HasReaction]→ happy",
+    "pizza ─[/r/HasReaction]→ satisfied"
+  ],
+  "hints": [
+    "Pizza often comes from a desire to to eat pizza.",
+    "Pizza often makes people feel happy.",
+    "Pizza often makes people feel satisfied."
+  ],
+  "response": "That's impressive! With your financial support, the club can do great things. Maybe you can treat the team to a pizza party to celebrate?"
+}

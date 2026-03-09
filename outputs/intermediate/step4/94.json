@@ -1,0 +1,33 @@
+{
+  "dialogue_context": "S1: I love to gossip.\nS2: That's fine as long you are not talking about me.\nS1: I wasn't talking about you but I had something that I wanted to tell Lee.\nS2: Something confidential?\nS1: I leaned towards Lee with a secret that we were not supposed to tell.",
+  "central_words": [
+    "fine",
+    "Lee",
+    "confidential_information",
+    "secret_information"
+  ],
+  "final_edges": [
+    "secret_information ─[/r/HasProperty]→ sensitive",
+    "secret_information ─[/r/LeadsTo]→ is_shocked",
+    "secret_information ─[/r/LeadsTo]→ tells_PersonY_about_his_secret",
+    "secret_information ─[/r/Desires]→ to_talk_about_secrets",
+    "secret_information ─[/r/Desires]→ to_tell_PersonY_about_his_secrets",
+    "secret_information ─[/r/LeadsTo]→ finds_out_that_PersonY_can_keep_a_secret",
+    "secret_information ─[/r/HasProperty]→ trustworthy",
+    "secret_information ─[/r/HasProperty]→ honest",
+    "secret_information ─[/r/Desires]→ to_keep_a_secret",
+    "secret_information ─[/r/LeadsTo]→ is_trusted",
+    "secret_information ─[/r/Desires]→ to_be_a_trustworthy_person",
+    "secret_information ─[/r/LeadsTo]→ is_grateful_to_PersonY",
+    "secret_information ─[/r/LeadsTo]→ told_PersonY_about_the_secret",
+    "secret_information ─[/r/Desires]→ to_tell_someone_a_secret",
+    "confidential_information ─[/r/Desires]→ to_be_trusted",
+    "secret_information ─[/r/HasReaction]→ confident",
+    "secret_information ─[/r/HasProperty]→ dishonest",
+    "secret_information ─[/r/LeadsTo]→ is_embarrassed",
+    "secret_information ─[/r/HasProperty]→ a_bad_boy",
+    "secret_information ─[/r/HasReaction]→ confident",
+    "secret_information ─[/r/HasReaction]→ vulnerable",
+    "secret_information ─[/r/Desires]→ to_keep_the_secret"
+  ]
+}

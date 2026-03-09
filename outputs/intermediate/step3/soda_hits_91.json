@@ -1,0 +1,218 @@
+{
+  "I need to get to bed asap. I've got to sleep.": [
+    {
+      "score": 0.4602924585342407,
+      "head": "PersonX go to bed",
+      "relation": "xAttr",
+      "tail": "tired"
+    },
+    {
+      "score": 0.4580375552177429,
+      "head": "PersonX, having had enough, goes to sleep",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.4531397223472595,
+      "head": "PersonX and PersonY go to bed early",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.44207191467285156,
+      "head": "PersonX mentions going to bed early",
+      "relation": "xEffect",
+      "tail": "gets a good night’s sleep"
+    },
+    {
+      "score": 0.43206048011779785,
+      "head": "PersonX is going to bed",
+      "relation": "xAttr",
+      "tail": "a good sleeper"
+    },
+    {
+      "score": 0.43206048011779785,
+      "head": "PersonX is going to bed",
+      "relation": "xAttr",
+      "tail": "tired"
+    },
+    {
+      "score": 0.4147605299949646,
+      "head": "PersonX is going to bed early",
+      "relation": "xEffect",
+      "tail": "sleeps well"
+    },
+    {
+      "score": 0.41048169136047363,
+      "head": "PersonX got to bed late",
+      "relation": "xEffect",
+      "tail": "is reprimanded by his mother"
+    },
+    {
+      "score": 0.4039198160171509,
+      "head": "PersonX let's PersonY sleep in the bed",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.4038577675819397,
+      "head": "PersonX starts going to bed early",
+      "relation": "xEffect",
+      "tail": "sleeps better"
+    },
+    {
+      "score": 0.40341001749038696,
+      "head": "PersonX thinks about going to bed",
+      "relation": "xIntent",
+      "tail": "to sleep"
+    },
+    {
+      "score": 0.4010637402534485,
+      "head": "PersonX goes to bed on time",
+      "relation": "xIntent",
+      "tail": "to be rested for school"
+    },
+    {
+      "score": 0.4010637402534485,
+      "head": "PersonX goes to bed on time",
+      "relation": "xEffect",
+      "tail": "has a good night’s sleep"
+    },
+    {
+      "score": 0.3988826870918274,
+      "head": "PersonX goes off to bed",
+      "relation": "xReact",
+      "tail": "safe"
+    },
+    {
+      "score": 0.3931436538696289,
+      "head": "PersonX won't sleep tonight",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.39314359426498413,
+      "head": "PersonX won't sleep tonight",
+      "relation": "xEffect",
+      "tail": "is sleepless"
+    },
+    {
+      "score": 0.39314359426498413,
+      "head": "PersonX won't sleep tonight",
+      "relation": "xEffect",
+      "tail": "is restless"
+    },
+    {
+      "score": 0.3884633183479309,
+      "head": "PersonX looks forward to going to bed",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.38599109649658203,
+      "head": "PersonX gets up from bed",
+      "relation": "xIntent",
+      "tail": "to be awake"
+    },
+    {
+      "score": 0.38306331634521484,
+      "head": "PersonX finally goes to bed",
+      "relation": "xEffect",
+      "tail": "sleeps"
+    }
+  ],
+  "You look terrible!": [
+    {
+      "score": 0.3740154504776001,
+      "head": "PersonX looks bad",
+      "relation": "xAttr",
+      "tail": "weak"
+    },
+    {
+      "score": 0.3593969941139221,
+      "head": "PersonX says \"I am a terrible person.\"",
+      "relation": "xAttr",
+      "tail": "self-centered"
+    },
+    {
+      "score": 0.35512882471084595,
+      "head": "PersonX looks pale",
+      "relation": "xAttr",
+      "tail": "sick"
+    }
+  ],
+  "Yeah, I've been drinking all night and I can barely keep my eyes open now. I'm going straight to bed.": [
+    {
+      "score": 0.4288700819015503,
+      "head": "PersonX has too much to drink in the morning",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.3822387456893921,
+      "head": "PersonX falls asleep and PersonY drinks his cocktail",
+      "relation": "xIntent",
+      "tail": "to sleep and PersonY wants to drink"
+    },
+    {
+      "score": 0.3822387456893921,
+      "head": "PersonX falls asleep and PersonY drinks his cocktail",
+      "relation": "xIntent",
+      "tail": "to be rested and PersonY wants to have a drink.\n"
+    },
+    {
+      "score": 0.3680363893508911,
+      "head": "PersonX drinks nothing in the morning",
+      "relation": "xIntent",
+      "tail": "to start the day fresh"
+    },
+    {
+      "score": 0.3624831438064575,
+      "head": "PersonX, having had enough, goes to sleep",
+      "relation": "xReact",
+      "tail": "sleepy"
+    },
+    {
+      "score": 0.3596610426902771,
+      "head": "PersonX has a drink in the evening",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.35706424713134766,
+      "head": "PersonX has been drinking all day",
+      "relation": "xWant",
+      "tail": "to drink more"
+    },
+    {
+      "score": 0.35483992099761963,
+      "head": "PersonX finds it very hard to sleep",
+      "relation": "xReact",
+      "tail": "restless"
+    },
+    {
+      "score": 0.3540855646133423,
+      "head": "PersonX is on the verge of sleep",
+      "relation": "xEffect",
+      "tail": "is tired"
+    },
+    {
+      "score": 0.35393309593200684,
+      "head": "PersonX finds it hard to wake up in the morning",
+      "relation": "xReact",
+      "tail": "groggy"
+    },
+    {
+      "score": 0.35170674324035645,
+      "head": "PersonX drinks after midnight",
+      "relation": "xIntent",
+      "tail": "to be able to have fun"
+    },
+    {
+      "score": 0.3516917824745178,
+      "head": "PersonX stays awake late to study",
+      "relation": "xIntent",
+      "tail": "to be prepared for a test"
+    }
+  ]
+}

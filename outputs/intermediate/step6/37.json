@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: It is literally worrying how many pills I have to take.\nS2: What are those all for?\nS1: I am not sure myself. But I have to bring them all in to my doctor today so that he can figure out what's wrong with me.",
+  "central_words": [
+    "medication",
+    "agreement",
+    "physician"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_help_patient",
+    "doctor ─[/r/HasReaction]→ concerned",
+    "medication ─[/r/Desires]→ to_take_the_medication"
+  ],
+  "hints": [
+    "Doctor often comes from a desire to to help patient.",
+    "Doctor often makes people feel concerned.",
+    "Medication often comes from a desire to to take the medication."
+  ],
+  "response": "I can understand why you're worried. It's a big step to figure out what's going on with your health. You're doing the right thing by seeing the doctor."
+}

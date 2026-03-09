@@ -1,0 +1,302 @@
+{
+  "I'm so glad I joined these clubs and made some new friends": [
+    {
+      "score": 0.45963382720947266,
+      "head": "PersonX joins some clubs",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.4596337676048279,
+      "head": "PersonX joins some clubs",
+      "relation": "xIntent",
+      "tail": "to meet new people"
+    },
+    {
+      "score": 0.433978796005249,
+      "head": "PersonX and PersonY join a club",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4339786767959595,
+      "head": "PersonX and PersonY join a club",
+      "relation": "xReact",
+      "tail": "popular"
+    },
+    {
+      "score": 0.4339786767959595,
+      "head": "PersonX and PersonY join a club",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.4069560170173645,
+      "head": "PersonX wants to join PersonY's club",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.40182340145111084,
+      "head": "PersonX sets up a club",
+      "relation": "xIntent",
+      "tail": "to make money"
+    },
+    {
+      "score": 0.3930819630622864,
+      "head": "PersonX starts a club",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    },
+    {
+      "score": 0.39307987689971924,
+      "head": "PersonX visits a club",
+      "relation": "xIntent",
+      "tail": "to meet new people"
+    },
+    {
+      "score": 0.39271843433380127,
+      "head": "PersonX is active in clubs",
+      "relation": "xIntent",
+      "tail": "to be popular"
+    },
+    {
+      "score": 0.39045172929763794,
+      "head": "PersonX makes new friends",
+      "relation": "xEffect",
+      "tail": "is popular"
+    },
+    {
+      "score": 0.38635367155075073,
+      "head": "PersonX finds new friends",
+      "relation": "xAttr",
+      "tail": "a nice person"
+    },
+    {
+      "score": 0.3800666928291321,
+      "head": "PersonX raves at the club",
+      "relation": "xIntent",
+      "tail": "to have fun"
+    },
+    {
+      "score": 0.37835395336151123,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.37835395336151123,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.37835395336151123,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xEffect",
+      "tail": "and the friend are reconciled"
+    },
+    {
+      "score": 0.37835371494293213,
+      "head": "PersonX is glad to see a former friend",
+      "relation": "xWant",
+      "tail": "to see the friend again"
+    },
+    {
+      "score": 0.37713783979415894,
+      "head": "PersonX enters a club",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    },
+    {
+      "score": 0.37477409839630127,
+      "head": "PersonX enjoys his clubbing experience",
+      "relation": "xReact",
+      "tail": "energized"
+    },
+    {
+      "score": 0.37186503410339355,
+      "head": "PersonX invites PersonY to club",
+      "relation": "xEffect",
+      "tail": "has a good time"
+    }
+  ],
+  "It's good to know people at school so you can have fun and meet new people": [
+    {
+      "score": 0.4907188415527344,
+      "head": "PersonX and PersonY meet at school",
+      "relation": "xEffect",
+      "tail": "and PersonY become friends"
+    },
+    {
+      "score": 0.4647718667984009,
+      "head": "PersonX and PersonY have fun in school",
+      "relation": "xWant",
+      "tail": "to be a student"
+    },
+    {
+      "score": 0.44468533992767334,
+      "head": "PersonX met PersonY on the way to school",
+      "relation": "xEffect",
+      "tail": "is introduced to PersonY"
+    },
+    {
+      "score": 0.44468533992767334,
+      "head": "PersonX met PersonY on the way to school",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.41151732206344604,
+      "head": "PersonX meets PersonY on the first day of school",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.4040197730064392,
+      "head": "PersonX starts at a new school",
+      "relation": "xAttr",
+      "tail": "studious"
+    },
+    {
+      "score": 0.4040197730064392,
+      "head": "PersonX starts at a new school",
+      "relation": "xEffect",
+      "tail": "makes friends"
+    },
+    {
+      "score": 0.40194618701934814,
+      "head": "PersonX joins a new school",
+      "relation": "xIntent",
+      "tail": "to fit in"
+    },
+    {
+      "score": 0.40194618701934814,
+      "head": "PersonX joins a new school",
+      "relation": "xAttr",
+      "tail": "confident"
+    },
+    {
+      "score": 0.40076708793640137,
+      "head": "PersonX thinks about going to school",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.39114129543304443,
+      "head": "PersonX talks about school",
+      "relation": "xAttr",
+      "tail": "knowledgeable"
+    },
+    {
+      "score": 0.39114129543304443,
+      "head": "PersonX talks about school",
+      "relation": "xReact",
+      "tail": "worried"
+    },
+    {
+      "score": 0.39114129543304443,
+      "head": "PersonX talks about school",
+      "relation": "xIntent",
+      "tail": "to be a good student"
+    },
+    {
+      "score": 0.3904089331626892,
+      "head": "PersonX starts to like school",
+      "relation": "xWant",
+      "tail": "to get good grades"
+    },
+    {
+      "score": 0.3904089331626892,
+      "head": "PersonX starts to like school",
+      "relation": "xIntent",
+      "tail": "to do well in school"
+    },
+    {
+      "score": 0.38929450511932373,
+      "head": "PersonX arrives at a new school",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.38929450511932373,
+      "head": "PersonX arrives at a new school",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.38406533002853394,
+      "head": "PersonX and PersonY get ready for school",
+      "relation": "xWant",
+      "tail": "to go to school"
+    },
+    {
+      "score": 0.382867693901062,
+      "head": "PersonX meets a friend from high school",
+      "relation": "xEffect",
+      "tail": "and his friend have a good time"
+    },
+    {
+      "score": 0.3811802268028259,
+      "head": "PersonX attends a new school",
+      "relation": "xEffect",
+      "tail": "gets good grades"
+    }
+  ],
+  "Yeah, I don't know why I was so shy at first but now I am having a good time": [
+    {
+      "score": 0.44083207845687866,
+      "head": "PersonX feels shy when talking to PersonY",
+      "relation": "xReact",
+      "tail": "nervous"
+    },
+    {
+      "score": 0.43627989292144775,
+      "head": "PersonX is shy about new things",
+      "relation": "xAttr",
+      "tail": "insecure"
+    },
+    {
+      "score": 0.43585848808288574,
+      "head": "PersonX helps PersonY overcome her shyness",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.4142833948135376,
+      "head": "PersonX is shy in social situations",
+      "relation": "xReact",
+      "tail": "embarrassed"
+    },
+    {
+      "score": 0.4142833948135376,
+      "head": "PersonX is shy in social situations",
+      "relation": "xReact",
+      "tail": "uncomfortable"
+    },
+    {
+      "score": 0.4080960750579834,
+      "head": "PersonX acts shy",
+      "relation": "xAttr",
+      "tail": "timid"
+    },
+    {
+      "score": 0.388797402381897,
+      "head": "PersonX claims to be shy",
+      "relation": "xAttr",
+      "tail": "modest"
+    },
+    {
+      "score": 0.3734758496284485,
+      "head": "PersonX is too shy to answer the phone",
+      "relation": "xReact",
+      "tail": "uncomfortable"
+    },
+    {
+      "score": 0.36217647790908813,
+      "head": "PersonX is no longer shy",
+      "relation": "xAttr",
+      "tail": "confident"
+    }
+  ]
+}

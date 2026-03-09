@@ -1,0 +1,111 @@
+{
+  "dialogue_id": "Robin and their friends shop around a busy store. Robin takes all the items they want to the counter and waits in line.",
+  "zero_hop_nodes": [
+    "walmart",
+    "friend",
+    "cart",
+    "item",
+    "counter",
+    "line"
+  ],
+  "nodes": [
+    "vehicle",
+    "confiding",
+    "dog",
+    "line",
+    "coast",
+    "supermarket",
+    "counter",
+    "verse",
+    "walmart",
+    "talk",
+    "kitchen",
+    "straight",
+    "item",
+    "working_on",
+    "toy",
+    "price",
+    "friend",
+    "counting",
+    "plate",
+    "cartwright/n",
+    "cart"
+  ],
+  "edges": [
+    {
+      "source": "confiding",
+      "target": "friend",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "line",
+      "target": "straight",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "coast",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "line",
+      "target": "verse",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "counter",
+      "target": "kitchen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "counter",
+      "target": "counting",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "counter",
+      "target": "working_on",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "talk",
+      "target": "friend",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "item",
+      "target": "price",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "item",
+      "target": "toy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "item",
+      "target": "plate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cartwright/n",
+      "target": "cart",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cart",
+      "target": "supermarket",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "cart",
+      "target": "vehicle",
+      "label": "/r/IsA"
+    }
+  ]
+}

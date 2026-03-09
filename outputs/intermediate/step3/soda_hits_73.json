@@ -1,0 +1,260 @@
+{
+  "I spent several hours playing with the puppies at the shelter yesterday.": [
+    {
+      "score": 0.4355432987213135,
+      "head": "PersonX watches the puppies in the window",
+      "relation": "xEffect",
+      "tail": "is surprised by the puppies"
+    },
+    {
+      "score": 0.43304622173309326,
+      "head": "PersonX plays with dogs",
+      "relation": "xReact",
+      "tail": "playful"
+    },
+    {
+      "score": 0.4252222776412964,
+      "head": "PersonX bought a puppy",
+      "relation": "xEffect",
+      "tail": "is happy"
+    },
+    {
+      "score": 0.42257457971572876,
+      "head": "PersonX loses the puppies",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.4014005661010742,
+      "head": "PersonX comes home with a new puppy",
+      "relation": "xIntent",
+      "tail": "to have a pet"
+    },
+    {
+      "score": 0.3968818187713623,
+      "head": "PersonX babysits PersonY's dog",
+      "relation": "xEffect",
+      "tail": "learns to be a dog owner"
+    },
+    {
+      "score": 0.3943096399307251,
+      "head": "PersonX trains a puppy",
+      "relation": "xIntent",
+      "tail": "to help the puppy"
+    },
+    {
+      "score": 0.38817453384399414,
+      "head": "PersonX raises two puppies with PersonY",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.38817453384399414,
+      "head": "PersonX raises two puppies with PersonY",
+      "relation": "xEffect",
+      "tail": "gets to take care of the puppies"
+    },
+    {
+      "score": 0.38817453384399414,
+      "head": "PersonX raises two puppies with PersonY",
+      "relation": "xAttr",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.38817453384399414,
+      "head": "PersonX raises two puppies with PersonY",
+      "relation": "xWant",
+      "tail": "to raise a family"
+    },
+    {
+      "score": 0.38817447423934937,
+      "head": "PersonX raises two puppies with PersonY",
+      "relation": "xIntent",
+      "tail": "to be a good mother"
+    },
+    {
+      "score": 0.3878304362297058,
+      "head": "PersonX asks for a puppy",
+      "relation": "xIntent",
+      "tail": "to be a family pet"
+    },
+    {
+      "score": 0.3848034143447876,
+      "head": "PersonX and PersonY visit an animal shelter",
+      "relation": "xReact",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.38460856676101685,
+      "head": "PersonX has a puppy",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.38315051794052124,
+      "head": "PersonX plays with a dog",
+      "relation": "xAttr",
+      "tail": "friendly"
+    },
+    {
+      "score": 0.38315051794052124,
+      "head": "PersonX plays with a dog",
+      "relation": "xIntent",
+      "tail": "to be with a pet"
+    },
+    {
+      "score": 0.37837135791778564,
+      "head": "PersonX receives a puppy for Christmas",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.37573641538619995,
+      "head": "PersonX and PersonY get a puppy",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.3757363557815552,
+      "head": "PersonX and PersonY get a puppy",
+      "relation": "xIntent",
+      "tail": "to play with a puppy"
+    }
+  ],
+  "Did you find one to adopt?": [
+    {
+      "score": 0.5194580554962158,
+      "head": "PersonX adopts orphans",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.5194579362869263,
+      "head": "PersonX adopts orphans",
+      "relation": "xReact",
+      "tail": "fulfilled"
+    },
+    {
+      "score": 0.5048917531967163,
+      "head": "PersonX and PersonY adopt a baby",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5026519298553467,
+      "head": "PersonX and PersonY adopt a child",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.5026519298553467,
+      "head": "PersonX and PersonY adopt a child",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.5026519298553467,
+      "head": "PersonX and PersonY adopt a child",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.49840301275253296,
+      "head": "PersonX wants to adopt PersonY",
+      "relation": "xNeed",
+      "tail": "to want to adopt PersonY"
+    },
+    {
+      "score": 0.4915783405303955,
+      "head": "PersonX wants to adopt the baby",
+      "relation": "xAttr",
+      "tail": "nurturing"
+    },
+    {
+      "score": 0.4896881580352783,
+      "head": "PersonX decides to adopt",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.489687979221344,
+      "head": "PersonX decides to adopt",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.48809051513671875,
+      "head": "PersonX adopts a child from the Philippines",
+      "relation": "xAttr",
+      "tail": "caring"
+    },
+    {
+      "score": 0.48069775104522705,
+      "head": "PersonX has adopted many children",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.48031336069107056,
+      "head": "PersonX has adopted PersonY",
+      "relation": "xIntent",
+      "tail": "to take care of PersonY"
+    },
+    {
+      "score": 0.4778470993041992,
+      "head": "PersonX adopts a child with PersonY",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.4778470993041992,
+      "head": "PersonX adopts a child with PersonY",
+      "relation": "xNeed",
+      "tail": "to be in a relationship with PersonY"
+    },
+    {
+      "score": 0.4778470993041992,
+      "head": "PersonX adopts a child with PersonY",
+      "relation": "xIntent",
+      "tail": "to give PersonY a child"
+    },
+    {
+      "score": 0.4778470993041992,
+      "head": "PersonX adopts a child with PersonY",
+      "relation": "xWant",
+      "tail": "to be a mother"
+    },
+    {
+      "score": 0.4765945076942444,
+      "head": "PersonX adopts a baby",
+      "relation": "xIntent",
+      "tail": "to help someone"
+    },
+    {
+      "score": 0.4746164083480835,
+      "head": "PersonX and PersonY adopts orphan child",
+      "relation": "xAttr",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.47461628913879395,
+      "head": "PersonX and PersonY adopts orphan child",
+      "relation": "xIntent",
+      "tail": "to help the child"
+    }
+  ],
+  "I did, but it turns out Mom is allergic to dogs. She flared up at the dog hair on my clothes.": [
+    {
+      "score": 0.3844493627548218,
+      "head": "PersonX brought dog to a friend's house",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.3572924733161926,
+      "head": "PersonX babysits PersonY's dog",
+      "relation": "xEffect",
+      "tail": "learns to be a dog owner"
+    }
+  ]
+}

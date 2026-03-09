@@ -1,0 +1,284 @@
+{
+  "I decided to show off my cooking skills today. I love to cook!": [
+    {
+      "score": 0.4635400176048279,
+      "head": "PersonX wants to learn to cook",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.4585148096084595,
+      "head": "PersonX is learning to cook",
+      "relation": "xEffect",
+      "tail": "becomes a better cook"
+    },
+    {
+      "score": 0.45263415575027466,
+      "head": "PersonX knows a lot about cooking",
+      "relation": "xWant",
+      "tail": "to be a chef"
+    },
+    {
+      "score": 0.44495606422424316,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xAttr",
+      "tail": "good at cooking"
+    },
+    {
+      "score": 0.44495606422424316,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xIntent",
+      "tail": "to be the best cook"
+    },
+    {
+      "score": 0.44495606422424316,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xIntent",
+      "tail": "to cook for his family"
+    },
+    {
+      "score": 0.43196672201156616,
+      "head": "PersonX being a professional cook",
+      "relation": "xNeed",
+      "tail": "to be a good cook"
+    },
+    {
+      "score": 0.42626261711120605,
+      "head": "PersonX enjoys cooking",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.42286449670791626,
+      "head": "PersonX gets ready to cook",
+      "relation": "xEffect",
+      "tail": "cooks a delicious meal"
+    },
+    {
+      "score": 0.4157317280769348,
+      "head": "PersonX wonders if PersonY is a good cook",
+      "relation": "xWant",
+      "tail": "to try PersonY's cooking"
+    },
+    {
+      "score": 0.4092903733253479,
+      "head": "PersonX is cooking a meal",
+      "relation": "xEffect",
+      "tail": "makes a delicious meal"
+    },
+    {
+      "score": 0.40788185596466064,
+      "head": "PersonX enjoys cooking for PersonY",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.40788185596466064,
+      "head": "PersonX enjoys cooking for PersonY",
+      "relation": "xEffect",
+      "tail": "gets praised by PersonY"
+    },
+    {
+      "score": 0.40788185596466064,
+      "head": "PersonX enjoys cooking for PersonY",
+      "relation": "xIntent",
+      "tail": "to be liked by PersonY"
+    },
+    {
+      "score": 0.40788185596466064,
+      "head": "PersonX enjoys cooking for PersonY",
+      "relation": "xAttr",
+      "tail": "fun"
+    },
+    {
+      "score": 0.4059818983078003,
+      "head": "PersonX takes an interest in cooking",
+      "relation": "xNeed",
+      "tail": "to be interested in cooking"
+    },
+    {
+      "score": 0.40370577573776245,
+      "head": "PersonX is going to keep on cooking",
+      "relation": "xAttr",
+      "tail": "a good cook"
+    },
+    {
+      "score": 0.40370577573776245,
+      "head": "PersonX is going to keep on cooking",
+      "relation": "xEffect",
+      "tail": "gets better at cooking"
+    },
+    {
+      "score": 0.4024006128311157,
+      "head": "PersonX consults a good cookbook",
+      "relation": "xIntent",
+      "tail": "to be able to cook"
+    },
+    {
+      "score": 0.4024006128311157,
+      "head": "PersonX consults a good cookbook",
+      "relation": "xIntent",
+      "tail": "to prepare a meal"
+    }
+  ],
+  "Oh really? What did you make to show off your cooking skills?": [
+    {
+      "score": 0.5014169812202454,
+      "head": "PersonX knows a lot about cooking",
+      "relation": "xWant",
+      "tail": "to be a chef"
+    },
+    {
+      "score": 0.4834827780723572,
+      "head": "PersonX being a professional cook",
+      "relation": "xNeed",
+      "tail": "to be a good cook"
+    },
+    {
+      "score": 0.47546982765197754,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xIntent",
+      "tail": "to be the best cook"
+    },
+    {
+      "score": 0.47546982765197754,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xIntent",
+      "tail": "to cook for his family"
+    },
+    {
+      "score": 0.47546982765197754,
+      "head": "PersonX knows how to cook a lot of good dishes",
+      "relation": "xAttr",
+      "tail": "good at cooking"
+    },
+    {
+      "score": 0.4635031223297119,
+      "head": "PersonX wants to learn to cook",
+      "relation": "xReact",
+      "tail": "curious"
+    },
+    {
+      "score": 0.45846128463745117,
+      "head": "PersonX is learning to cook",
+      "relation": "xEffect",
+      "tail": "becomes a better cook"
+    },
+    {
+      "score": 0.44901198148727417,
+      "head": "PersonX consults a good cookbook",
+      "relation": "xIntent",
+      "tail": "to prepare a meal"
+    },
+    {
+      "score": 0.44901198148727417,
+      "head": "PersonX consults a good cookbook",
+      "relation": "xIntent",
+      "tail": "to be able to cook"
+    },
+    {
+      "score": 0.4469992518424988,
+      "head": "PersonX teaches personY how to cook",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.4469992518424988,
+      "head": "PersonX teaches personY how to cook",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4395979046821594,
+      "head": "PersonX wonders if PersonY is a good cook",
+      "relation": "xWant",
+      "tail": "to try PersonY's cooking"
+    },
+    {
+      "score": 0.436301589012146,
+      "head": "PersonX wants PersonY to cook something",
+      "relation": "xAttr",
+      "tail": "demanding"
+    },
+    {
+      "score": 0.43630146980285645,
+      "head": "PersonX wants PersonY to cook something",
+      "relation": "xIntent",
+      "tail": "to eat"
+    },
+    {
+      "score": 0.43482011556625366,
+      "head": "PersonX does some cooking",
+      "relation": "xWant",
+      "tail": "to cook"
+    },
+    {
+      "score": 0.43266117572784424,
+      "head": "PersonX learns about cooking",
+      "relation": "xIntent",
+      "tail": "to cook"
+    },
+    {
+      "score": 0.43266117572784424,
+      "head": "PersonX learns about cooking",
+      "relation": "xIntent",
+      "tail": "to be able to cook"
+    },
+    {
+      "score": 0.42929279804229736,
+      "head": "PersonX sees PersonY cooking",
+      "relation": "xWant",
+      "tail": "to eat"
+    },
+    {
+      "score": 0.42929279804229736,
+      "head": "PersonX sees PersonY cooking",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.42834436893463135,
+      "head": "PersonX is a good cook",
+      "relation": "xEffect",
+      "tail": "is appreciated by his family"
+    }
+  ],
+  "I made fish. It was really good!": [
+    {
+      "score": 0.4159521460533142,
+      "head": "PersonX and PersonY cook some fish",
+      "relation": "xAttr",
+      "tail": "good at cooking"
+    },
+    {
+      "score": 0.395860493183136,
+      "head": "PersonX prepares a fish for dinner",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.395860493183136,
+      "head": "PersonX prepares a fish for dinner",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3886115550994873,
+      "head": "PersonX learns to cook fish",
+      "relation": "xEffect",
+      "tail": "gains knowledge"
+    },
+    {
+      "score": 0.36225569248199463,
+      "head": "PersonX bought a fish",
+      "relation": "xReact",
+      "tail": "content"
+    },
+    {
+      "score": 0.35792219638824463,
+      "head": "PersonX enjoys the fish and chips",
+      "relation": "xAttr",
+      "tail": "a foodie"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "Would you like to help me bake a cake?": [
+    {
+      "score": 0.6384835839271545,
+      "head": "PersonX knows the recipe for cake",
+      "relation": "xAttr",
+      "tail": "a good cook"
+    },
+    {
+      "score": 0.6147493124008179,
+      "head": "PersonX wants to bake another cake",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.6024395227432251,
+      "head": "PersonX knows how to bake cakes",
+      "relation": "xIntent",
+      "tail": "to bake cakes"
+    },
+    {
+      "score": 0.5819507837295532,
+      "head": "PersonX bakes cakes for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.5760790109634399,
+      "head": "PersonX decides to bake a cake",
+      "relation": "xEffect",
+      "tail": "learns to bake a cake"
+    },
+    {
+      "score": 0.5729190111160278,
+      "head": "PersonX teaches PersonY how to bake a cake",
+      "relation": "xAttr",
+      "tail": "a good teacher"
+    },
+    {
+      "score": 0.5729190111160278,
+      "head": "PersonX teaches PersonY how to bake a cake",
+      "relation": "xIntent",
+      "tail": "to teach PersonY how to bake a cake"
+    },
+    {
+      "score": 0.5729187726974487,
+      "head": "PersonX teaches PersonY how to bake a cake",
+      "relation": "xAttr",
+      "tail": "helpful"
+    },
+    {
+      "score": 0.5725513696670532,
+      "head": "PersonX decided to bake a cake",
+      "relation": "xIntent",
+      "tail": "to be able to provide for her family"
+    },
+    {
+      "score": 0.5697315335273743,
+      "head": "PersonX knows how to make a cake",
+      "relation": "xIntent",
+      "tail": "to bake a cake"
+    },
+    {
+      "score": 0.5697314739227295,
+      "head": "PersonX knows how to make a cake",
+      "relation": "xAttr",
+      "tail": "talented"
+    },
+    {
+      "score": 0.5664188861846924,
+      "head": "PersonX bakes cakes",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5631070137023926,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xAttr",
+      "tail": "good at cooking"
+    },
+    {
+      "score": 0.5631070137023926,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xNeed",
+      "tail": "to be able to bake"
+    },
+    {
+      "score": 0.5631070137023926,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xNeed",
+      "tail": "to ask PersonY to help"
+    },
+    {
+      "score": 0.5631070137023926,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xAttr",
+      "tail": "talented"
+    },
+    {
+      "score": 0.5603811144828796,
+      "head": "PersonX tells PersonY that they will bake a cake",
+      "relation": "xIntent",
+      "tail": "to make a cake"
+    },
+    {
+      "score": 0.5603811144828796,
+      "head": "PersonX tells PersonY that they will bake a cake",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.5529172420501709,
+      "head": "PersonX continues to bake a cake",
+      "relation": "xAttr",
+      "tail": "a perfectionist"
+    },
+    {
+      "score": 0.5501532554626465,
+      "head": "PersonX bakes a cake for PersonY",
+      "relation": "xAttr",
+      "tail": "generous"
+    }
+  ],
+  "Sure what are we baking a cake for?": [
+    {
+      "score": 0.6103437542915344,
+      "head": "PersonX knows the recipe for cake",
+      "relation": "xAttr",
+      "tail": "a good cook"
+    },
+    {
+      "score": 0.5778629779815674,
+      "head": "PersonX bakes a cake for PersonY",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.5778629779815674,
+      "head": "PersonX bakes a cake for PersonY",
+      "relation": "xReact",
+      "tail": "joyful"
+    },
+    {
+      "score": 0.5739990472793579,
+      "head": "PersonX knows how to make a cake",
+      "relation": "xIntent",
+      "tail": "to bake a cake"
+    },
+    {
+      "score": 0.5739989280700684,
+      "head": "PersonX knows how to make a cake",
+      "relation": "xAttr",
+      "tail": "talented"
+    },
+    {
+      "score": 0.5739654302597046,
+      "head": "PersonX bakes cakes for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.5715648531913757,
+      "head": "PersonX wants to bake another cake",
+      "relation": "xReact",
+      "tail": "motivated"
+    },
+    {
+      "score": 0.5661593079566956,
+      "head": "PersonX knows how to bake cakes",
+      "relation": "xIntent",
+      "tail": "to bake cakes"
+    },
+    {
+      "score": 0.5587446689605713,
+      "head": "PersonX bakes cakes",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.5585064888000488,
+      "head": "PersonX decided to bake a cake",
+      "relation": "xIntent",
+      "tail": "to be able to provide for her family"
+    },
+    {
+      "score": 0.5573479533195496,
+      "head": "PersonX decides to bake a cake",
+      "relation": "xEffect",
+      "tail": "learns to bake a cake"
+    },
+    {
+      "score": 0.5521069169044495,
+      "head": "PersonX knows how to make cakes",
+      "relation": "xAttr",
+      "tail": "creative"
+    },
+    {
+      "score": 0.5506381988525391,
+      "head": "PersonX is preparing a cake",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.5474706292152405,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xAttr",
+      "tail": "good at cooking"
+    },
+    {
+      "score": 0.5474706292152405,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xNeed",
+      "tail": "to be able to bake"
+    },
+    {
+      "score": 0.5474705696105957,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xNeed",
+      "tail": "to ask PersonY to help"
+    },
+    {
+      "score": 0.5474705696105957,
+      "head": "PersonX and PersonY bake a cake",
+      "relation": "xAttr",
+      "tail": "talented"
+    },
+    {
+      "score": 0.5469096899032593,
+      "head": "PersonX bakes PersonY a cake",
+      "relation": "xNeed",
+      "tail": "to have baking ingredients"
+    },
+    {
+      "score": 0.5464630126953125,
+      "head": "PersonX tells PersonY that they will bake a cake",
+      "relation": "xReact",
+      "tail": "relaxed"
+    },
+    {
+      "score": 0.5464630126953125,
+      "head": "PersonX tells PersonY that they will bake a cake",
+      "relation": "xIntent",
+      "tail": "to make a cake"
+    }
+  ],
+  "I'm planning a surprise party for my mom.": [
+    {
+      "score": 0.5557172298431396,
+      "head": "PersonX puts on a party for her mom",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.5557172298431396,
+      "head": "PersonX puts on a party for her mom",
+      "relation": "xIntent",
+      "tail": "to show her mom how much she cares"
+    },
+    {
+      "score": 0.5101190209388733,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xWant",
+      "tail": "to make sure that everyone has a good time"
+    },
+    {
+      "score": 0.5101190209388733,
+      "head": "PersonX plans to have a surprise birthday party",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4944911599159241,
+      "head": "PersonX enjoys a surprise party",
+      "relation": "xWant",
+      "tail": "to throw a surprise party"
+    },
+    {
+      "score": 0.49306154251098633,
+      "head": "PersonX plans a surprise party for PersonY",
+      "relation": "xWant",
+      "tail": "to keep PersonY happy"
+    },
+    {
+      "score": 0.49306154251098633,
+      "head": "PersonX plans a surprise party for PersonY",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.4925784468650818,
+      "head": "PersonX plans for a surprise party",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.49257224798202515,
+      "head": "PersonX has set up a surprise party",
+      "relation": "xIntent",
+      "tail": "to surprise his friends"
+    },
+    {
+      "score": 0.4913509488105774,
+      "head": "PersonX has a surprise party for PersonY",
+      "relation": "xAttr",
+      "tail": "a good host"
+    },
+    {
+      "score": 0.4913509488105774,
+      "head": "PersonX has a surprise party for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.48164570331573486,
+      "head": "PersonX has a party at her house",
+      "relation": "xAttr",
+      "tail": "outgoing"
+    },
+    {
+      "score": 0.47620636224746704,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.47620636224746704,
+      "head": "PersonX makes a surprise birthday party for PersonY",
+      "relation": "xReact",
+      "tail": "pleased"
+    },
+    {
+      "score": 0.46100032329559326,
+      "head": "PersonX gives a surprise party",
+      "relation": "xIntent",
+      "tail": "to make everyone happy"
+    },
+    {
+      "score": 0.4591665267944336,
+      "head": "PersonX announces a surprise birthday party",
+      "relation": "xIntent",
+      "tail": "to make his friends happy"
+    },
+    {
+      "score": 0.4591415524482727,
+      "head": "PersonX organizes a surprise party for PersonY",
+      "relation": "xReact",
+      "tail": "excited"
+    },
+    {
+      "score": 0.4584312438964844,
+      "head": "PersonX gives PersonY a surprise party",
+      "relation": "xIntent",
+      "tail": "to make PersonY happy"
+    },
+    {
+      "score": 0.4564080834388733,
+      "head": "PersonX invites her mom to dinner",
+      "relation": "xAttr",
+      "tail": "kind"
+    },
+    {
+      "score": 0.4487820863723755,
+      "head": "PersonX throws a surprise party",
+      "relation": "xIntent",
+      "tail": "to make his friends happy"
+    }
+  ],
+  "That sounds like fun!": [
+    {
+      "score": 0.35144418478012085,
+      "head": "PersonX learns to have fun",
+      "relation": "xAttr",
+      "tail": "cool"
+    }
+  ],
+  "I already got the eggs, milk, flour, sugar, vanilla and the frosting.": [
+    {
+      "score": 0.3967909812927246,
+      "head": "PersonX brings me a bag of flour",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.3967909812927246,
+      "head": "PersonX brings me a bag of flour",
+      "relation": "xAttr",
+      "tail": "considerate"
+    },
+    {
+      "score": 0.3967909812927246,
+      "head": "PersonX brings me a bag of flour",
+      "relation": "xReact",
+      "tail": "grateful"
+    },
+    {
+      "score": 0.372397243976593,
+      "head": "PersonX opens a box of chocolates",
+      "relation": "xEffect",
+      "tail": "gets chocolate on his face"
+    },
+    {
+      "score": 0.3709367513656616,
+      "head": "PersonX knows the recipe for cake",
+      "relation": "xAttr",
+      "tail": "a good cook"
+    },
+    {
+      "score": 0.3623349070549011,
+      "head": "PersonX buys a box of chocolates",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.3619801998138428,
+      "head": "PersonX and PersonY buy an ice cream",
+      "relation": "xIntent",
+      "tail": "to buy an ice cream"
+    },
+    {
+      "score": 0.3604322075843811,
+      "head": "PersonX and PersonY order ice cream",
+      "relation": "xIntent",
+      "tail": "to enjoy a treat"
+    },
+    {
+      "score": 0.3604322075843811,
+      "head": "PersonX and PersonY order ice cream",
+      "relation": "xIntent",
+      "tail": "to spend time with PersonY"
+    },
+    {
+      "score": 0.3604322075843811,
+      "head": "PersonX and PersonY order ice cream",
+      "relation": "xWant",
+      "tail": "to eat ice cream"
+    },
+    {
+      "score": 0.357197642326355,
+      "head": "PersonX finds a box of chocolates",
+      "relation": "xEffect",
+      "tail": "is delighted"
+    },
+    {
+      "score": 0.3545546531677246,
+      "head": "PersonX gives PersonY a box of chocolates",
+      "relation": "xReact",
+      "tail": "generous"
+    },
+    {
+      "score": 0.3545546531677246,
+      "head": "PersonX gives PersonY a box of chocolates",
+      "relation": "xIntent",
+      "tail": "to be nice to PersonY"
+    },
+    {
+      "score": 0.35181134939193726,
+      "head": "PersonX orders one chocolate milkshake",
+      "relation": "xReact",
+      "tail": "happy"
+    }
+  ]
+}

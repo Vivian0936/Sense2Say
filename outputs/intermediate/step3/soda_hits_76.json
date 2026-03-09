@@ -1,0 +1,432 @@
+{
+  "I feel like nothing I say ever gets taken seriously.": [
+    {
+      "score": 0.4821286201477051,
+      "head": "PersonX takes things seriously",
+      "relation": "xReact",
+      "tail": "angry"
+    },
+    {
+      "score": 0.4821286201477051,
+      "head": "PersonX takes things seriously",
+      "relation": "xEffect",
+      "tail": "gets angry"
+    },
+    {
+      "score": 0.4819487929344177,
+      "head": "PersonX does not take seriously what PersonY says",
+      "relation": "xEffect",
+      "tail": "has a disagreement with PersonY"
+    },
+    {
+      "score": 0.4765270948410034,
+      "head": "PersonX doesn’t take life seriously",
+      "relation": "xIntent",
+      "tail": "to be carefree"
+    },
+    {
+      "score": 0.4765270948410034,
+      "head": "PersonX doesn’t take life seriously",
+      "relation": "xReact",
+      "tail": "amused"
+    },
+    {
+      "score": 0.4735721945762634,
+      "head": "PersonX takes everything seriously",
+      "relation": "xIntent",
+      "tail": "to succeed"
+    },
+    {
+      "score": 0.47357213497161865,
+      "head": "PersonX takes everything seriously",
+      "relation": "xIntent",
+      "tail": "to be a leader"
+    },
+    {
+      "score": 0.47357213497161865,
+      "head": "PersonX takes everything seriously",
+      "relation": "xEffect",
+      "tail": "is upset"
+    },
+    {
+      "score": 0.4722742438316345,
+      "head": "PersonX takes it seriously",
+      "relation": "xEffect",
+      "tail": "passes the exam"
+    },
+    {
+      "score": 0.4722742438316345,
+      "head": "PersonX takes it seriously",
+      "relation": "xEffect",
+      "tail": "becomes a better student"
+    },
+    {
+      "score": 0.45982038974761963,
+      "head": "PersonX had to take it seriously",
+      "relation": "xIntent",
+      "tail": "to be taken seriously"
+    },
+    {
+      "score": 0.45982038974761963,
+      "head": "PersonX had to take it seriously",
+      "relation": "xIntent",
+      "tail": "to succeed"
+    },
+    {
+      "score": 0.44788455963134766,
+      "head": "PersonX is not taken seriously",
+      "relation": "xReact",
+      "tail": "hurt"
+    },
+    {
+      "score": 0.44499361515045166,
+      "head": "PersonX pretends to be serious",
+      "relation": "xAttr",
+      "tail": "mature"
+    },
+    {
+      "score": 0.44499361515045166,
+      "head": "PersonX pretends to be serious",
+      "relation": "xIntent",
+      "tail": "to make the boss happy"
+    },
+    {
+      "score": 0.440038800239563,
+      "head": "PersonX and PersonY take each other seriously",
+      "relation": "xNeed",
+      "tail": "to be open to PersonY"
+    },
+    {
+      "score": 0.4275764226913452,
+      "head": "PersonX takes PersonY seriously",
+      "relation": "xIntent",
+      "tail": "to be on PersonY's good side"
+    },
+    {
+      "score": 0.4275764226913452,
+      "head": "PersonX takes PersonY seriously",
+      "relation": "xWant",
+      "tail": "to be taken seriously"
+    },
+    {
+      "score": 0.41899073123931885,
+      "head": "PersonX becomes over-serious",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.41899073123931885,
+      "head": "PersonX becomes over-serious",
+      "relation": "xIntent",
+      "tail": "to be in control"
+    }
+  ],
+  "Why, what happened? Something at work again?": [
+    {
+      "score": 0.4785996675491333,
+      "head": "PersonX took a break from his job",
+      "relation": "xIntent",
+      "tail": "to rest"
+    },
+    {
+      "score": 0.4785996675491333,
+      "head": "PersonX took a break from his job",
+      "relation": "xIntent",
+      "tail": "to take a break from his job"
+    },
+    {
+      "score": 0.4785996675491333,
+      "head": "PersonX took a break from his job",
+      "relation": "xIntent",
+      "tail": "to be at home with his family"
+    },
+    {
+      "score": 0.4700249433517456,
+      "head": "PersonX got bored at work",
+      "relation": "xAttr",
+      "tail": "restless"
+    },
+    {
+      "score": 0.47002482414245605,
+      "head": "PersonX got bored at work",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.4660206437110901,
+      "head": "PersonX went to work",
+      "relation": "xAttr",
+      "tail": "independent"
+    },
+    {
+      "score": 0.45625078678131104,
+      "head": "PersonX comes back from work",
+      "relation": "xWant",
+      "tail": "to relax"
+    },
+    {
+      "score": 0.45138031244277954,
+      "head": "PersonX has an accident at the new job",
+      "relation": "xReact",
+      "tail": "guilty"
+    },
+    {
+      "score": 0.45138031244277954,
+      "head": "PersonX has an accident at the new job",
+      "relation": "xAttr",
+      "tail": "accident-prone"
+    },
+    {
+      "score": 0.4507741928100586,
+      "head": "PersonX has to go back to work",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4467508792877197,
+      "head": "PersonX finally got fired",
+      "relation": "xReact",
+      "tail": "disappointed"
+    },
+    {
+      "score": 0.4426462650299072,
+      "head": "PersonX was fired",
+      "relation": "xAttr",
+      "tail": "disloyal"
+    },
+    {
+      "score": 0.4407843351364136,
+      "head": "PersonX goes back to work",
+      "relation": "xAttr",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.4407843351364136,
+      "head": "PersonX goes back to work",
+      "relation": "xAttr",
+      "tail": "reliable"
+    },
+    {
+      "score": 0.4391300082206726,
+      "head": "PersonX calls out of work",
+      "relation": "xIntent",
+      "tail": "to spend time with his family"
+    },
+    {
+      "score": 0.43802934885025024,
+      "head": "PersonX was fired from his job",
+      "relation": "xAttr",
+      "tail": "unreliable"
+    },
+    {
+      "score": 0.43802934885025024,
+      "head": "PersonX was fired from his job",
+      "relation": "xAttr",
+      "tail": "weak"
+    },
+    {
+      "score": 0.43795520067214966,
+      "head": "PersonX and PersonY hear what happened",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4363170862197876,
+      "head": "PersonX has lost his job",
+      "relation": "xAttr",
+      "tail": "unsuccessful"
+    },
+    {
+      "score": 0.4355798363685608,
+      "head": "PersonX lost a job",
+      "relation": "xReact",
+      "tail": "disappointed"
+    }
+  ],
+  "Yeah. My boss keeps telling me I am doing something wrong when I know I'm not! She keeps telling me what to do when the work is supposed to be subjective!": [
+    {
+      "score": 0.3983399271965027,
+      "head": "PersonX whines about her boss",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.3983399271965027,
+      "head": "PersonX whines about her boss",
+      "relation": "xReact",
+      "tail": "upset"
+    },
+    {
+      "score": 0.3983399271965027,
+      "head": "PersonX whines about her boss",
+      "relation": "xAttr",
+      "tail": "childish"
+    },
+    {
+      "score": 0.36928993463516235,
+      "head": "PersonX disagrees with a manager at work",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.36928993463516235,
+      "head": "PersonX disagrees with a manager at work",
+      "relation": "xWant",
+      "tail": "to work at a different company"
+    },
+    {
+      "score": 0.36928993463516235,
+      "head": "PersonX disagrees with a manager at work",
+      "relation": "xIntent",
+      "tail": "to have a voice"
+    },
+    {
+      "score": 0.3608800172805786,
+      "head": "PersonX's boss tells him or her to work",
+      "relation": "xNeed",
+      "tail": "to have a job"
+    },
+    {
+      "score": 0.3608800172805786,
+      "head": "PersonX's boss tells him or her to work",
+      "relation": "xIntent",
+      "tail": "to earn money"
+    }
+  ],
+  "Ah, well I guess it would be wise to just listen to her from now on. Don't waste your breath and put your job on the line. It's not worth it.": [
+    {
+      "score": 0.4949115514755249,
+      "head": "PersonX listens to her boss",
+      "relation": "xIntent",
+      "tail": "to please her boss"
+    },
+    {
+      "score": 0.4949115514755249,
+      "head": "PersonX listens to her boss",
+      "relation": "xIntent",
+      "tail": "to keep her job"
+    },
+    {
+      "score": 0.4949115514755249,
+      "head": "PersonX listens to her boss",
+      "relation": "xIntent",
+      "tail": "to be liked by her boss"
+    },
+    {
+      "score": 0.4255867004394531,
+      "head": "PersonX tells her about his job",
+      "relation": "xIntent",
+      "tail": "to tell her about his job"
+    },
+    {
+      "score": 0.4255867004394531,
+      "head": "PersonX tells her about his job",
+      "relation": "xIntent",
+      "tail": "to share his work"
+    },
+    {
+      "score": 0.4227842688560486,
+      "head": "PersonX calls her supervisor",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.41839414834976196,
+      "head": "PersonX talks to her advisor",
+      "relation": "xReact",
+      "tail": "hopeful"
+    },
+    {
+      "score": 0.4025169610977173,
+      "head": "PersonX asks PersonY about her job",
+      "relation": "xAttr",
+      "tail": "concerned"
+    },
+    {
+      "score": 0.4025169610977173,
+      "head": "PersonX asks PersonY about her job",
+      "relation": "xAttr",
+      "tail": "assertive"
+    },
+    {
+      "score": 0.3991524577140808,
+      "head": "PersonX asks PersonY to quit her job",
+      "relation": "xIntent",
+      "tail": "to support PersonY"
+    },
+    {
+      "score": 0.3991524577140808,
+      "head": "PersonX asks PersonY to quit her job",
+      "relation": "xWant",
+      "tail": "to be a stay-at-home mom"
+    },
+    {
+      "score": 0.3991524577140808,
+      "head": "PersonX asks PersonY to quit her job",
+      "relation": "xIntent",
+      "tail": "to be independent"
+    },
+    {
+      "score": 0.3991524577140808,
+      "head": "PersonX asks PersonY to quit her job",
+      "relation": "xIntent",
+      "tail": "to be free"
+    },
+    {
+      "score": 0.39915239810943604,
+      "head": "PersonX asks PersonY to quit her job",
+      "relation": "xIntent",
+      "tail": "to help PersonY"
+    },
+    {
+      "score": 0.3986257314682007,
+      "head": "PersonX speaks to her mother on the phone",
+      "relation": "xIntent",
+      "tail": "to keep in touch with her mother"
+    },
+    {
+      "score": 0.3986257314682007,
+      "head": "PersonX speaks to her mother on the phone",
+      "relation": "xEffect",
+      "tail": "is thanked by her mother"
+    },
+    {
+      "score": 0.3979799151420593,
+      "head": "PersonX visits her employer",
+      "relation": "xIntent",
+      "tail": "to make a good impression"
+    },
+    {
+      "score": 0.3979799151420593,
+      "head": "PersonX visits her employer",
+      "relation": "xIntent",
+      "tail": "to be paid"
+    },
+    {
+      "score": 0.39720332622528076,
+      "head": "PersonX considers quitting her job",
+      "relation": "xIntent",
+      "tail": "to spend more time with her family"
+    },
+    {
+      "score": 0.39720332622528076,
+      "head": "PersonX considers quitting her job",
+      "relation": "xIntent",
+      "tail": "to do something else"
+    }
+  ],
+  "I know. I'm just exhausted from it all so I'm letting it go now. I'm just going to do what she wants me to do and turn in boring, mediocre work.": [
+    {
+      "score": 0.3749988079071045,
+      "head": "PersonX considers quitting her job",
+      "relation": "xIntent",
+      "tail": "to do something else"
+    },
+    {
+      "score": 0.3749988079071045,
+      "head": "PersonX considers quitting her job",
+      "relation": "xIntent",
+      "tail": "to spend more time with her family"
+    }
+  ]
+}

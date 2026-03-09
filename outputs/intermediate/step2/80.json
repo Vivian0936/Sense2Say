@@ -1,0 +1,109 @@
+{
+  "dialogue_id": "Austin was homeless and broke. Austin made money washing dishes.",
+  "original_nodes": [
+    "job",
+    "dishwasher",
+    "position",
+    "noon",
+    "excellent",
+    "pay"
+  ],
+  "refined_nodes": [
+    "job",
+    "dishwasher_position",
+    "position",
+    "time",
+    "excellent_pay",
+    "salary"
+  ],
+  "mapping": {
+    "job": "job",
+    "dishwasher": "dishwasher_position",
+    "position": "position",
+    "noon": "time",
+    "excellent": "excellent_pay",
+    "pay": "salary"
+  },
+  "edges": [
+    {
+      "source": "dishwasher_position",
+      "target": "cup",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dishwasher_position",
+      "target": "kitchen",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "dishwasher_position",
+      "target": "washing_dishes",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "time_of_day",
+      "target": "time",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "salary",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "salary",
+      "target": "check",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "salary",
+      "target": "give",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "major_domo/n",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "interview",
+      "target": "job",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "servant",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "time",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "time",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "rank",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "major_domo/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "position",
+      "target": "chief",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

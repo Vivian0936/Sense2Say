@@ -1,0 +1,88 @@
+{
+  "dialogue_id": "Kai believed that the ballots had been tampered with, so Kai petitioned the election for redress.",
+  "zero_hop_nodes": [
+    "million",
+    "president",
+    "united",
+    "states",
+    "vote"
+  ],
+  "nodes": [
+    "govern_country",
+    "mega",
+    "president",
+    "states",
+    "united",
+    "elect",
+    "thousand",
+    "colony",
+    "vote",
+    "nation",
+    "million",
+    "leader",
+    "govern_nation",
+    "country"
+  ],
+  "edges": [
+    {
+      "source": "govern_country",
+      "target": "president",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "mega",
+      "target": "million",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "president",
+      "target": "leader",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "president",
+      "target": "govern_nation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "states",
+      "target": "country",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "states",
+      "target": "colony",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "united",
+      "target": "nation",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "united",
+      "target": "country",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "elect",
+      "target": "vote",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "elect",
+      "target": "president",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "thousand",
+      "target": "million",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "nation",
+      "target": "country",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

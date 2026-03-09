@@ -1,0 +1,33 @@
+{
+  "dialogue_id": "Tracy thought they left the oven on. Tracy quickly rushed home.",
+  "zero_hop_nodes": [
+    "sorry",
+    "late",
+    "oven"
+  ],
+  "nodes": [
+    "late",
+    "food",
+    "oven",
+    "heating_elements",
+    "racks",
+    "sorry"
+  ],
+  "edges": [
+    {
+      "source": "oven",
+      "target": "food",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "oven",
+      "target": "racks",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "oven",
+      "target": "heating_elements",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

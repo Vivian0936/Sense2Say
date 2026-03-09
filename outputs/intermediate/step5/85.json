@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: Riley I am really going to miss you!\nS2: I know I'm going to miss you too!\nS1: You are like my best friend are you sure you have to move?",
+  "central_words": [
+    "riley",
+    "friend",
+    "agreement"
+  ],
+  "selected_inference_edges": [
+    "movie ─[/r/Desires]→ to_watch_a_movie",
+    "movie ─[/r/HasReaction]→ enjoyed",
+    "movie ─[/r/HasReaction]→ liked"
+  ]
+}

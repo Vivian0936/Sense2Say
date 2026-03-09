@@ -1,0 +1,17 @@
+{
+  "dialogue_context": "S1: I had to kick Jan out of my house last night.\nS2: What got you so mad that you kicked her out of the house?\nS1: She kept bugging the dog and bothering him.",
+  "central_words": [
+    "Jan",
+    "house",
+    "night",
+    "angry_state",
+    "dog"
+  ],
+  "final_edges": [
+    "Jan ─[/r/Desires]→ to_see_Jan_again",
+    "Jan ─[/r/Desires]→ to_talk_to_Jan",
+    "house ─[/r/Desires]→ to_see_the_world",
+    "house ─[/r/Desires]→ to_be_alone",
+    "dog ─[/r/Desires]→ to_stop_biting_the_dog"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "dialogue_id": "Riley's friends did not invite them to play football with them so Riley decided to make their own fun and painted a picture.",
+  "zero_hop_nodes": [
+    "terrible",
+    "guy",
+    "neighbourhood",
+    "football",
+    "sorry",
+    "picture",
+    "mad"
+  ],
+  "nodes": [
+    "physical_activity",
+    "sport",
+    "football",
+    "photo",
+    "guys/n",
+    "man",
+    "game",
+    "fellow",
+    "image",
+    "photograph",
+    "mad",
+    "terrible",
+    "picture",
+    "sorry",
+    "guy",
+    "neighbourhood"
+  ],
+  "edges": [
+    {
+      "source": "physical_activity",
+      "target": "football",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "football",
+      "target": "game",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "football",
+      "target": "sport",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "photo",
+      "target": "picture",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "photo",
+      "target": "photograph",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "guys/n",
+      "target": "guy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fellow",
+      "target": "guy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fellow",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "image",
+      "target": "picture",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "photograph",
+      "target": "picture",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "guy",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

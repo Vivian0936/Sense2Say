@@ -1,0 +1,83 @@
+{
+  "dialogue_id": "Alex fought with his parents a lot. Alex packed up his car and never looked back.",
+  "original_nodes": [
+    "man",
+    "parent",
+    "change",
+    "scenery"
+  ],
+  "refined_nodes": [
+    "adult_male",
+    "parent",
+    "change",
+    "scenery"
+  ],
+  "mapping": {
+    "man": "adult_male",
+    "parent": "parent",
+    "change": "change",
+    "scenery": "scenery"
+  },
+  "edges": [
+    {
+      "source": "name_baby",
+      "target": "parent",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "adult_male",
+      "target": "boy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "adult_male",
+      "target": "person",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "change",
+      "target": "coins",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "change",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "change",
+      "target": "move",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "coins",
+      "target": "money",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dad",
+      "target": "parent",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "parent",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "enhancing_sales_value",
+      "target": "scenery",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "scenery",
+      "target": "view",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "scenery",
+      "target": "painting",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

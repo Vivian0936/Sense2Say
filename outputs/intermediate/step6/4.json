@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I bought a bike for my daughter.\nS2: Oh that is lovely! Can she ride it well?\nS1: No, I just taught her how to ride at my prior training time.",
+  "central_words": [
+    "bicycle",
+    "daughter",
+    "lovely_quality",
+    "previous",
+    "training"
+  ],
+  "selected_inference_edges": [
+    "computer ─[/r/HasReaction]→ frustrated",
+    "computer ─[/r/HasPrerequisite]→ to_have_a_virus_scan",
+    "computer ─[/r/Desires]→ to_be_fixed"
+  ],
+  "hints": [
+    "Computer often makes people feel frustrated.",
+    "Computer often comes from a desire to to be fixed."
+  ],
+  "response": "That's great! It's always special to share new experiences with loved ones. If you ever feel frustrated teaching her, remember that everyone learns at their own pace; maybe take a break and practice together again later?"
+}

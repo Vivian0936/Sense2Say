@@ -1,0 +1,91 @@
+{
+  "dialogue_id": "Jan was at Taylor's house and wouldn't stop harassing their dog. Taylor kicked Jan out of the house.",
+  "original_nodes": [
+    "jan",
+    "house",
+    "night",
+    "mad",
+    "dog"
+  ],
+  "refined_nodes": [
+    "Jan",
+    "house",
+    "night",
+    "angry_state",
+    "dog"
+  ],
+  "mapping": {
+    "jan": "Jan",
+    "house": "house",
+    "night": "night",
+    "mad": "angry_state",
+    "dog": "dog"
+  },
+  "edges": [
+    {
+      "source": "house",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "house",
+      "target": "room",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "house",
+      "target": "computer",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dog",
+      "target": "bark",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "guard_house",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "pet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "january/n",
+      "target": "Jan",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "guard_house",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pet",
+      "target": "dog",
+      "label": "/r/CapableOf"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: You know that I have a huge crush on Kendall.  I got her to go to the movies with me.",
+  "central_words": [
+    "size",
+    "crush",
+    "person_named_kendall",
+    "movie"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasReaction]→ annoyed",
+    "car ─[/r/Desires]→ to_get_it_fixed"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car often makes people feel annoyed.",
+    "Car often comes from a desire to to get it fixed."
+  ],
+  "response": "That's great! I hope everything goes well; have you decided on which movie you'll be watching?"
+}

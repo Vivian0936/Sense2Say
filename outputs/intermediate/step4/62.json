@@ -1,0 +1,41 @@
+{
+  "dialogue_context": "S1: I'm so glad I joined these clubs and made some new friends\nS2: It's good to know people at school so you can have fun and meet new people\nS1: Yeah, I don't know why I was so shy at first but now I am having a good time",
+  "central_words": [
+    "happiness",
+    "club",
+    "new_club",
+    "friend",
+    "school",
+    "fun",
+    "shyness"
+  ],
+  "final_edges": [
+    "club ─[/r/HasProperty]→ outgoing",
+    "club ─[/r/Desires]→ to_meet_new_people",
+    "club ─[/r/HasReaction]→ excited",
+    "club ─[/r/HasReaction]→ popular",
+    "club ─[/r/HasProperty]→ intelligent",
+    "club ─[/r/HasReaction]→ happy",
+    "club ─[/r/Desires]→ to_make_money",
+    "club ─[/r/LeadsTo]→ has_a_good_time",
+    "club ─[/r/Desires]→ to_meet_new_people",
+    "club ─[/r/Desires]→ to_be_popular",
+    "club ─[/r/Desires]→ to_have_fun",
+    "club ─[/r/LeadsTo]→ has_a_good_time",
+    "club ─[/r/LeadsTo]→ has_a_good_time",
+    "school ─[/r/HasProperty]→ knowledgeable",
+    "school ─[/r/HasReaction]→ worried",
+    "school ─[/r/Desires]→ to_be_a_good_student",
+    "school ─[/r/Desires]→ to_get_good_grades",
+    "school ─[/r/Desires]→ to_do_well_in_school",
+    "shyness ─[/r/HasReaction]→ nervous",
+    "shyness ─[/r/HasProperty]→ insecure",
+    "shyness ─[/r/HasProperty]→ nice",
+    "shyness ─[/r/HasReaction]→ embarrassed",
+    "shyness ─[/r/HasReaction]→ uncomfortable",
+    "shyness ─[/r/HasProperty]→ timid",
+    "shyness ─[/r/HasProperty]→ modest",
+    "shyness ─[/r/HasReaction]→ uncomfortable",
+    "shyness ─[/r/HasProperty]→ confident"
+  ]
+}

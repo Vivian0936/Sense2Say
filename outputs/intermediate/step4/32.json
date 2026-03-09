@@ -1,0 +1,36 @@
+{
+  "dialogue_context": "S1: Man that party last weekend was awesome.\nS2: Dude I did so much cocaine that night.\nS1: My parents totally flipped when they saw the mess that was left.",
+  "central_words": [
+    "party",
+    "weekend",
+    "positive_experience",
+    "cocaine",
+    "night",
+    "parent",
+    "mess"
+  ],
+  "final_edges": [
+    "party ─[/r/Desires]→ to_be_popular",
+    "party ─[/r/HasReaction]→ good",
+    "party ─[/r/HasProperty]→ sociable",
+    "party ─[/r/Desires]→ to_go_to_another_party",
+    "party ─[/r/LeadsTo]→ gets_drunk",
+    "party ─[/r/HasProperty]→ happy",
+    "party ─[/r/HasProperty]→ a_good_host",
+    "party ─[/r/LeadsTo]→ is_drunk",
+    "party ─[/r/Desires]→ to_go_to_another_party",
+    "party ─[/r/HasProperty]→ a_social_person",
+    "party ─[/r/HasPrerequisite]→ to_invite_people",
+    "party ─[/r/HasReaction]→ fun",
+    "party ─[/r/LeadsTo]→ has_a_good_time",
+    "weekend ─[/r/LeadsTo]→ is_happy_on_the_weekend",
+    "party ─[/r/HasProperty]→ fun",
+    "party ─[/r/HasProperty]→ fun",
+    "party ─[/r/Desires]→ to_throw_a_surprise_party",
+    "cocaine ─[/r/HasReaction]→ calm",
+    "cocaine ─[/r/LeadsTo]→ is_arrested",
+    "cocaine ─[/r/LeadsTo]→ drinks_more_coke",
+    "cocaine ─[/r/HasReaction]→ depressed",
+    "cocaine ─[/r/HasReaction]→ trapped"
+  ]
+}

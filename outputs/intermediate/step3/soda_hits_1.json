@@ -1,0 +1,254 @@
+{
+  "I just got elected to be the President of the club.": [
+    {
+      "score": 0.5137490630149841,
+      "head": "PersonX is the president of the club",
+      "relation": "xEffect",
+      "tail": "is popular"
+    },
+    {
+      "score": 0.39896243810653687,
+      "head": "PersonX becomes the President of PersonY's fan club",
+      "relation": "xAttr",
+      "tail": "good at organization"
+    },
+    {
+      "score": 0.39896243810653687,
+      "head": "PersonX becomes the President of PersonY's fan club",
+      "relation": "xEffect",
+      "tail": "gets to know PersonY"
+    },
+    {
+      "score": 0.3708237409591675,
+      "head": "PersonX becomes the president",
+      "relation": "xIntent",
+      "tail": "to be the leader"
+    },
+    {
+      "score": 0.3606482148170471,
+      "head": "PersonX becomes President",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.3601171374320984,
+      "head": "PersonX wants to become president",
+      "relation": "xIntent",
+      "tail": "to make a difference"
+    },
+    {
+      "score": 0.3566904067993164,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "powerful"
+    },
+    {
+      "score": 0.3566904067993164,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "ambitious"
+    },
+    {
+      "score": 0.35669034719467163,
+      "head": "PersonX wishes to become President",
+      "relation": "xReact",
+      "tail": "proud"
+    },
+    {
+      "score": 0.35479092597961426,
+      "head": "PersonX gets elected president",
+      "relation": "xReact",
+      "tail": "important"
+    },
+    {
+      "score": 0.3547908663749695,
+      "head": "PersonX gets elected president",
+      "relation": "xAttr",
+      "tail": "influential"
+    }
+  ],
+  "Wow, that's amazing. What is your role?": [
+    {
+      "score": 0.381325364112854,
+      "head": "PersonX performs a role",
+      "relation": "xWant",
+      "tail": "to be a performer"
+    },
+    {
+      "score": 0.381325364112854,
+      "head": "PersonX performs a role",
+      "relation": "xAttr",
+      "tail": "expressive"
+    },
+    {
+      "score": 0.38132524490356445,
+      "head": "PersonX performs a role",
+      "relation": "xIntent",
+      "tail": "to be a good actor"
+    },
+    {
+      "score": 0.38132524490356445,
+      "head": "PersonX performs a role",
+      "relation": "xReact",
+      "tail": "satisfied"
+    },
+    {
+      "score": 0.3769282102584839,
+      "head": "PersonX becomes a great role model",
+      "relation": "xNeed",
+      "tail": "to have a good influence on people"
+    },
+    {
+      "score": 0.365092396736145,
+      "head": "PersonX is my assistant",
+      "relation": "xAttr",
+      "tail": "dependable"
+    },
+    {
+      "score": 0.35932910442352295,
+      "head": "PersonX serves as a role model",
+      "relation": "xAttr",
+      "tail": "responsible"
+    },
+    {
+      "score": 0.3593290448188782,
+      "head": "PersonX serves as a role model",
+      "relation": "xEffect",
+      "tail": "inspires others"
+    },
+    {
+      "score": 0.3593290448188782,
+      "head": "PersonX serves as a role model",
+      "relation": "xEffect",
+      "tail": "inspires other kids"
+    },
+    {
+      "score": 0.35118764638900757,
+      "head": "PersonX explains his role",
+      "relation": "xReact",
+      "tail": "responsible"
+    }
+  ],
+  "I provide financial support to the members.": [
+    {
+      "score": 0.45572394132614136,
+      "head": "PersonX provides financial assistance",
+      "relation": "xIntent",
+      "tail": "to help his friends"
+    },
+    {
+      "score": 0.45572394132614136,
+      "head": "PersonX provides financial assistance",
+      "relation": "xNeed",
+      "tail": "to be able to afford it"
+    },
+    {
+      "score": 0.44330912828445435,
+      "head": "PersonX provides support to someone in need",
+      "relation": "xNeed",
+      "tail": "to feel like she had the power to help someone.\n"
+    },
+    {
+      "score": 0.4433090090751648,
+      "head": "PersonX provides support to someone in need",
+      "relation": "xAttr",
+      "tail": "supportive"
+    },
+    {
+      "score": 0.4370638132095337,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xAttr",
+      "tail": "enthusiastic"
+    },
+    {
+      "score": 0.4370638132095337,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xWant",
+      "tail": "to see the project through"
+    },
+    {
+      "score": 0.4370638132095337,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xWant",
+      "tail": "to make the grant happen"
+    },
+    {
+      "score": 0.4370638132095337,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xEffect",
+      "tail": "receives funding"
+    },
+    {
+      "score": 0.4370638132095337,
+      "head": "PersonX believes that the funding would be appreciated",
+      "relation": "xReact",
+      "tail": "optimistic"
+    },
+    {
+      "score": 0.42389917373657227,
+      "head": "PersonX supports other charities",
+      "relation": "xAttr",
+      "tail": "generous"
+    },
+    {
+      "score": 0.42389917373657227,
+      "head": "PersonX supports other charities",
+      "relation": "xIntent",
+      "tail": "to help others"
+    },
+    {
+      "score": 0.4230918884277344,
+      "head": "PersonX handles the funds",
+      "relation": "xEffect",
+      "tail": "is in charge of the money"
+    },
+    {
+      "score": 0.4157879948616028,
+      "head": "PersonX provides funds",
+      "relation": "xWant",
+      "tail": "to provide more funds"
+    },
+    {
+      "score": 0.4110451936721802,
+      "head": "PersonX attends a support group",
+      "relation": "xAttr",
+      "tail": "compassionate"
+    },
+    {
+      "score": 0.40988636016845703,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xWant",
+      "tail": "to give money to charity"
+    },
+    {
+      "score": 0.40988636016845703,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xIntent",
+      "tail": "to raise money for a good cause"
+    },
+    {
+      "score": 0.40988636016845703,
+      "head": "PersonX holds a fund-raiser",
+      "relation": "xReact",
+      "tail": "confident"
+    },
+    {
+      "score": 0.4076994061470032,
+      "head": "PersonX offers support to PersonY",
+      "relation": "xAttr",
+      "tail": "supportive"
+    },
+    {
+      "score": 0.4066564440727234,
+      "head": "PersonX helps PersonY with finances",
+      "relation": "xAttr",
+      "tail": "intelligent"
+    },
+    {
+      "score": 0.40307462215423584,
+      "head": "PersonX receives support",
+      "relation": "xIntent",
+      "tail": "to feel better"
+    }
+  ]
+}

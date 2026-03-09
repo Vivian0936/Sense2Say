@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: It was so wonderful to see Aubrey driving by!\nS2: Why is that?\nS1: My car broke down and I had to pull over to the side of the road.\nS2: And Aubrey was driving by and spotted you?\nS1: That’s correct. She called an emergency number and drove me home.",
+  "central_words": [
+    "wonderful_thing",
+    "aubrey",
+    "car",
+    "road",
+    "correct_answer",
+    "emergency",
+    "emergency_number"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/Desires]→ to_help_a_patient",
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/HasReaction]→ worried"
+  ],
+  "hints": [
+    "Doctor often comes from a desire to to help a patient.",
+    "Doctor often makes people feel concerned.",
+    "Doctor often makes people feel worried."
+  ],
+  "response": "Wow, Aubrey was really there for you and helped you out of a tough spot. That's amazing—I'm glad she was able to help. It's wonderful when someone takes the time to care for others like that."
+}

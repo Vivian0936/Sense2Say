@@ -1,0 +1,94 @@
+{
+  "dialogue_id": "Sasha extended Skylar's seats at her expense so that everyone could enjoy the show in comfort.",
+  "original_nodes": [
+    "ticket",
+    "skylar",
+    "sasha",
+    "friend",
+    "family",
+    "seat"
+  ],
+  "refined_nodes": [
+    "ticket",
+    "Skylar",
+    "Sasha",
+    "friend",
+    "family",
+    "seat"
+  ],
+  "mapping": {
+    "ticket": "ticket",
+    "skylar": "Skylar",
+    "sasha": "Sasha",
+    "friend": "friend",
+    "family": "family",
+    "seat": "seat"
+  },
+  "edges": [
+    {
+      "source": "house",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "confiding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "friend",
+      "target": "dog",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "friend",
+      "target": "talk",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "ticket",
+      "target": "speeding",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "ticket",
+      "target": "movie",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "ticket",
+      "target": "pocket",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "theater",
+      "target": "movie",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "theater",
+      "target": "seat",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "family",
+      "target": "home",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "family",
+      "target": "house",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "family",
+      "target": "group",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "chair",
+      "target": "seat",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

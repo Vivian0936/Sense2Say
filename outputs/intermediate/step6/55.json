@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I completely lost my entire investment, because you told me to put it in a company that was failing.",
+  "central_words": [
+    "entirety",
+    "investment",
+    "company"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ frustrated",
+    "car ─[/r/HasProperty]→ broken",
+    "car ─[/r/HasProperty]→ old"
+  ],
+  "hints": [
+    "Car often makes people feel frustrated.",
+    "Car shows you're broken.",
+    "Car shows you're old."
+  ],
+  "response": "Oops, I'm so sorry that happened. Losing an investment is tough, and it's understandable that you're upset. Let's think about what steps we can take to help you recover from this setback—what can I do to help?"
+}

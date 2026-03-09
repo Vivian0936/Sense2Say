@@ -1,0 +1,105 @@
+{
+  "dialogue_id": "During the speech, Remy gave Casey's interpretation of the situation to the guests.",
+  "original_nodes": [
+    "meeting",
+    "partner",
+    "program",
+    "casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "behalf"
+  ],
+  "refined_nodes": [
+    "meeting",
+    "partner",
+    "program",
+    "Casey",
+    "interpretation",
+    "situation",
+    "guest",
+    "representative_role"
+  ],
+  "mapping": {
+    "meeting": "meeting",
+    "partner": "partner",
+    "program": "program",
+    "casey": "Casey",
+    "interpretation": "interpretation",
+    "situation": "situation",
+    "guest": "guest",
+    "behalf": "representative_role"
+  },
+  "edges": [
+    {
+      "source": "partner",
+      "target": "gay",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "partner",
+      "target": "mate",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "anger_human",
+      "target": "situation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "go_south",
+      "target": "situation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "program",
+      "target": "opera",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "program",
+      "target": "c_program",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "program",
+      "target": "computer_program",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "discussion",
+      "target": "meeting",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "meeting",
+      "target": "agenda",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "meeting",
+      "target": "notepad",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "get_interesting",
+      "target": "situation",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "stay_overnight",
+      "target": "guest",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "guest",
+      "target": "thank_host",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "guest",
+      "target": "front_door",
+      "label": "/r/AtLocation"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: Hi, I would like to apply for a job.\nS2: Great, we are actually hiring for a dishwasher position right now. It is yours if you want it.\nS1: That would be great! When do I start?\nS2: Tomorrow at noon!\nS1: Excellent, I will be here. What is the pay?",
+  "central_words": [
+    "job",
+    "dishwasher_position",
+    "position",
+    "time",
+    "excellent_pay",
+    "salary"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/Desires]→ to_drink_coffee"
+  ],
+  "hints": [
+    "Coffee often makes people feel energized.",
+    "Coffee often makes people feel alert.",
+    "Coffee often comes from a desire to to drink coffee."
+  ],
+  "response": "Congratulations on getting the job! You'll be working as a dishwasher starting tomorrow, and I bet the caffeine from the coffee you'll get to drink will give you the energy you need to stay focused. Good luck with your first day!"
+}

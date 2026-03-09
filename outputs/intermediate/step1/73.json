@@ -1,0 +1,122 @@
+{
+  "dialogue_id": "Sasha wanted to get a puppy, but her mother was allergic to dogs.",
+  "zero_hop_nodes": [
+    "puppy",
+    "shelter",
+    "mom",
+    "allergic",
+    "dog",
+    "hair",
+    "clothe"
+  ],
+  "nodes": [
+    "immature_dog",
+    "dad",
+    "mom",
+    "tent",
+    "puppy",
+    "mother_baby",
+    "hair",
+    "dog",
+    "bark",
+    "clothe",
+    "wool",
+    "allergic",
+    "mother",
+    "fall_out",
+    "shelter",
+    "cloth/n",
+    "head",
+    "guard_house",
+    "house",
+    "dress",
+    "pet"
+  ],
+  "edges": [
+    {
+      "source": "immature_dog",
+      "target": "puppy",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "mom",
+      "target": "mother_baby",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "mom",
+      "target": "mother",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "mom",
+      "target": "dad",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "tent",
+      "target": "shelter",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "puppy",
+      "target": "dog",
+      "label": "/r/IsA"
+    },
+    {
+      "source": "hair",
+      "target": "head",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "hair",
+      "target": "wool",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "hair",
+      "target": "fall_out",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "bark",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "guard_house",
+      "label": "/r/CapableOf"
+    },
+    {
+      "source": "dog",
+      "target": "pet",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "clothe",
+      "target": "dress",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "clothe",
+      "target": "cloth/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shelter",
+      "target": "house",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "guard_house",
+      "target": "dog",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "pet",
+      "target": "dog",
+      "label": "/r/CapableOf"
+    }
+  ]
+}

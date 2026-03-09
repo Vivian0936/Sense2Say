@@ -1,0 +1,19 @@
+{
+  "dialogue_context": "S1: I'll take these leftover bones outside.\nS2: What are you doing with them?\nS1: I'm tossing them out for the dog.",
+  "central_words": [
+    "leftover_food",
+    "bone",
+    "dog"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/HasReaction]→ happy",
+    "car ─[/r/Desires]→ to_be_fixed",
+    "car ─[/r/HasReaction]→ sad"
+  ],
+  "hints": [
+    "Car often makes people feel happy.",
+    "Car often comes from a desire to to be fixed.",
+    "Car often makes people feel sad."
+  ],
+  "response": "Oh, the dog will surely enjoy that! I wonder if there's anything you can do to fix that old car of yours—it's been a while, hasn't it?"
+}

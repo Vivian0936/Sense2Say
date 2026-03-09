@@ -1,0 +1,22 @@
+{
+  "dialogue_context": "S1: I'm glad I was able to save the nation's debt problem.\nS2: How did you do that?\nS1: I used a genius accounting move that had not been seen before.",
+  "central_words": [
+    "happiness",
+    "capability",
+    "nation",
+    "debt",
+    "genius",
+    "accounting_field"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ relieved",
+    "doctor ─[/r/Desires]→ to_get_better",
+    "doctor ─[/r/Desires]→ to_understand_the_symptoms"
+  ],
+  "hints": [
+    "Doctor often makes people feel relieved.",
+    "Doctor often comes from a desire to to get better.",
+    "Doctor often comes from a desire to to understand the symptoms."
+  ],
+  "response": "That's impressive! It's amazing how a unique approach can make a big difference. Have you considered sharing your accounting move with others so they can learn from it too?"
+}

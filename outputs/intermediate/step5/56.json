@@ -1,0 +1,11 @@
+{
+  "dialogue_context": "S1: Wow, you have a lot of books.\nS2: Yeah, I love to read.\nS1: Me too!",
+  "central_words": [
+    "book"
+  ],
+  "selected_inference_edges": [
+    "coffee ─[/r/HasReaction]→ energized",
+    "coffee ─[/r/HasReaction]→ alert",
+    "coffee ─[/r/HasReaction]→ focused"
+  ]
+}

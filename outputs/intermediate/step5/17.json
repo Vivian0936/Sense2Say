@@ -1,0 +1,13 @@
+{
+  "dialogue_context": "S1: I love piano so much! I like all instruments, but there's nothing like tickling the ivories!",
+  "central_words": [
+    "piano",
+    "musical_instrument",
+    "ivory_keys"
+  ],
+  "selected_inference_edges": [
+    "car ─[/r/Desires]→ to_buy_a_car",
+    "car ─[/r/HasReaction]→ excited",
+    "car ─[/r/HasReaction]→ happy"
+  ]
+}

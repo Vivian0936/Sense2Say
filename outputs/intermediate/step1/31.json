@@ -1,0 +1,77 @@
+{
+  "dialogue_id": "Cameron wrote the story.  They had a lot of followers.",
+  "zero_hop_nodes": [
+    "story",
+    "attention",
+    "internet",
+    "follower"
+  ],
+  "nodes": [
+    "internet",
+    "inattentive/a",
+    "attentive/a",
+    "follower",
+    "story",
+    "information",
+    "research",
+    "disciple/n",
+    "plot",
+    "pornography",
+    "tale",
+    "attention",
+    "book",
+    "listen"
+  ],
+  "edges": [
+    {
+      "source": "internet",
+      "target": "research",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "internet",
+      "target": "information",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "internet",
+      "target": "pornography",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "inattentive/a",
+      "target": "attention",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "attentive/a",
+      "target": "attention",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "follower",
+      "target": "disciple/n",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "story",
+      "target": "tale",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "story",
+      "target": "book",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "story",
+      "target": "plot",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "attention",
+      "target": "listen",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

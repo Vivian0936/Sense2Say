@@ -1,0 +1,25 @@
+{
+  "dialogue_context": "S1: You'll never believe what Cameron did today\nS2: What did he do this time?\nS1: we were playing my favorite video game, and I let him use my avatar while I took a break\nS2: let me guess, it did not end well\nS1: it took Cameron less than 10 minutes to lose all the lives I accumulated over two days of play",
+  "central_words": [
+    "Cameron",
+    "favorite",
+    "video",
+    "game",
+    "avatar",
+    "break",
+    "minute",
+    "life",
+    "play"
+  ],
+  "selected_inference_edges": [
+    "chess ─[/r/HasReaction]→ excited",
+    "chess ─[/r/HasProperty]→ strategic",
+    "chess ─[/r/Desires]→ to_win"
+  ],
+  "hints": [
+    "Chess often makes people feel excited.",
+    "Chess shows you're strategic.",
+    "Chess often comes from a desire to to win."
+  ],
+  "response": "Oh no, that's frustrating—it's disheartening when someone messes up something you've worked hard on. Maybe it's time to set some boundaries for when he can use your avatar next time?"
+}

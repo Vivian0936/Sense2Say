@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I completely lost my entire investment, because you told me to put it in a company that was failing.",
+  "central_words": [
+    "entirety",
+    "investment",
+    "company"
+  ],
+  "final_edges": [
+    "investment ─[/r/HasProperty]→ reckless",
+    "investment ─[/r/HasReaction]→ excited",
+    "investment ─[/r/HasProperty]→ intelligent",
+    "investment ─[/r/HasReaction]→ disappointed",
+    "investment ─[/r/HasReaction]→ satisfied",
+    "investment ─[/r/Desires]→ to_be_a_major_stockholder",
+    "investment ─[/r/Desires]→ to_make_money",
+    "investment ─[/r/Desires]→ to_make_a_profit",
+    "investment ─[/r/LeadsTo]→ is_pleased_with_his_decision",
+    "investment ─[/r/LeadsTo]→ earns_a_substantial_profit"
+  ]
+}

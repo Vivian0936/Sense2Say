@@ -1,0 +1,40 @@
+{
+  "dialogue_id": "After getting to know each other for a few months, Carson started dating Aubrey.",
+  "original_nodes": [
+    "aubrey",
+    "guy",
+    "exclusive"
+  ],
+  "refined_nodes": [
+    "Aubrey",
+    "guy",
+    "exclusivity"
+  ],
+  "mapping": {
+    "aubrey": "Aubrey",
+    "guy": "guy",
+    "exclusive": "exclusivity"
+  },
+  "edges": [
+    {
+      "source": "guys/n",
+      "target": "guy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fellow",
+      "target": "guy",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "fellow",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "guy",
+      "target": "man",
+      "label": "/r/RelatedTo"
+    }
+  ]
+}

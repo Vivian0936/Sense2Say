@@ -1,0 +1,12 @@
+{
+  "dialogue_context": "S1: I'm glad you remembered to wake me up, since you forgot to set the alarm",
+  "central_words": [
+    "happiness",
+    "warning_signal"
+  ],
+  "selected_inference_edges": [
+    "doctor ─[/r/HasReaction]→ concerned",
+    "doctor ─[/r/Desires]→ to_help_the_patient",
+    "doctor ─[/r/HasProperty]→ knowledgeable"
+  ]
+}

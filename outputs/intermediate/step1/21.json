@@ -1,0 +1,104 @@
+{
+  "dialogue_id": "Aubrey and Ted was on a fishing trip when a shark hit the boat and Aubrey fell out of it.",
+  "zero_hop_nodes": [
+    "god",
+    "boat",
+    "trip",
+    "sea",
+    "sick",
+    "shark",
+    "aubrey"
+  ],
+  "nodes": [
+    "journey",
+    "religion",
+    "vacation",
+    "aubrey",
+    "shark",
+    "sea",
+    "ocean",
+    "boat",
+    "ship",
+    "gulf_of_mexico",
+    "trip",
+    "pacific_ocean",
+    "adventure",
+    "heaven",
+    "god",
+    "sick",
+    "concept",
+    "water"
+  ],
+  "edges": [
+    {
+      "source": "journey",
+      "target": "trip",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "journey",
+      "target": "adventure",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "religion",
+      "target": "god",
+      "label": "/r/PartOf"
+    },
+    {
+      "source": "vacation",
+      "target": "trip",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "shark",
+      "target": "ocean",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shark",
+      "target": "pacific_ocean",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "shark",
+      "target": "gulf_of_mexico",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "sea",
+      "target": "ocean",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "sea",
+      "target": "water",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "boat",
+      "target": "water",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "boat",
+      "target": "ship",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "trip",
+      "target": "adventure",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "heaven",
+      "target": "god",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "god",
+      "target": "concept",
+      "label": "/r/IsA"
+    }
+  ]
+}

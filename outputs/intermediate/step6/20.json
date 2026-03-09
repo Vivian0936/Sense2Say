@@ -1,0 +1,20 @@
+{
+  "dialogue_context": "S1: I am surprised I was able to catch the ball before the other player!",
+  "central_words": [
+    "surprise",
+    "ability",
+    "ball",
+    "player"
+  ],
+  "selected_inference_edges": [
+    "programming ─[/r/Desires]→ to_learn_programming",
+    "programming ─[/r/HasReaction]→ challenging",
+    "programming ─[/r/HasReaction]→ rewarding"
+  ],
+  "hints": [
+    "Programming often comes from a desire to to learn programming.",
+    "Programming often makes people feel challenging.",
+    "Programming often makes people feel rewarding."
+  ],
+  "response": "That's great to hear! Learning programming can be really rewarding—it's like solving a puzzle. Maybe that success will motivate you to tackle a more complex problem next?"
+}

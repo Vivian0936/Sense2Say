@@ -1,0 +1,139 @@
+{
+  "dialogue_id": "Tracy needed to get to work but the car was snowed in as it has snowed all night so Tracy shovelled the snow.",
+  "zero_hop_nodes": [
+    "work",
+    "morning",
+    "car",
+    "snow",
+    "night"
+  ],
+  "nodes": [
+    "sleep",
+    "dream",
+    "night",
+    "drive",
+    "computer",
+    "early",
+    "car",
+    "day",
+    "job",
+    "cold",
+    "parking_lot",
+    "evening",
+    "computers",
+    "snow",
+    "winter",
+    "morning",
+    "city",
+    "white",
+    "work",
+    "time"
+  ],
+  "edges": [
+    {
+      "source": "sleep",
+      "target": "dream",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "dream",
+      "target": "night",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "night",
+      "target": "sleep",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "drive",
+      "target": "car",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "early",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "early",
+      "target": "evening",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "car",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "car",
+      "target": "parking_lot",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "day",
+      "target": "morning",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "day",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "job",
+      "target": "work",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cold",
+      "target": "snow",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "cold",
+      "target": "winter",
+      "label": "/r/HasProperty"
+    },
+    {
+      "source": "parking_lot",
+      "target": "city",
+      "label": "/r/AtLocation"
+    },
+    {
+      "source": "evening",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "computers",
+      "target": "work",
+      "label": "/r/UsedFor"
+    },
+    {
+      "source": "snow",
+      "target": "white",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "snow",
+      "target": "winter",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "morning",
+      "target": "time",
+      "label": "/r/RelatedTo"
+    },
+    {
+      "source": "work",
+      "target": "computer",
+      "label": "/r/UsedFor"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "dialogue_context": "S1: I'm so glad I joined these clubs and made some new friends\nS2: It's good to know people at school so you can have fun and meet new people\nS1: Yeah, I don't know why I was so shy at first but now I am having a good time",
+  "central_words": [
+    "happiness",
+    "club",
+    "new_club",
+    "friend",
+    "school",
+    "fun",
+    "shyness"
+  ],
+  "selected_inference_edges": [
+    "hunger ─[/r/Desires]→ to_eat",
+    "hunger ─[/r/LeadsTo]→ is_satisfied",
+    "pizza ─[/r/Desires]→ to_eat_pizza"
+  ],
+  "hints": [
+    "Hunger often comes from a desire to to eat.",
+    "Hunger can lead to is satisfied.",
+    "Pizza often comes from a desire to to eat pizza."
+  ],
+  "response": "It's great that you've come out of your shell and made some friends, that's what clubs are for! How about we grab some pizza after this and catch up more?"
+}

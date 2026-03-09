@@ -1,0 +1,266 @@
+{
+  "I tried to start a fire in the pit last night .": [
+    {
+      "score": 0.5195220112800598,
+      "head": "PersonX has trouble starting a fire",
+      "relation": "xReact",
+      "tail": "helpless"
+    },
+    {
+      "score": 0.49246692657470703,
+      "head": "PersonX starts a small fire",
+      "relation": "xEffect",
+      "tail": "is punished"
+    },
+    {
+      "score": 0.49246692657470703,
+      "head": "PersonX starts a small fire",
+      "relation": "xIntent",
+      "tail": "to make sure the house is warm"
+    },
+    {
+      "score": 0.49246692657470703,
+      "head": "PersonX starts a small fire",
+      "relation": "xIntent",
+      "tail": "to keep warm"
+    },
+    {
+      "score": 0.49246692657470703,
+      "head": "PersonX starts a small fire",
+      "relation": "xEffect",
+      "tail": "gets scolded by his mother"
+    },
+    {
+      "score": 0.4857044219970703,
+      "head": "PersonX does not start the fire",
+      "relation": "xIntent",
+      "tail": "to avoid a disaster"
+    },
+    {
+      "score": 0.4770340919494629,
+      "head": "PersonX starts a fire in the kitchen",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.4770340919494629,
+      "head": "PersonX starts a fire in the kitchen",
+      "relation": "xWant",
+      "tail": "to put it out"
+    },
+    {
+      "score": 0.4667322039604187,
+      "head": "PersonX starts a fire in the house",
+      "relation": "xAttr",
+      "tail": "careless"
+    },
+    {
+      "score": 0.46104687452316284,
+      "head": "PersonX won't go near the fire",
+      "relation": "xIntent",
+      "tail": "to avoid danger"
+    },
+    {
+      "score": 0.4591384530067444,
+      "head": "PersonX walks into a fire",
+      "relation": "xEffect",
+      "tail": "burns his hand"
+    },
+    {
+      "score": 0.4534761309623718,
+      "head": "PersonX makes a fire in the fireplace",
+      "relation": "xAttr",
+      "tail": "good at making fires"
+    },
+    {
+      "score": 0.4534761309623718,
+      "head": "PersonX makes a fire in the fireplace",
+      "relation": "xNeed",
+      "tail": "to be in the room"
+    },
+    {
+      "score": 0.45347607135772705,
+      "head": "PersonX makes a fire in the fireplace",
+      "relation": "xWant",
+      "tail": "to keep the fire going"
+    },
+    {
+      "score": 0.45009541511535645,
+      "head": "PersonX's hot dog stand catches fire",
+      "relation": "xEffect",
+      "tail": "loses his business"
+    },
+    {
+      "score": 0.44522714614868164,
+      "head": "PersonX starts fire in house",
+      "relation": "xReact",
+      "tail": "annoyed"
+    },
+    {
+      "score": 0.4434099793434143,
+      "head": "PersonX builds a fire in the fireplace",
+      "relation": "xNeed",
+      "tail": "to be able to build a fire"
+    },
+    {
+      "score": 0.44062817096710205,
+      "head": "PersonX starts the fire",
+      "relation": "xEffect",
+      "tail": "gets a burn"
+    },
+    {
+      "score": 0.4405871629714966,
+      "head": "PersonX accidentally causes a fire",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4394385814666748,
+      "head": "PersonX laughs and forgets about the fire",
+      "relation": "xEffect",
+      "tail": "gets burned"
+    }
+  ],
+  "Was it nice? You have such a great backyard.": [
+    {
+      "score": 0.3550882339477539,
+      "head": "PersonX has a picnic on the lawn",
+      "relation": "xAttr",
+      "tail": "nice"
+    },
+    {
+      "score": 0.35508817434310913,
+      "head": "PersonX has a picnic on the lawn",
+      "relation": "xEffect",
+      "tail": "enjoys the weather"
+    },
+    {
+      "score": 0.3546024560928345,
+      "head": "PersonX is very glad to have found the park",
+      "relation": "xReact",
+      "tail": "excited"
+    }
+  ],
+  "Yeah. So warm on a cold night.": [
+    {
+      "score": 0.4492977261543274,
+      "head": "PersonX feels the summer heat",
+      "relation": "xWant",
+      "tail": "to stay inside"
+    },
+    {
+      "score": 0.4492976665496826,
+      "head": "PersonX feels the summer heat",
+      "relation": "xEffect",
+      "tail": "gets sunburned"
+    },
+    {
+      "score": 0.4445578455924988,
+      "head": "PersonX is warm and sunny",
+      "relation": "xIntent",
+      "tail": "to be comfortable"
+    },
+    {
+      "score": 0.43285882472991943,
+      "head": "PersonX is not warm",
+      "relation": "xReact",
+      "tail": "cold"
+    },
+    {
+      "score": 0.43126052618026733,
+      "head": "PersonX likes warm weather",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.43126052618026733,
+      "head": "PersonX likes warm weather",
+      "relation": "xReact",
+      "tail": "comfortable"
+    },
+    {
+      "score": 0.41982269287109375,
+      "head": "PersonX finds a warm place",
+      "relation": "xEffect",
+      "tail": "is warm"
+    },
+    {
+      "score": 0.41982269287109375,
+      "head": "PersonX finds a warm place",
+      "relation": "xEffect",
+      "tail": "feels warm"
+    },
+    {
+      "score": 0.4158663749694824,
+      "head": "PersonX is warm to PersonY",
+      "relation": "xIntent",
+      "tail": "to be friends with PersonY"
+    },
+    {
+      "score": 0.4148635268211365,
+      "head": "PersonX notices that it is cold",
+      "relation": "xWant",
+      "tail": "to wear a jacket"
+    },
+    {
+      "score": 0.4148635268211365,
+      "head": "PersonX notices that it is cold",
+      "relation": "xEffect",
+      "tail": "puts on a sweater"
+    },
+    {
+      "score": 0.41372883319854736,
+      "head": "PersonX sleeps under the weather",
+      "relation": "xReact",
+      "tail": "achy"
+    },
+    {
+      "score": 0.4124910831451416,
+      "head": "PersonX likes cold weather",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4117838144302368,
+      "head": "PersonX lights a fire on a cold night",
+      "relation": "xReact",
+      "tail": "warmed"
+    },
+    {
+      "score": 0.41178369522094727,
+      "head": "PersonX lights a fire on a cold night",
+      "relation": "xWant",
+      "tail": "to keep warm"
+    },
+    {
+      "score": 0.4079951047897339,
+      "head": "PersonX is hot in the summer",
+      "relation": "xAttr",
+      "tail": "sexy"
+    },
+    {
+      "score": 0.40563344955444336,
+      "head": "PersonX complains that it’s too cold",
+      "relation": "xReact",
+      "tail": "frustrated"
+    },
+    {
+      "score": 0.4046478867530823,
+      "head": "PersonX is warm and comfortable",
+      "relation": "xReact",
+      "tail": "happy"
+    },
+    {
+      "score": 0.4033552408218384,
+      "head": "PersonX goes to bed with a bad cold",
+      "relation": "xReact",
+      "tail": "sad"
+    },
+    {
+      "score": 0.4033551812171936,
+      "head": "PersonX goes to bed with a bad cold",
+      "relation": "xReact",
+      "tail": "sick"
+    }
+  ]
+}
