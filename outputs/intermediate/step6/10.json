@@ -6,14 +6,14 @@
     "sound"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ excited",
-    "pizza ─[/r/HasReaction]→ happy"
+    "mouse ─[/r/Desires]→ to_throw_out_the_food",
+    "mouse ─[/r/LeadsTo]→ is_grossed_out",
+    "mouse ─[/r/HasReaction]→ delighted"
   ],
   "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often makes people feel excited.",
-    "Pizza often makes people feel happy."
+    "Mouse often comes from a desire to to throw out the food.",
+    "Mouse can lead to is grossed out.",
+    "Mouse often makes people feel delighted."
   ],
-  "response": "Wow, that must have been quite the adventure! Catching a mouse can be tough work, but you handled it well. Maybe now you can finally enjoy a peaceful night. How about ordering a pizza for dinner to celebrate your victory?"
+  "response": "Oh, that's good to know! Catching the mouse should help with the gnawing sounds. But, it might be best to throw out any food that might have been contaminated or that you're unsure about."
 }

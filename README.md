@@ -1,7 +1,136 @@
 # Sense2Say
-Commonsense-augmented dialogue system with explicit reasoning.
 
-Builds an explicit reasoning graph from ConceptNet and SODA, then uses Mistral-7B to refine concepts, select inferences, and generate commonsense-grounded responses.
+**Commonsense-augmented dialogue system with demand-guided knowledge retrieval.**
+
+---
+
+## Motivation
+
+Consider this question:
+
+> *"My car wash is only 500 meters away. Should I walk or drive?"*
+
+A typical LLM answers confidently:
+
+> *"Only 500m? Walk — it's just 5–7 minutes and you avoid the hassle of parking."*
+
+The answer sounds reasonable. But it's wrong. **To get a car wash, you need to bring your car.** Walking is not an option. The LLM failed not because it lacks language ability, but because it missed a structural commonsense fact:
+
+```
+car_wash  ─[HasPrerequisite]→  car_is_present
+```
+
+This kind of knowledge — procedural, relational, implicit — is exactly what structured knowledge graphs like ConceptNet encode. The challenge is not whether to use external knowledge, but **how to retrieve it without polluting the reasoning process**.
+
+Most retrieval-augmented approaches extract knowledge broadly and then ask the LLM to filter it down. By that point, the signal is buried in noise. **Sense2Say takes the opposite approach: let the LLM identify its own knowledge gaps first, then retrieve precisely what it needs.**
+
+---
+
+## Architecture
+
+```
+                      Dialogue Input
+                            │
+              ┌─────────────┴─────────────┐
+              │ (parallel)                │ (parallel)
+              ▼                           ▼
+┌─────────────────────────┐ ┌─────────────────────────────┐
+│  LLM Call 1             │ │  LLM Call 2                 │
+│  Query Analysis         │ │  Topic Planning             │
+│                         │ │                             │
+│  · Explicit queries     │ │  · Maintain topics          │
+│  · Implicit queries     │ │  · Extend topics            │
+└────────────┬────────────┘ └──────────────┬──────────────┘
+             └──────────────┬──────────────┘
+                            │
+                            ▼
+          ┌─────────────────────────────────────┐
+          │  LLM Call 3 · Knowledge Router      │
+          │                                     │
+          │  Given queries + topics, selects    │
+          │  which knowledge type(s) to invoke: │
+          │                                     │
+          │  □ physical  → ConceptNet           │
+          │  □ social    → ATOMIC               │
+          │  □ causal    → ATOMIC               │
+          │  □ temporal  → ConceptNet + Wikidata│
+          │  □ spatial   → VisualGenome         │
+          └─────────────────┬───────────────────┘
+                            │
+                            ▼
+          ┌─────────────────────────────────────┐
+          │  Multi-source Retrieval             │
+          │                                     │
+          │  ConceptNet ──┐                     │
+          │  ATOMIC ──────┼──→  raw fact pool   │
+          │               │     K^F + K^UF      │
+          └─────────────────┬───────────────────┘
+                            │
+                            ▼
+          ┌─────────────────────────────────────┐
+          │  LLM Call 4 · Fact Filtering        │
+          │                                     │
+          │  · Yes → K^S (selected facts)       │
+          │  · No  → refine queries, retry ≤ 2× │
+          └─────────────────┬───────────────────┘
+                            │
+                            ▼
+          ┌─────────────────────────────────────┐
+          │  LLM Call 5 · Commonsense Reasoning │
+          │                                     │
+          │  Dialogue + K^S → chain-of-thought  │
+          │  → explicit Conclusion              │
+          │                                     │
+          │  Prevents surface heuristics from   │
+          │  overriding hard-constraint facts.  │
+          └─────────────────┬───────────────────┘
+                            │
+                            ▼
+          ┌─────────────────────────────────────┐
+          │  LLM Call 6 · Response Generation   │
+          │                                     │
+          │  Dialogue + Conclusion + K^S  →  R  │
+          └─────────────────────────────────────┘
+```
+
+### Knowledge source routing
+
+The Knowledge Router (LLM Call 3) selects one or more source types based on the nature of the queries and topics:
+
+| Subtype | Sources | Relations | Best for |
+|---------|---------|-----------|----------|
+| **physical** | ConceptNet | `usedFor`, `madeOf`, `hasProperty` | Object properties, material composition, functional use |
+| **social** | ATOMIC | `xIntent`, `xReact`, `xNeed` | Emotions, motivations, social norms |
+| **causal** | ATOMIC | `causes`, `xReason` | If–then reasoning, cause and effect |
+| **temporal** | ConceptNet + Wikidata | event ordering, time relations | Action sequences, before/after reasoning |
+| **spatial** | VisualGenome | `on`, `near`, `inside` | Physical layout, spatial relationships between objects |
+
+```python
+if subtype == 'causal':   → ATOMIC     (causes, xReason)
+if subtype == 'social':   → ATOMIC     (xIntent, xReact, xNeed)
+if subtype == 'physical': → ConceptNet (usedFor, madeOf, hasProperty)
+if subtype == 'temporal': → ConceptNet + Wikidata
+if subtype == 'spatial':  → VisualGenome (on, near, inside)
+```
+
+**Example routing decisions:**
+- *"Should I walk or drive to the car wash?"* → **physical** (car wash `usedFor` cleaning car, `hasProperty` requires vehicle)
+- *"My friend seems upset after what I said"* → **social** (xReact, xNeed)
+- *"I dropped my phone in water"* → **causal** (water causes damage)
+- *"I need to cook dinner before guests arrive"* → **temporal** (event ordering)
+- *"Where should I put the vase on the table?"* → **spatial** (on, near)
+
+### Key design decisions
+
+| Decision | Rationale |
+|----------|-----------|
+| Query Analysis and Topic Planning run in parallel | The two tasks are independent; parallelising them reduces latency |
+| Always route through Knowledge Router | Every dialogue goes through knowledge retrieval — the router decides *what* to fetch, not *whether* to fetch |
+| Explicit Knowledge Router call | LLM selects source types based on dialogue semantics rather than always querying all sources |
+| Multi-source retrieval (ConceptNet / ATOMIC / Wikidata / VisualGenome) | Each source covers a different knowledge dimension; the router ensures only relevant ones are queried |
+| K^F + K^UF split | K^F targets identified concepts directly; K^UF explores 1-hop neighbours for unforeseen but relevant facts |
+| Iterative refinement (max 2×) | If Fact Filtering rejects all retrieved facts, refines queries and retries rather than passing noise downstream |
+| Explicit Reasoning step before Response Generation | Derives a hard logical conclusion from K^S before generation; prevents surface heuristics (e.g. "short distance → walk") from overriding hard-constraint facts (e.g. "car wash requires car present") |
 
 ---
 
@@ -9,61 +138,49 @@ Builds an explicit reasoning graph from ConceptNet and SODA, then uses Mistral-7
 
 ```
 Sense2Say/
-├── data/                              # Raw input data (read-only)
-│   ├── dialogues.json                 # Input dialogues (100 conversations)
-│   ├── prompt_examples_block.txt      # Few-shot examples for concept refinement
-│   └── prompt_examples.json
+├── data/
+│   └── dialogues.json                    # 100 input conversations
 │
-├── src/                               # All source packages
-│   ├── knowledge/
-│   │   ├── conceptnet.py              # ConceptNet graph construction + disk cache
-│   │   └── soda_retriever.py          # SODA dataset RAG retrieval
+├── src/
 │   ├── reasoning/
-│   │   ├── concept_refiner.py         # LLM-based concept refinement (Step 2)
-│   │   ├── graph_merger.py            # Merge ConceptNet + SODA inferences (Step 4)
-│   │   ├── inference_selector.py      # LLM-based inference selection (Step 5)
-│   │   └── response_generator.py      # Final response generation (Step 6)
+│   │   ├── query_analyzer.py             # LLM Call 1: explicit + implicit query extraction
+│   │   ├── topic_planner.py              # LLM Call 2: maintain + extend topic planning
+│   │   ├── knowledge_router.py           # LLM Call 3: route to physical/social/causal/temporal sources
+│   │   ├── fact_evaluator.py             # LLM Call 4: fact filtering + query refinement loop
+│   │   ├── reasoner.py                   # LLM Call 5: chain-of-thought reasoning → explicit conclusion
+│   │   └── response_generator.py         # LLM Call 6: response generation from conclusion + K^S
+│   ├── knowledge/
+│   │   ├── conceptnet.py                 # Physical + causal retrieval (K^F + K^UF)
+│   │   └── atomic.py                     # Social + causal + temporal retrieval
 │   ├── models/
-│   │   └── llm.py                     # Unified Mistral-7B model loader
+│   │   └── llm.py                        # Mistral-7B loader (shared across all LLM calls)
 │   └── utils/
-│       └── embeddings.py              # SentenceTransformer singleton wrapper
 │
 ├── configs/
-│   └── pipeline_config.yaml           # All hyperparameters and thresholds
+│   └── pipeline_config.yaml              # All thresholds and model parameters
 │
 ├── prompts/
-│   ├── select_few_shots.txt           # Few-shot examples for inference selection
-│   └── generate_few_shots.txt         # Few-shot examples for response generation
+│   ├── query_analysis.txt                # Few-shot examples for LLM Call 1
+│   ├── topic_planning.txt                # Few-shot examples for LLM Call 2
+│   ├── knowledge_routing.txt             # Few-shot examples for LLM Call 3
+│   ├── fact_evaluation.txt               # Few-shot examples for LLM Call 4
+│   ├── reasoning.txt                     # Few-shot examples for LLM Call 5
+│   └── response_generation.txt           # Few-shot examples for LLM Call 6
 │
 ├── evaluation/
-│   ├── metrics.py                     # GPT-4o pairwise evaluation (A vs B)
-│   ├── postprocessing.py              # Flatten step6 outputs for evaluation
-│   └── results/                       # GPT-4o judgment JSONs
-│       ├── A_baseline_B_Convo.json
-│       ├── A_baseline_B_Mine.json
-│       └── A_Convo_B_Mine.json
+│   ├── metrics.py                        # Pairwise LLM evaluation
+│   ├── postprocessing.py
+│   └── results/
 │
-├── outputs/                           # All generated content (git-ignored)
-│   ├── intermediate/
-│   │   ├── step1/                     # ConceptNet graphs
-│   │   ├── step2/                     # Refined concepts
-│   │   ├── step3/                     # SODA retrieval hits
-│   │   ├── step4/                     # Merged inference graphs
-│   │   ├── step5/                     # Selected inference edges
-│   │   └── step6/                     # Generated responses
-│   ├── responses/                     # Final responses (baseline + system)
+├── outputs/
+│   ├── responses/                        # Final generated responses
 │   └── cache/
-│       └── conceptnet_cache.json      # Auto-populated ConceptNet cache
+│       ├── conceptnet_index.pkl          # Pre-built ConceptNet lookup index
+│       └── atomic_index.pkl              # Pre-built ATOMIC lookup index
 │
-├── legacy/                            # Legacy code (archived, not used)
-│   ├── steps/
-│   ├── modeling/
-│   └── prev_test/
-│
-├── pipeline.py                        # Main entry point
-├── baseline_mistral_basic.py          # Vanilla Mistral baseline (no augmentation)
-├── requirements.txt
-└── README.md
+├── pipeline.py                           # Main entry point
+├── baseline_mistral_basic.py             # Vanilla Mistral baseline (no augmentation)
+└── requirements.txt
 ```
 
 ---
@@ -75,65 +192,28 @@ pip install -r requirements.txt
 python -m spacy download en_core_web_md
 ```
 
+Requires a GPU with at least 24GB VRAM for Mistral-7B (tested on NVIDIA A6000 48GB).
+
 ---
 
 ## Running the Pipeline
 
-All commands should be run from the project root (`Sense2Say/`).
-
-### Step 1 — ConceptNet Graph Construction
-
-Extracts concepts from each dialogue and builds a knowledge graph via the ConceptNet API.
-Results are cached to `outputs/cache/conceptnet_cache.json` so subsequent runs skip API calls.
-
 ```bash
-python pipeline.py --steps 1
-```
-
-### Step 3 — SODA Retrieval
-
-Downloads 100k entries from the SODA dataset and retrieves the top-k matches for each dialogue turn.
-This step is independent of Step 1 and can be run in parallel.
-
-```bash
-python pipeline.py --steps 3
-```
-
-### Step 2 — Concept Refinement (requires GPU)
-
-Uses Mistral-7B to disambiguate vague concept labels (e.g. `team` → `soccer_team`).
-
-```bash
-python pipeline.py --steps 2
-```
-
-### Steps 4–6 — Inference Merging, Selection, Response Generation (requires GPU)
-
-```bash
-python pipeline.py --steps 4
-python pipeline.py --steps 5
-python pipeline.py --steps 6
-```
-
-### Run Full Pipeline
-
-Default runs all steps in order: `1 3 2 4 5 6`.
-
-```bash
+# Full pipeline (all 4 steps)
 python pipeline.py
+
+# Individual steps
+python pipeline.py --steps 1        # Demand analysis only
+python pipeline.py --steps 1 2 3    # Through fact evaluation
 ```
 
-**Recommended order:** Step 1 → Step 3 → Step 2 → Step 4 → Step 5 → Step 6
-
-> Steps 2, 4, 5, 6 all load Mistral-7B. If GPU memory is limited, uncomment only one step at a time.
+The model is loaded once and shared across all steps. Intermediate outputs are held in memory; only final responses are written to disk.
 
 ---
 
-## Running the Baseline
+## Baseline
 
-Vanilla Mistral-7B with no commonsense augmentation. Output saved to `evaluation/results/baseline.json`.
-
-Baseline generation also uses the shared loader in `src/models/llm.py`, and its generation params are configured in `configs/pipeline_config.yaml` under `baseline_generation`.
+Vanilla Mistral-7B with no knowledge augmentation:
 
 ```bash
 python baseline_mistral_basic.py
@@ -143,21 +223,11 @@ python baseline_mistral_basic.py
 
 ## Evaluation
 
-### 1. Flatten step 6 outputs
-
-Merges the 100 individual JSON files from Step 6 into flat lists for evaluation.
+Pairwise comparison using an LLM judge across four dimensions: naturalness, engagingness, specificity, overall quality.
 
 ```bash
-python evaluation/postprocessing.py
-```
-
-### 2. Pairwise GPT-4o evaluation
-
-Compares two systems on naturalness, engagingness, specificity, and overall quality.
-Set your OpenAI API key in `evaluation/metrics.py` before running.
-
-```bash
-python evaluation/metrics.py
+python evaluation/postprocessing.py   # flatten outputs
+python evaluation/metrics.py          # run pairwise evaluation
 ```
 
 Results are saved to `evaluation/results/`.
@@ -166,15 +236,21 @@ Results are saved to `evaluation/results/`.
 
 ## Configuration
 
-All tunable parameters are in `configs/pipeline_config.yaml`:
+```yaml
+# configs/pipeline_config.yaml
 
-| Parameter | Default | Description |
-|-----------|---------|-------------|
-| `soda.top_k` | 20 | Number of SODA hits retrieved per turn |
-| `soda.threshold` | 0.35 | Minimum cosine similarity for SODA retrieval |
-| `inference.sim_threshold` | 0.55 | Minimum similarity to map SODA head to concept node |
-| `conceptnet.max_neighbors` | 3 | Max one-hop neighbours per concept |
-| `concept_refinement.temperature` | 0.0 | Sampling temperature for Step 2 concept refinement |
-| `inference_selection.temperature` | 0.3 | Sampling temperature for Step 5 inference selection |
-| `response_generation.temperature` | 0.7 | Sampling temperature for Step 6 response generation |
-| `baseline_generation.temperature` | 0.7 | Sampling temperature for baseline generation |
+demand_analysis:
+  gap_score_threshold: 0.4      # Below this → skip retrieval
+
+conceptnet:
+  max_neighbors: 3
+  limit_nodes: 50
+
+retrieval:
+  max_iterations: 2             # Max retry loops if facts are insufficient
+  min_useful_facts: 2           # Threshold for "facts are enough"
+
+response_generation:
+  temperature: 0.7
+  max_new_tokens: 256
+```

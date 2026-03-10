@@ -7,8 +7,8 @@
     "weird_occurrence"
   ],
   "selected_inference_edges": [
-    "parking ─[/r/Desires]→ to_find_a_parking_spot",
-    "parking ─[/r/HasReaction]→ frustrated",
-    "parking_garage ─[/r/HasReaction]→ expensive"
+    "luck ─[/r/Desires]→ to_bring_bad_luck_to_others",
+    "luck ─[/r/HasProperty]→ lucky",
+    "luck ─[/r/Desires]→ to_be_successful"
   ]
 }

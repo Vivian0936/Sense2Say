@@ -7,8 +7,8 @@
     "mall"
   ],
   "selected_inference_edges": [
-    "noise ─[/r/HasReaction]→ annoyed",
-    "noise ─[/r/HasReaction]→ frustrated",
-    "noise ─[/r/HasReaction]→ angry"
+    "poor_weather ─[/r/HasReaction]→ anxious",
+    "poor_weather ─[/r/HasReaction]→ upset",
+    "poor_weather ─[/r/HasProperty]→ patient"
   ]
 }

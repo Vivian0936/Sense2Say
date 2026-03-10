@@ -10,14 +10,14 @@
     "club_member"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ satisfied"
+    "club_member ─[/r/LeadsTo]→ is_popular",
+    "president ─[/r/Desires]→ to_be_the_leader",
+    "president ─[/r/HasReaction]→ proud"
   ],
   "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often makes people feel happy.",
-    "Pizza often makes people feel satisfied."
+    "Club member can lead to is popular.",
+    "President often comes from a desire to to be the leader.",
+    "President often makes people feel proud."
   ],
-  "response": "That's impressive! With your financial support, the club can do great things. Maybe you can treat the team to a pizza party to celebrate?"
+  "response": "Congratulations! That's a significant role. It must be exciting to be the leader of your club—maybe you can start by gathering ideas from the members on how to make the club even better."
 }

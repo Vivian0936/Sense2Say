@@ -6,14 +6,13 @@
     "dog"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ sad"
+    "bone ─[/r/HasPrerequisite]→ to_have_a_fascination_with_old_bones",
+    "bone ─[/r/Desires]→ to_study_them",
+    "bone ─[/r/Desires]→ to_find_the_remains_of_his_ancestor"
   ],
   "hints": [
-    "Car often makes people feel happy.",
-    "Car often comes from a desire to to be fixed.",
-    "Car often makes people feel sad."
+    "Bone often comes from a desire to to study them.",
+    "Bone often comes from a desire to to find the remains of his ancestor."
   ],
-  "response": "Oh, the dog will surely enjoy that! I wonder if there's anything you can do to fix that old car of yours—it's been a while, hasn't it?"
+  "response": "You know, I've heard that bones can be interesting to examine—why don't you take a closer look before tossing them out? You might find something interesting!"
 }

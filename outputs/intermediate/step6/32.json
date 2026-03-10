@@ -10,14 +10,14 @@
     "mess"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/Desires]→ to_be_fixed"
+    "party ─[/r/Desires]→ to_be_popular",
+    "party ─[/r/HasReaction]→ good",
+    "party ─[/r/HasProperty]→ sociable"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel sad.",
-    "Car often comes from a desire to to be fixed."
+    "Party often comes from a desire to to be popular.",
+    "Party often makes people feel good.",
+    "Party shows you're sociable."
   ],
-  "response": "Wow, I can only imagine how frustrated your parents must have been. Let's clean up the mess together, and maybe talk to them about ways to make sure something like this doesn't happen again."
+  "response": "That sounds intense, man. Hope you're not feeling too rough today. Maybe you could try some other ways to have fun, like playing sports or video games with friends?"
 }

@@ -7,8 +7,8 @@
     "room"
   ],
   "selected_inference_edges": [
-    "snowball ─[/r/Desires]→ to_make_a_snowball",
-    "snowball ─[/r/Desires]→ to_throw_a_snowball",
-    "snowball ─[/r/HasReaction]→ fun"
+    "door ─[/r/LeadsTo]→ enters_the_room",
+    "door ─[/r/Desires]→ to_get_in",
+    "door ─[/r/Desires]→ to_come_in"
   ]
 }

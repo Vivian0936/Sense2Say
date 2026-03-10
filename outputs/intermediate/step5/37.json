@@ -6,8 +6,6 @@
     "physician"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "medication ─[/r/Desires]→ to_take_the_medication"
+    "medication ─[/r/Desires]→ to_stop_taking_the_medication"
   ]
 }

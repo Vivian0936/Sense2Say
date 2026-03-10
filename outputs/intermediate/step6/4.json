@@ -8,13 +8,14 @@
     "training"
   ],
   "selected_inference_edges": [
-    "computer ─[/r/HasReaction]→ frustrated",
-    "computer ─[/r/HasPrerequisite]→ to_have_a_virus_scan",
-    "computer ─[/r/Desires]→ to_be_fixed"
+    "bicycle ─[/r/HasProperty]→ energetic",
+    "bicycle ─[/r/HasReaction]→ pleased",
+    "bicycle ─[/r/Desires]→ to_ride_her_bike"
   ],
   "hints": [
-    "Computer often makes people feel frustrated.",
-    "Computer often comes from a desire to to be fixed."
+    "Bicycle shows you're energetic.",
+    "Bicycle often makes people feel pleased.",
+    "Bicycle often comes from a desire to to ride her bike."
   ],
-  "response": "That's great! It's always special to share new experiences with loved ones. If you ever feel frustrated teaching her, remember that everyone learns at their own pace; maybe take a break and practice together again later?"
+  "response": "That's great to hear! I bet she'll love riding her bike now—let's hope it brings her lots of joy. When will she be going for her first ride?"
 }

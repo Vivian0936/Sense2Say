@@ -1,0 +1,103 @@
+=== Example 1 ===
+explicit_queries: ["cycling", "commute distance", "bicycle"]
+implicit_queries: ["physical fitness required for cycling", "cycling safety on roads", "weather impact on cycling"]
+maintain_topics: ["cycling commute", "distance and effort"]
+extend_topics: ["cycling safety and gear", "health benefits of cycling"]
+
+Output:
+{
+  "subtypes": ["physical", "causal"]
+}
+
+---
+
+=== Example 2 ===
+explicit_queries: ["friendship conflict", "forgotten birthday", "silent treatment"]
+implicit_queries: ["emotional impact of feeling forgotten", "apology strategies", "guilt and regret"]
+maintain_topics: ["friendship conflict", "reconciliation"]
+extend_topics: ["rebuilding trust", "emotional support strategies"]
+
+Output:
+{
+  "subtypes": ["social"]
+}
+
+---
+
+=== Example 3 ===
+explicit_queries: ["phone dropped in water", "water damage"]
+implicit_queries: ["water damage to electronics", "corrosion process", "data loss risk"]
+maintain_topics: ["phone water damage", "device recovery"]
+extend_topics: ["rice drying method", "repair options"]
+
+Output:
+{
+  "subtypes": ["causal"]
+}
+
+---
+
+=== Example 4 ===
+explicit_queries: ["three-course dinner", "guests arriving at 7pm", "shopping"]
+implicit_queries: ["roast cooking time requirements", "meal prep sequencing", "time pressure"]
+maintain_topics: ["dinner preparation", "time management"]
+extend_topics: ["roast timing", "make-ahead options"]
+
+Output:
+{
+  "subtypes": ["temporal"]
+}
+
+---
+
+=== Example 5 ===
+explicit_queries: ["vase placement", "table arrangement", "living room decor"]
+implicit_queries: ["spatial relationships between objects", "visual balance on table"]
+maintain_topics: ["home decoration", "object placement"]
+extend_topics: ["interior design principles", "symmetry"]
+
+Output:
+{
+  "subtypes": ["spatial"]
+}
+
+---
+
+=== Example 6 ===
+explicit_queries: ["car accident", "injuries", "how to help"]
+implicit_queries: ["causes of car accidents", "trauma and shock response", "first aid requirements", "emotional impact on bystanders"]
+maintain_topics: ["accident scene", "helping injured people"]
+extend_topics: ["emergency services", "psychological impact", "safety procedures"]
+
+Output:
+{
+  "subtypes": ["causal", "social"]
+}
+
+---
+
+=== Example 7 ===
+explicit_queries: ["printer", "ink", "printing document"]
+implicit_queries: ["printer requires ink to function", "printing without ink produces blank page", "prerequisite for printing is having ink"]
+maintain_topics: ["printing", "document preparation"]
+extend_topics: ["alternative printing options", "ink cartridge replacement"]
+
+Output:
+{
+  "subtypes": ["causal"]
+}
+
+---
+
+=== Example 8 ===
+explicit_queries: ["cooking", "pan", "eggs"]
+implicit_queries: ["frying requires pan to be hot first", "cold pan causes eggs to stick", "prerequisite for frying is heated pan"]
+maintain_topics: ["cooking sequence", "breakfast preparation"]
+extend_topics: ["cooking tips", "kitchen safety"]
+
+Output:
+{
+  "subtypes": ["causal"]
+}
+
+---

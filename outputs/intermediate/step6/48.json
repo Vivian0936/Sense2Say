@@ -9,15 +9,7 @@
     "photo",
     "anger"
   ],
-  "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasReaction]→ excited",
-    "camping ─[/r/HasReaction]→ happy"
-  ],
-  "hints": [
-    "Camping often comes from a desire to to go camping.",
-    "Camping often makes people feel excited.",
-    "Camping often makes people feel happy."
-  ],
-  "response": "I'm sorry that the guys didn't include you. Painting can be a great way to channel your frustration too, but maybe try something new next time to help lift your mood—have you ever considered going camping? It can be really exciting and fulfilling."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry to hear that you're having a bad day. Painting can be a great way to cope with feelings like this; have you ever tried painting something that makes you happy to see? Maybe something that reminds you of a favourite memory or place."
 }

@@ -10,14 +10,14 @@
     "Aubrey"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ professional",
-    "doctor ─[/r/HasReaction]→ compassionate",
-    "doctor ─[/r/Desires]→ to_help_the_patient"
+    "boat_trip ─[/r/Desires]→ to_go_on_a_trip",
+    "boat_trip ─[/r/LeadsTo]→ has_a_good_time",
+    "sea ─[/r/HasReaction]→ disappointed"
   ],
   "hints": [
-    "Doctor often makes people feel professional.",
-    "Doctor often makes people feel compassionate.",
-    "Doctor often comes from a desire to to help the patient."
+    "Boat trip often comes from a desire to to go on a trip.",
+    "Boat trip can lead to has a good time.",
+    "Sea often makes people feel disappointed."
   ],
-  "response": "Oh my goodness, that sounds terrifying! Is Aubrey okay? Maybe it's best to get a doctor's check-up just in case."
+  "response": "I cannot believe that happened! I hope Aubrey is okay, and your boat wasn't too damaged. Do you think you'll still go on boat trips despite what happened?"
 }

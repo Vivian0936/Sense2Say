@@ -8,12 +8,13 @@
     "height"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasPrerequisite]→ to_have_a_tent",
-    "camping ─[/r/HasPrerequisite]→ to_have_a_campfire"
+    "mountain ─[/r/Desires]→ to_feel_free",
+    "mountain ─[/r/HasPrerequisite]→ to_be_in_a_place_where_he_could_see_the_mountain",
+    "mountain ─[/r/HasReaction]→ happy"
   ],
   "hints": [
-    "Camping often comes from a desire to to go camping."
+    "Mountain often comes from a desire to to feel free.",
+    "Mountain often makes people feel happy."
   ],
-  "response": "I understand how you feel, but you didn't come this far to turn back now. Let's take a break, catch our breath, and conquer that mountain together."
+  "response": "I see your point, but I understand your fear too. Let's take a short break, catch our breath, and then we can decide if we want to keep going or head back, okay?"
 }

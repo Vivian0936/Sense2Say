@@ -7,8 +7,8 @@
     "medication"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/Desires]→ to_see_a_doctor",
-    "sick ─[/r/HasReaction]→ unhappy",
-    "sick ─[/r/HasReaction]→ sad"
+    "illness ─[/r/LeadsTo]→ is_sent_to_the_hospital",
+    "illness ─[/r/HasReaction]→ unhappy",
+    "illness ─[/r/Desires]→ to_stay_home_from_school"
   ]
 }

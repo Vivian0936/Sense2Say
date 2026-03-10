@@ -5,14 +5,13 @@
     "garage"
   ],
   "selected_inference_edges": [
-    "drive ─[/r/HasReaction]→ excited",
-    "drive ─[/r/HasReaction]→ happy",
-    "drive ─[/r/HasReaction]→ pleased"
+    "dirty_garage ─[/r/HasReaction]→ excited",
+    "dirty_garage ─[/r/LeadsTo]→ has_more_space",
+    "dirty_garage ─[/r/HasPrerequisite]→ to_have_the_motivation_to_clean"
   ],
   "hints": [
-    "Drive often makes people feel excited.",
-    "Drive often makes people feel happy.",
-    "Drive often makes people feel pleased."
+    "Dirty garage often makes people feel excited.",
+    "Dirty garage can lead to has more space."
   ],
-  "response": "Oh, I see where you're coming from—a clean garage can make life feel more organized. It might be time for a good decluttering session; maybe we can make a plan to tidy it up together sometime?"
+  "response": "I suppose it's all about perspective—some people see a dirty garage as an opportunity to create more space or to work on projects without distractions. Maybe you could think of it as a blank canvas!"
 }

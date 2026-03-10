@@ -10,8 +10,8 @@
     "mess"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/Desires]→ to_be_fixed"
+    "party ─[/r/Desires]→ to_be_popular",
+    "party ─[/r/HasReaction]→ good",
+    "party ─[/r/HasProperty]→ sociable"
   ]
 }

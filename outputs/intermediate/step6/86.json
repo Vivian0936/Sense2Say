@@ -6,14 +6,14 @@
     "school"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_diagnose",
-    "doctor ─[/r/Desires]→ to_prescribe_medication"
+    "school ─[/r/HasReaction]→ anxious",
+    "school ─[/r/Desires]→ to_do_well_in_school",
+    "school ─[/r/Desires]→ to_get_good_grades"
   ],
   "hints": [
-    "Doctor often makes people feel concerned.",
-    "Doctor often comes from a desire to to diagnose.",
-    "Doctor often comes from a desire to to prescribe medication."
+    "School often makes people feel anxious.",
+    "School often comes from a desire to to do well in school.",
+    "School often comes from a desire to to get good grades."
   ],
-  "response": "That's great dedication! School can be a really rewarding place—is there a specific class or subject you're excited about today?"
+  "response": "You're dedicated, I can tell. It helps to have a good attitude about school. Maybe we can study together sometime to help each other out?"
 }

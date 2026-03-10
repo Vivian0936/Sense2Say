@@ -7,8 +7,6 @@
     "corner"
   ],
   "selected_inference_edges": [
-    "basketball ─[/r/Requires]→ teamwork",
-    "basketball ─[/r/Desires]→ to_win_a_game",
-    "basketball ─[/r/HasReaction]→ excited"
+    "ball ─[/r/HasReaction]→ frustrated"
   ]
 }

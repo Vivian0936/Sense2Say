@@ -9,8 +9,8 @@
     "open_eye"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ annoyed"
+    "bed ─[/r/HasProperty]→ tired",
+    "bed ─[/r/HasProperty]→ a_good_sleeper",
+    "bed ─[/r/HasProperty]→ tired"
   ]
 }

@@ -6,14 +6,14 @@
     "company"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasProperty]→ broken",
-    "car ─[/r/HasProperty]→ old"
+    "investment ─[/r/HasProperty]→ reckless",
+    "investment ─[/r/HasReaction]→ excited",
+    "investment ─[/r/HasProperty]→ intelligent"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car shows you're broken.",
-    "Car shows you're old."
+    "Investment shows you're reckless.",
+    "Investment often makes people feel excited.",
+    "Investment shows you're intelligent."
   ],
-  "response": "Oops, I'm so sorry that happened. Losing an investment is tough, and it's understandable that you're upset. Let's think about what steps we can take to help you recover from this setback—what can I do to help?"
+  "response": "I'm so sorry to hear that; I really didn't mean for things to turn out like this. Perhaps we can discuss some options for recovering your investment or finding a new investment that aligns better with your goals."
 }

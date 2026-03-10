@@ -6,8 +6,8 @@
     "fish"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/Desires]→ to_get_a_new_car"
+    "cooking_skill ─[/r/HasReaction]→ curious",
+    "cooking_skill ─[/r/LeadsTo]→ becomes_a_better_cook",
+    "cooking_skill ─[/r/Desires]→ to_be_a_chef"
   ]
 }

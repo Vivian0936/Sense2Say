@@ -6,8 +6,8 @@
     "company"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ nervous",
-    "doctor ─[/r/HasReaction]→ excited",
-    "doctor ─[/r/HasReaction]→ worried"
+    "beach ─[/r/Desires]→ to_relax_and_PersonY_wants_to_swim",
+    "beach ─[/r/HasReaction]→ excited",
+    "beach ─[/r/Desires]→ to_be_in_the_sun"
   ]
 }

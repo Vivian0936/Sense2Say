@@ -10,8 +10,8 @@
     "club_member"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ satisfied"
+    "club_member ─[/r/LeadsTo]→ is_popular",
+    "president ─[/r/Desires]→ to_be_the_leader",
+    "president ─[/r/HasReaction]→ proud"
   ]
 }

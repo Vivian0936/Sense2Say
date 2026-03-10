@@ -6,12 +6,12 @@
     "blooming"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasPrerequisite]→ to_have_the_right_gear",
-    "camping ─[/r/HasPrerequisite]→ to_know_what_you_are_doing"
+    "plant ─[/r/Desires]→ to_have_a_new_pet",
+    "plant ─[/r/HasPrerequisite]→ to_learn_the_names_of_plants",
+    "plant ─[/r/HasPrerequisite]→ to_learn_the_names_of_plants"
   ],
   "hints": [
-    "Camping often comes from a desire to to go camping."
+    "Plant often comes from a desire to to have a new pet."
   ],
-  "response": "Cool! I've always found it charming when people name their plants. If you ever need tips on taking care of Manny, I'd be happy to help—I love going camping and learning about the plants I find there."
+  "response": "That's awesome! Naming your plants is so sweet. Manny must be a special one to be the first to bloom. How does it make you feel?"
 }

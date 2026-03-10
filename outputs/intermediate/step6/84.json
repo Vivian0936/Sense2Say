@@ -12,14 +12,14 @@
     "interest"
   ],
   "selected_inference_edges": [
-    "computer ─[/r/HasReaction]→ frustrated",
-    "computer ─[/r/HasReaction]→ annoyed",
-    "computer ─[/r/Desires]→ to_be_fixed"
+    "presidency ─[/r/Desires]→ to_make_a_difference",
+    "presidency ─[/r/Desires]→ to_win",
+    "presidency ─[/r/HasReaction]→ motivated"
   ],
   "hints": [
-    "Computer often makes people feel frustrated.",
-    "Computer often makes people feel annoyed.",
-    "Computer often comes from a desire to to be fixed."
+    "Presidency often comes from a desire to to make a difference.",
+    "Presidency often comes from a desire to to win.",
+    "Presidency often makes people feel motivated."
   ],
-  "response": "That's great to hear! Running as class president will definitely help you develop some important skills for your future in politics. Have you considered focusing on organizing school events and being a bridge between students and faculty? What do you envision for our school community if you are elected?"
+  "response": "Congratulations on your decision to run for class president. It's a great opportunity to make a difference and gain valuable experience for your future in politics. What ideas do you have to make the most impact as class president?"
 }

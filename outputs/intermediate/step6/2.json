@@ -5,15 +5,7 @@
     "brother",
     "success"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_buy_a_car",
-    "car ─[/r/HasReaction]→ excited",
-    "car ─[/r/HasReaction]→ happy"
-  ],
-  "hints": [
-    "Car often comes from a desire to to buy a car.",
-    "Car often makes people feel excited.",
-    "Car often makes people feel happy."
-  ],
-  "response": "I'm sorry to hear that you feel this way, but remember that success means different things to different people. Maybe focusing on something that makes you happy and excited, like buying a car, can help boost your confidence and self-esteem."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "It's completely understandable to feel that way, but remember that success can come in many forms. Try to appreciate your own accomplishments and focus on your own growth—you've got this!"
 }

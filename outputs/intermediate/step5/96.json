@@ -6,8 +6,7 @@
     "oven"
   ],
   "selected_inference_edges": [
-    "oven ─[/r/Desires]→ to_cook_something",
-    "oven ─[/r/HasReaction]→ pleased",
-    "oven ─[/r/HasReaction]→ happy"
+    "oven ─[/r/Desires]→ to_make_dinner",
+    "oven ─[/r/HasReaction]→ pleased"
   ]
 }

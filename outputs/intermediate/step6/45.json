@@ -8,14 +8,14 @@
     "night"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ anxious",
-    "car ─[/r/Desires]→ to_be_unstuck"
+    "snow ─[/r/HasReaction]→ happy",
+    "snow ─[/r/HasReaction]→ frustrated",
+    "snow ─[/r/HasReaction]→ afraid"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel anxious.",
-    "Car often comes from a desire to to be unstuck."
+    "Snow often makes people feel happy.",
+    "Snow often makes people feel frustrated.",
+    "Snow often makes people feel afraid."
   ],
-  "response": "I can see why you're feeling anxious. Let's see if we can dig out your car and get you on your way. If that's too much, maybe you can catch a ride with someone or take public transportation—it's important to be careful in this kind of weather."
+  "response": "Snow can be beautiful, but I can also see how it would be frustrating when you have to get to work. Maybe you could try to shovel a path to your car or call a snow removal service if available."
 }

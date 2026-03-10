@@ -8,14 +8,10 @@
     "addison"
   ],
   "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_buy_a_car",
-    "car ─[/r/HasReaction]→ excited",
-    "car ─[/r/HasReaction]→ happy"
+    "car ─[/r/HasReaction]→ annoyed"
   ],
   "hints": [
-    "Car often comes from a desire to to buy a car.",
-    "Car often makes people feel excited.",
-    "Car often makes people feel happy."
+    "Car often makes people feel annoyed."
   ],
-  "response": "It's not great to hear about those strange noises. Have you tried getting a second opinion? Perhaps you could take it to another mechanic to make sure there's no underlying issue?"
+  "response": "I'm sorry to hear that. It's really frustrating when our cars act up. Have you reached out to any repair shops for a second opinion?"
 }

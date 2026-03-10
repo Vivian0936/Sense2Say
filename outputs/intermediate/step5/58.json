@@ -9,8 +9,8 @@
     "coldness"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ jittery",
-    "coffee ─[/r/HasReaction]→ anxious",
-    "coffee ─[/r/HasReaction]→ alert"
+    "fire ─[/r/HasReaction]→ helpless",
+    "fire ─[/r/LeadsTo]→ is_punished",
+    "fire ─[/r/Desires]→ to_make_sure_the_house_is_warm"
   ]
 }

@@ -7,13 +7,14 @@
     "hand"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/Desires]→ to_start",
-    "car ─[/r/HasPrerequisite]→ to_have_gas"
+    "depressed_state ─[/r/Desires]→ to_feel_better",
+    "depressed_state ─[/r/LeadsTo]→ takes_antidepressants",
+    "depressed_state ─[/r/HasReaction]→ sad"
   ],
   "hints": [
-    "Car often makes people feel broken.",
-    "Car often comes from a desire to to start."
+    "Depressed state often comes from a desire to to feel better.",
+    "Depressed state can lead to takes antidepressants.",
+    "Depressed state often makes people feel sad."
   ],
-  "response": "I'm sorry to hear that. Sometimes when things feel overwhelming, it can help to take a drive and clear your head. Maybe grab your keys and go for a drive, and try to find a new perspective?"
+  "response": "I'm so sorry you're feeling this way. It can be really tough, but remember that it's normal to feel sad sometimes. Have you considered talking to a professional, like a therapist or doctor, to help you work through this? They can provide you with tools and support to help you feel better."
 }

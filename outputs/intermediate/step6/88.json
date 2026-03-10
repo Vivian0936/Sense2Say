@@ -6,15 +6,7 @@
     "change",
     "scenery"
   ],
-  "selected_inference_edges": [
-    "party ─[/r/Desires]→ to_throw_a_party",
-    "party ─[/r/HasReaction]→ excited",
-    "party ─[/r/HasReaction]→ happy"
-  ],
-  "hints": [
-    "Party often comes from a desire to to throw a party.",
-    "Party often makes people feel excited.",
-    "Party often makes people feel happy."
-  ],
-  "response": "I can imagine it might feel good to finally have your own space. How about throwing a small housewarming party to celebrate your new place? It'll be a chance to connect with friends and start making new memories in your new place!"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry to hear about the fights, but moving out is a big step in taking control of your life. How are you adjusting to your new place?"
 }

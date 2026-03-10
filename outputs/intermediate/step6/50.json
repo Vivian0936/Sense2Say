@@ -6,14 +6,14 @@
     "company"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ nervous",
-    "doctor ─[/r/HasReaction]→ excited",
-    "doctor ─[/r/HasReaction]→ worried"
+    "beach ─[/r/Desires]→ to_relax_and_PersonY_wants_to_swim",
+    "beach ─[/r/HasReaction]→ excited",
+    "beach ─[/r/Desires]→ to_be_in_the_sun"
   ],
   "hints": [
-    "Doctor often makes people feel nervous.",
-    "Doctor often makes people feel excited.",
-    "Doctor often makes people feel worried."
+    "Beach often comes from a desire to to relax and PersonY wants to swim.",
+    "Beach often makes people feel excited.",
+    "Beach often comes from a desire to to be in the sun."
   ],
-  "response": "I'm sorry to hear about the job loss—it's a tough situation. Maybe take the day off to rest and take your mind off things; let's go for a walk on the beach instead."
+  "response": "I'm sorry to hear that. Being let go from a job can feel really tough. Let's take advantage of the beach tomorrow to help shake off some of those negative feelings—shall we swim and soak up some sunshine?"
 }

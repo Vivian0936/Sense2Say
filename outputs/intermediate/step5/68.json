@@ -7,8 +7,8 @@
     "chocolate"
   ],
   "selected_inference_edges": [
-    "chocolate ─[/r/Desires]→ to_give_chocolate",
-    "chocolate ─[/r/LeadsTo]→ makes_happy",
-    "chocolate ─[/r/HasReaction]→ happy"
+    "date ─[/r/Desires]→ to_avoid_bad_dates",
+    "date ─[/r/Desires]→ to_be_with_someone",
+    "date ─[/r/Desires]→ to_be_in_a_relationship"
   ]
 }

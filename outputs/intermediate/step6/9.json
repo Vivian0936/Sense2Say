@@ -8,14 +8,14 @@
     "dog"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_play",
-    "dog ─[/r/Desires]→ to_get_exercise",
-    "dog ─[/r/HasReaction]→ happy"
+    "Jan ─[/r/Desires]→ to_see_Jan_again",
+    "Jan ─[/r/Desires]→ to_talk_to_Jan",
+    "house ─[/r/Desires]→ to_see_the_world"
   ],
   "hints": [
-    "Dog often comes from a desire to to play.",
-    "Dog often comes from a desire to to get exercise.",
-    "Dog often makes people feel happy."
+    "Jan often comes from a desire to to see Jan again.",
+    "Jan often comes from a desire to to talk to Jan.",
+    "House often comes from a desire to to see the world."
   ],
-  "response": "I'm sorry to hear that. Dogs are such sensitive creatures; it must have been really upsetting for him. Maybe give him some extra attention to make him feel better."
+  "response": "I'm sorry to hear that. Maybe it's best she stays away for a bit so your dog can relax; perhaps it's time for a break from seeing each other for a while."
 }

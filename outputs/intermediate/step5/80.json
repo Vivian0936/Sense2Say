@@ -9,8 +9,8 @@
     "salary"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/Desires]→ to_drink_coffee"
+    "job ─[/r/HasReaction]→ anxious",
+    "job ─[/r/HasReaction]→ hopeful",
+    "dishwasher_position ─[/r/Desires]→ to_make_her_house_cleaner"
   ]
 }

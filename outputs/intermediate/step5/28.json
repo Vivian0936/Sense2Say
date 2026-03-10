@@ -10,8 +10,8 @@
     "embarrassed_feeling"
   ],
   "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/HasReaction]→ damaged"
+    "father ─[/r/HasReaction]→ loving",
+    "father ─[/r/Desires]→ to_be_with_his_father",
+    "father ─[/r/HasReaction]→ comfortable"
   ]
 }

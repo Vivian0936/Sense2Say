@@ -9,8 +9,8 @@
     "school"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasProperty]→ fast",
-    "car ─[/r/HasProperty]→ expensive",
-    "car ─[/r/Desires]→ to_drive_fast"
+    "study ─[/r/HasProperty]→ intelligent",
+    "tiring_study ─[/r/LeadsTo]→ gets_tired",
+    "grade ─[/r/HasProperty]→ a_poor_student"
   ]
 }

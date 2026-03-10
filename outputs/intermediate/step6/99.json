@@ -10,14 +10,14 @@
     "makeup"
   ],
   "selected_inference_edges": [
-    "concert ─[/r/Desires]→ to_go_to_a_concert",
-    "concert ─[/r/HasReaction]→ happy",
-    "concert ─[/r/HasReaction]→ excited"
+    "drug ─[/r/HasReaction]→ determined",
+    "drug ─[/r/HasReaction]→ scared",
+    "drug ─[/r/LeadsTo]→ is_arrested"
   ],
   "hints": [
-    "Concert often comes from a desire to to go to a concert.",
-    "Concert often makes people feel happy.",
-    "Concert often makes people feel excited."
+    "Drug often makes people feel determined.",
+    "Drug often makes people feel scared.",
+    "Drug can lead to is arrested."
   ],
-  "response": "You sound like you're ready to have some fun! Let's head to the reception, freshen up, and maybe dance a bit to get the party started."
+  "response": "Don't worry, I'm sure the reception will be more upbeat. Maybe take a few minutes to freshen up and recharge yourself; it'll make you feel better."
 }

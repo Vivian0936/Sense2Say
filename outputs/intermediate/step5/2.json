@@ -5,9 +5,5 @@
     "brother",
     "success"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_buy_a_car",
-    "car ─[/r/HasReaction]→ excited",
-    "car ─[/r/HasReaction]→ happy"
-  ]
+  "selected_inference_edges": []
 }

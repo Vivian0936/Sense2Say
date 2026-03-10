@@ -6,8 +6,8 @@
     "music"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/Desires]→ to_get_better",
-    "sick ─[/r/Desires]→ to_see_a_doctor",
-    "sick ─[/r/HasReaction]→ worried"
+    "music ─[/r/Desires]→ to_be_distracted",
+    "music ─[/r/Desires]→ to_hear_the_music",
+    "music ─[/r/Desires]→ to_dance"
   ]
 }

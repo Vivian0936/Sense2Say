@@ -12,8 +12,6 @@
     "taxi"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_make_an_appointment",
-    "doctor ─[/r/LeadsTo]→ gets_prescribed_medication",
-    "doctor ─[/r/LeadsTo]→ receives_a_diagnosis"
+    "party ─[/r/Desires]→ to_have_fun"
   ]
 }

@@ -6,14 +6,14 @@
     "fish"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/Desires]→ to_get_a_new_car"
+    "cooking_skill ─[/r/HasReaction]→ curious",
+    "cooking_skill ─[/r/LeadsTo]→ becomes_a_better_cook",
+    "cooking_skill ─[/r/Desires]→ to_be_a_chef"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often comes from a desire to to be fixed.",
-    "Car often comes from a desire to to get a new car."
+    "Cooking skill often makes people feel curious.",
+    "Cooking skill can lead to becomes a better cook.",
+    "Cooking skill often comes from a desire to to be a chef."
   ],
-  "response": "That's fantastic! I love when people get excited about cooking. What made you choose fish for your show-off dish?"
+  "response": "That sounds delicious! I'd love to taste it sometime. Cooking is such a great way to express your creativity—have you considered taking a cooking class to learn new techniques?"
 }

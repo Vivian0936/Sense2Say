@@ -4,14 +4,14 @@
     "book"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "book ─[/r/HasReaction]→ overloaded",
+    "book ─[/r/HasProperty]→ a_bookworm",
+    "book ─[/r/Desires]→ to_be_a_better_person"
   ],
   "hints": [
-    "Coffee often makes people feel energized.",
-    "Coffee often makes people feel alert.",
-    "Coffee often makes people feel focused."
+    "Book often makes people feel overloaded.",
+    "Book shows you're a bookworm.",
+    "Book often comes from a desire to to be a better person."
   ],
-  "response": "That's fantastic! Let's grab a coffee and discuss our favorite books while we enjoy the caffeine boost."
+  "response": "I can see you're a fellow bookworm! Reading can be a great way to learn and grow. Maybe we can share book recommendations sometime—what kind of books are you into?"
 }

@@ -4,15 +4,7 @@
     "happiness",
     "warning_signal"
   ],
-  "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
-  ],
-  "hints": [
-    "Doctor often makes people feel concerned.",
-    "Doctor often comes from a desire to to help the patient.",
-    "Doctor shows you're knowledgeable."
-  ],
-  "response": "No problem at all! I'm glad I could help. If there's anything else you need, don't hesitate to ask. I'm here to make sure you're taken care of."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry about that, I'll make sure to be more mindful next time. Do you need some extra time to wake up before we start our day?"
 }

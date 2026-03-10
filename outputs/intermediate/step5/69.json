@@ -6,8 +6,7 @@
     "moment"
   ],
   "selected_inference_edges": [
-    "snow ─[/r/Desires]→ to_play_in_the_snow",
-    "snow ─[/r/HasReaction]→ cold",
-    "snow ─[/r/HasReaction]→ fun"
+    "love ─[/r/HasReaction]→ hurt",
+    "love ─[/r/HasReaction]→ happy"
   ]
 }

@@ -5,15 +5,7 @@
     "guy",
     "exclusivity"
   ],
-  "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ excited"
-  ],
-  "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often makes people feel happy.",
-    "Pizza often makes people feel excited."
-  ],
-  "response": "That's wonderful news! I'm happy to hear that you both have decided to commit to each other. Maybe you two could celebrate with some pizza and watch a movie?"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "It's great to hear that you've decided to take the next step in your relationship. How do you feel about the decision you two made? Have you talked about your future together yet?"
 }

@@ -5,9 +5,5 @@
     "Parent",
     "Angry_State"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_get_it_fixed",
-    "car ─[/r/HasProperty]→ expensive"
-  ]
+  "selected_inference_edges": []
 }

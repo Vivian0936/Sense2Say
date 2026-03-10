@@ -8,8 +8,8 @@
     "dog"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_play",
-    "dog ─[/r/Desires]→ to_get_exercise",
-    "dog ─[/r/HasReaction]→ happy"
+    "Jan ─[/r/Desires]→ to_see_Jan_again",
+    "Jan ─[/r/Desires]→ to_talk_to_Jan",
+    "house ─[/r/Desires]→ to_see_the_world"
   ]
 }

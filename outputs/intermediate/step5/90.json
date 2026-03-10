@@ -7,8 +7,8 @@
     "dinner"
   ],
   "selected_inference_edges": [
-    "dinner ─[/r/Desires]→ to_go_to_a_restaurant",
-    "dinner ─[/r/Desires]→ to_cook",
-    "dinner ─[/r/HasReaction]→ satisfied"
+    "night ─[/r/HasReaction]→ content",
+    "peaceful_night ─[/r/HasPrerequisite]→ to_feel_relaxed",
+    "peaceful_night ─[/r/HasPrerequisite]→ to_feel_peaceful"
   ]
 }

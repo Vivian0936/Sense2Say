@@ -8,8 +8,6 @@
     "addison"
   ],
   "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_buy_a_car",
-    "car ─[/r/HasReaction]→ excited",
-    "car ─[/r/HasReaction]→ happy"
+    "car ─[/r/HasReaction]→ annoyed"
   ]
 }

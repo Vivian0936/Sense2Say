@@ -8,8 +8,8 @@
     "discussion"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasProperty]→ contains_caffeine",
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/LeadsTo]→ is_awake"
+    "contract ─[/r/HasReaction]→ discouraged",
+    "contract ─[/r/HasReaction]→ determined",
+    "contract ─[/r/LeadsTo]→ is_angry"
   ]
 }

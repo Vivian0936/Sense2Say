@@ -9,8 +9,8 @@
     "birthday_cake"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_go_for_a_walk",
-    "dog ─[/r/HasReaction]→ energetic",
-    "dog ─[/r/HasReaction]→ friendly"
+    "birthday_party ─[/r/Desires]→ to_make_a_party_for_her_friends",
+    "birthday_party ─[/r/HasReaction]→ happy",
+    "birthday_party ─[/r/Desires]→ to_make_everyone_happy"
   ]
 }

@@ -4,9 +4,5 @@
     "happiness",
     "warning_signal"
   ],
-  "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
-  ]
+  "selected_inference_edges": []
 }

@@ -10,14 +10,14 @@
     "embarrassed_feeling"
   ],
   "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/HasReaction]→ damaged"
+    "father ─[/r/HasReaction]→ loving",
+    "father ─[/r/Desires]→ to_be_with_his_father",
+    "father ─[/r/HasReaction]→ comfortable"
   ],
   "hints": [
-    "Car often comes from a desire to to get fixed.",
-    "Car often makes people feel broken.",
-    "Car often makes people feel damaged."
+    "Father often makes people feel loving.",
+    "Father often comes from a desire to to be with his father.",
+    "Father often makes people feel comfortable."
   ],
-  "response": "It's understandable he might be embarrassed. It could be a sensitive topic for him. Let's give him some time, and try again when he feels ready to share."
+  "response": "It's understandable that he'd be embarrassed about those stories. Next time, maybe try a more casual setting where he'll feel more comfortable to open up; Like asking while you're both watching a movie together or cooking something together."
 }

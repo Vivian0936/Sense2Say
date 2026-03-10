@@ -9,14 +9,14 @@
     "checkout_line"
   ],
   "selected_inference_edges": [
-    "large_pepperoni_pizza ─[/r/Desires]→ to_eat_a_large_pepperoni_pizza",
-    "large_pepperoni_pizza ─[/r/HasReaction]→ excited",
-    "large_pepperoni_pizza ─[/r/HasReaction]→ happy"
+    "shopping_item ─[/r/Desires]→ to_be_prepared_for_the_future",
+    "shopping_item ─[/r/LeadsTo]→ gets_a_discount",
+    "shopping_item ─[/r/HasReaction]→ excited"
   ],
   "hints": [
-    "Large pepperoni pizza often comes from a desire to to eat a large pepperoni pizza.",
-    "Large pepperoni pizza often makes people feel excited.",
-    "Large pepperoni pizza often makes people feel happy."
+    "Shopping item often comes from a desire to to be prepared for the future.",
+    "Shopping item can lead to gets a discount.",
+    "Shopping item often makes people feel excited."
   ],
-  "response": "Oh wow, that sounds like a fun shopping trip! Shopping with friends can be a great way to unwind. Was there anything in particular that caught your eye? Maybe it's the large pepperoni pizza that you're excited about?"
+  "response": "Sounds like you got all the necessities! Did you manage to grab a good deal or two? I bet you'll have fun trying out your new stuff."
 }

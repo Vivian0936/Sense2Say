@@ -9,8 +9,8 @@
     "alarm_clock"
   ],
   "selected_inference_edges": [
-    "tired ─[/r/Desires]→ to_take_a_nap",
-    "tired ─[/r/Desires]→ to_go_to_bed",
-    "tired ─[/r/HasReaction]→ sleepy"
+    "late_time ─[/r/HasReaction]→ annoyed",
+    "late_time ─[/r/LeadsTo]→ is_reprimanded",
+    "office ─[/r/Desires]→ to_be_in_charge"
   ]
 }

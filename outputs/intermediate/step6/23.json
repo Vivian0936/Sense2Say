@@ -11,14 +11,14 @@
     "home"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasProperty]→ caffeinated",
-    "caffeine ─[/r/HasReaction]→ alert",
-    "caffeine ─[/r/HasReaction]→ awake"
+    "bus ─[/r/Desires]→ to_be_independent",
+    "bus ─[/r/HasProperty]→ practical",
+    "bus ─[/r/HasReaction]→ safe"
   ],
   "hints": [
-    "Coffee shows you're caffeinated.",
-    "Caffeine often makes people feel alert.",
-    "Caffeine often makes people feel awake."
+    "Bus often comes from a desire to to be independent.",
+    "Bus shows you're practical.",
+    "Bus often makes people feel safe."
   ],
-  "response": "I'm sorry to hear that—it can be frustrating to rely on public transportation. Maybe getting a cup of coffee before your bus ride could help keep you alert and awake so you don't miss it."
+  "response": "I'm sorry to hear that the bus system's been unreliable for you. Let's see if there's a more efficient way to get home, like carpooling or biking; it'll give you more control and freedom."
 }

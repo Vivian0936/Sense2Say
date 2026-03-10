@@ -7,15 +7,7 @@
     "agreement",
     "offensive_action"
   ],
-  "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/Desires]→ to_order_pizza",
-    "pizza ─[/r/HasReaction]→ happy"
-  ],
-  "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often comes from a desire to to order pizza.",
-    "Pizza often makes people feel happy."
-  ],
-  "response": "I'm glad we can still talk. Let's grab a pizza together soon and catch up. It'll be a nice way to put this behind us. How about it?"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I can understand why you might feel frustrated, but it's important to remember that everyone has their own quirks and ways of expressing love. Let's try to find some common ground with your girlfriend, and maybe even discuss ways to communicate more effectively."
 }

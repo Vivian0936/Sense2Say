@@ -6,14 +6,12 @@
     "moment"
   ],
   "selected_inference_edges": [
-    "snow ─[/r/Desires]→ to_play_in_the_snow",
-    "snow ─[/r/HasReaction]→ cold",
-    "snow ─[/r/HasReaction]→ fun"
+    "love ─[/r/HasReaction]→ hurt",
+    "love ─[/r/HasReaction]→ happy"
   ],
   "hints": [
-    "Snow often comes from a desire to to play in the snow.",
-    "Snow often makes people feel cold.",
-    "Snow often makes people feel fun."
+    "Love often makes people feel hurt.",
+    "Love often makes people feel happy."
   ],
-  "response": "That's really special! It sounds like love at first sight may not always be about physical attraction, but rather a deep connection. Do you think she feels the same way?"
+  "response": "I can understand that—it's a powerful feeling. It's great that you've found someone who makes you feel that way. Is there anything you can do to show her that you feel the same way?"
 }

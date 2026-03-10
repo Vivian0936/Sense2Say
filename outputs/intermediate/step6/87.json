@@ -7,14 +7,14 @@
     "mall"
   ],
   "selected_inference_edges": [
-    "noise ─[/r/HasReaction]→ annoyed",
-    "noise ─[/r/HasReaction]→ frustrated",
-    "noise ─[/r/HasReaction]→ angry"
+    "poor_weather ─[/r/HasReaction]→ anxious",
+    "poor_weather ─[/r/HasReaction]→ upset",
+    "poor_weather ─[/r/HasProperty]→ patient"
   ],
   "hints": [
-    "Noise often makes people feel annoyed.",
-    "Noise often makes people feel frustrated.",
-    "Noise often makes people feel angry."
+    "Poor weather often makes people feel anxious.",
+    "Poor weather often makes people feel upset.",
+    "Poor weather shows you're patient."
   ],
-  "response": "I can imagine that the mall would be quite noisy during bad weather. How did you manage to handle all the noise?"
+  "response": "That's too bad about the weather—it can definitely bring out some mixed feelings. Even though it's pouring outside, making a few trips to the mall can be a good way to pass the time; what did you end up finding?"
 }

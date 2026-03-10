@@ -9,8 +9,8 @@
     "checkout_line"
   ],
   "selected_inference_edges": [
-    "large_pepperoni_pizza ─[/r/Desires]→ to_eat_a_large_pepperoni_pizza",
-    "large_pepperoni_pizza ─[/r/HasReaction]→ excited",
-    "large_pepperoni_pizza ─[/r/HasReaction]→ happy"
+    "shopping_item ─[/r/Desires]→ to_be_prepared_for_the_future",
+    "shopping_item ─[/r/LeadsTo]→ gets_a_discount",
+    "shopping_item ─[/r/HasReaction]→ excited"
   ]
 }

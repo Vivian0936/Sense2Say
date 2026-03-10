@@ -12,8 +12,8 @@
     "home"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ angry"
+    "shelter ─[/r/LeadsTo]→ and_PersonY_are_successful",
+    "shelter ─[/r/HasReaction]→ motivated",
+    "shelter ─[/r/HasPrerequisite]→ to_have_a_plan"
   ]
 }

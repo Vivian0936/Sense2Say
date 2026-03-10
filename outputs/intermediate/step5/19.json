@@ -7,8 +7,8 @@
     "staircase"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+    "glass ─[/r/LeadsTo]→ can_see_better",
+    "glass ─[/r/Desires]→ to_see_better",
+    "staircase ─[/r/Desires]→ to_go_to_bed"
   ]
 }

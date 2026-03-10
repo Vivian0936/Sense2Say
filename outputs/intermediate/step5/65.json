@@ -8,8 +8,8 @@
     "crispy_texture"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/HasReaction]→ alert"
+    "breakfast ─[/r/HasReaction]→ content",
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/Desires]→ to_eat_a_lot_of_food"
   ]
 }

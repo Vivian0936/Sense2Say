@@ -7,9 +7,5 @@
     "mile",
     "car_service"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ worried"
-  ]
+  "selected_inference_edges": []
 }

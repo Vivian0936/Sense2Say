@@ -6,8 +6,8 @@
     "angry_emotion"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_see_a_doctor",
-    "doctor ─[/r/HasReaction]→ reassured",
-    "doctor ─[/r/HasReaction]→ concerned"
+    "angry_emotion ─[/r/LeadsTo]→ is_upset",
+    "angry_emotion ─[/r/LeadsTo]→ is_reprimanded_by_PersonY",
+    "angry_emotion ─[/r/HasProperty]→ aggressive"
   ]
 }

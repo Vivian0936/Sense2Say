@@ -8,14 +8,14 @@
     "hamburger"
   ],
   "selected_inference_edges": [
-    "museum ─[/r/Desires]→ to_take_kids_to_a_museum",
-    "museum ─[/r/HasReaction]→ educational",
-    "museum ─[/r/HasReaction]→ enjoyable"
+    "nap ─[/r/HasReaction]→ refreshed",
+    "hunger ─[/r/Desires]→ to_eat",
+    "nap ─[/r/LeadsTo]→ wakes_up_refreshed"
   ],
   "hints": [
-    "Museum often comes from a desire to to take kids to a museum.",
-    "Museum often makes people feel educational.",
-    "Museum often makes people feel enjoyable."
+    "Nap often makes people feel refreshed.",
+    "Hunger often comes from a desire to to eat.",
+    "Nap can lead to wakes up refreshed."
   ],
-  "response": "That sounds like a great way to spend the day! While you wait for your food, why not take a short break and then take a nap afterwards? You'll wake up feeling rested and ready for dinner!"
+  "response": "That sounds like a good idea. Order some food and have a nice meal before you take a nap. That way, you'll be able to rest and wake up feeling refreshed."
 }

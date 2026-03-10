@@ -8,8 +8,8 @@
     "hamburger"
   ],
   "selected_inference_edges": [
-    "museum ─[/r/Desires]→ to_take_kids_to_a_museum",
-    "museum ─[/r/HasReaction]→ educational",
-    "museum ─[/r/HasReaction]→ enjoyable"
+    "nap ─[/r/HasReaction]→ refreshed",
+    "hunger ─[/r/Desires]→ to_eat",
+    "nap ─[/r/LeadsTo]→ wakes_up_refreshed"
   ]
 }

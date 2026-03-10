@@ -7,8 +7,8 @@
     "follower"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ sad"
+    "story ─[/r/Desires]→ to_tell_the_story",
+    "story ─[/r/HasProperty]→ intelligent",
+    "story ─[/r/HasProperty]→ persistent"
   ]
 }

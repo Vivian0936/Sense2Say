@@ -6,8 +6,8 @@
     "school"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_diagnose",
-    "doctor ─[/r/Desires]→ to_prescribe_medication"
+    "school ─[/r/HasReaction]→ anxious",
+    "school ─[/r/Desires]→ to_do_well_in_school",
+    "school ─[/r/Desires]→ to_get_good_grades"
   ]
 }

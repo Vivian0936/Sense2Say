@@ -6,8 +6,8 @@
     "stomach"
   ],
   "selected_inference_edges": [
-    "dinner ─[/r/LeadsTo]→ eats_dinner",
-    "dinner ─[/r/Desires]→ to_eat_something",
-    "dinner ─[/r/HasReaction]→ content"
+    "meal ─[/r/LeadsTo]→ eats_a_large_meal",
+    "hunger ─[/r/HasReaction]→ content",
+    "hunger ─[/r/HasProperty]→ kind"
   ]
 }

@@ -6,8 +6,8 @@
     "ivory_keys"
   ],
   "selected_inference_edges": [
-    "car ─[/r/Desires]→ to_buy_a_car",
-    "car ─[/r/HasReaction]→ excited",
-    "car ─[/r/HasReaction]→ happy"
+    "piano ─[/r/LeadsTo]→ is_inspired_to_learn_to_play_the_piano",
+    "piano ─[/r/HasReaction]→ moved",
+    "piano ─[/r/HasReaction]→ confident"
   ]
 }

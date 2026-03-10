@@ -3,15 +3,7 @@
   "central_words": [
     "Carson"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ worried"
-  ],
-  "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel annoyed.",
-    "Car often makes people feel worried."
-  ],
-  "response": "I bet it was a lot to handle. Maybe you could suggest he rent a moving truck next time or get some help from friends—that would make things easier."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "Wow, it sounds like Carson has a lot on his plate. That's a big help from you; let's see what else we can do to make his move easier."
 }

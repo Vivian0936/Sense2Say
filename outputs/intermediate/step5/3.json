@@ -9,8 +9,8 @@
     "beer"
   ],
   "selected_inference_edges": [
-    "job_interview ─[/r/Desires]→ to_get_the_job",
-    "job_interview ─[/r/HasReaction]→ nervous",
-    "job_interview ─[/r/HasReaction]→ excited"
+    "stressful_life ─[/r/Desires]→ to_be_happy",
+    "stressful_life ─[/r/HasReaction]→ stressed",
+    "stressful_life ─[/r/HasReaction]→ frustrated"
   ]
 }

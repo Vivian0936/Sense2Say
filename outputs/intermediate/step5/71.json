@@ -6,8 +6,8 @@
     "care"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/HasReaction]→ angry"
+    "money ─[/r/LeadsTo]→ is_richer",
+    "money ─[/r/LeadsTo]→ has_more_money",
+    "sale ─[/r/HasPrerequisite]→ to_be_in_a_job"
   ]
 }

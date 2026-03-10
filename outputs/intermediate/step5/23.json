@@ -11,8 +11,8 @@
     "home"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasProperty]→ caffeinated",
-    "caffeine ─[/r/HasReaction]→ alert",
-    "caffeine ─[/r/HasReaction]→ awake"
+    "bus ─[/r/Desires]→ to_be_independent",
+    "bus ─[/r/HasProperty]→ practical",
+    "bus ─[/r/HasReaction]→ safe"
   ]
 }

@@ -8,14 +8,14 @@
     "discussion"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasProperty]→ contains_caffeine",
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/LeadsTo]→ is_awake"
+    "contract ─[/r/HasReaction]→ discouraged",
+    "contract ─[/r/HasReaction]→ determined",
+    "contract ─[/r/LeadsTo]→ is_angry"
   ],
   "hints": [
-    "Coffee shows you're contains caffeine.",
-    "Coffee often comes from a desire to to drink coffee.",
-    "Coffee can lead to is awake."
+    "Contract often makes people feel discouraged.",
+    "Contract often makes people feel determined.",
+    "Contract can lead to is angry."
   ],
-  "response": "You know what'd help clear that up? Grabbing a cup of coffee and going over it together. That way, we can make sure we didn't miss anything important."
+  "response": "I know it felt overwhelming, but you've already shown that you're determined—let's break it down together and make sure we're good to go. How about we start by identifying the key points, then discuss them one by one?"
 }

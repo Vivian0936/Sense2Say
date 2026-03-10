@@ -1,0 +1,87 @@
+=== Example 1 ===
+Dialogue:
+S1: Hey, how are you doing today?
+S2: I'm doing great, thanks for asking! How about you?
+S1: Pretty good! Just enjoying the nice weather.
+
+Output:
+{
+  "explicit_queries": ["weather", "well-being"],
+  "implicit_queries": []
+}
+
+---
+
+=== Example 2 ===
+Dialogue:
+S1: I want to start cycling to work. It's about 8 kilometers each way.
+
+Output:
+{
+  "explicit_queries": ["cycling", "commute distance", "bicycle"],
+  "implicit_queries": ["physical fitness required for cycling", "cycling safety on roads", "weather impact on cycling", "time comparison to other commutes"]
+}
+
+---
+
+=== Example 3 ===
+Dialogue:
+S1: My best friend got really upset after our argument last night and now she won't respond to my messages.
+S2: Oh no, that sounds really hard. What was the argument about?
+S1: I forgot her birthday and she found out I remembered everyone else's.
+
+Output:
+{
+  "explicit_queries": ["friendship conflict", "forgotten birthday", "silent treatment"],
+  "implicit_queries": ["emotional impact of feeling forgotten", "how to repair a friendship after betrayal", "apology strategies", "guilt and regret"]
+}
+
+---
+
+=== Example 4 ===
+Dialogue:
+S1: I need to cook a three-course dinner for eight guests arriving at 7pm. It's currently 4pm and I haven't started shopping yet.
+S2: That's quite the challenge! Do you have a menu planned?
+S1: Not really. I was thinking soup, then maybe a roast, and something chocolate for dessert.
+
+Output:
+{
+  "explicit_queries": ["three-course dinner", "roast preparation", "chocolate dessert", "soup", "grocery shopping"],
+  "implicit_queries": ["roast cooking time requirements", "time management for multi-course cooking", "ingredients for soup and chocolate dessert", "meal prep sequencing", "shopping list planning"]
+}
+
+---
+
+=== Example 5 ===
+Dialogue:
+S1: I need to move some furniture to my new apartment three blocks away. Should I just carry it myself or rent a truck?
+
+Output:
+{
+  "explicit_queries": ["moving furniture", "truck rental", "carrying furniture"],
+  "implicit_queries": [
+    "purpose of the trip is to transport heavy furniture",
+    "furniture is too heavy and bulky to carry by hand over a distance",
+    "renting a truck is necessary because the task requires transporting large objects",
+    "short distance does not eliminate the need for a vehicle when the cargo requires one"
+  ]
+}
+
+---
+
+=== Example 6 ===
+Dialogue:
+S1: My dog needs a bath. The pet groomer is nearby. Should I walk there with my dog or take a taxi?
+
+Output:
+{
+  "explicit_queries": ["pet groomer", "dog bath", "walking with dog", "taxi"],
+  "implicit_queries": [
+    "purpose of the trip is to get the dog groomed",
+    "the dog must be physically brought to the groomer",
+    "walking with the dog is feasible if the dog can walk that distance",
+    "a taxi may be needed if the dog is large, elderly, or the distance is too far to walk"
+  ]
+}
+
+---

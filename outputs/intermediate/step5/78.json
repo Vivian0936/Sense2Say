@@ -16,8 +16,8 @@
     "drinking_water"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ worried"
+    "draft ─[/r/HasReaction]→ upset",
+    "draft ─[/r/HasReaction]→ resentful",
+    "paper ─[/r/HasReaction]→ proud"
   ]
 }

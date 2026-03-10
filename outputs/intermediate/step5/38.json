@@ -8,8 +8,8 @@
     "pillow"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/HasReaction]→ worried",
-    "sick ─[/r/HasReaction]→ scared",
-    "sick ─[/r/Desires]→ to_get_better"
+    "tooth ─[/r/HasProperty]→ accident-prone",
+    "tooth ─[/r/HasReaction]→ nervous",
+    "tooth ─[/r/HasReaction]→ pain"
   ]
 }

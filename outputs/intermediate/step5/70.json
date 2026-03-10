@@ -9,8 +9,8 @@
     "accounting_field"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ relieved",
-    "doctor ─[/r/Desires]→ to_get_better",
-    "doctor ─[/r/Desires]→ to_understand_the_symptoms"
+    "debt ─[/r/LeadsTo]→ has_more_money",
+    "debt ─[/r/Desires]→ to_do_good_things",
+    "debt ─[/r/HasReaction]→ safe"
   ]
 }

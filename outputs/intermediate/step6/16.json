@@ -7,14 +7,14 @@
     "funny_quality"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ angry",
-    "car ─[/r/Desires]→ to_be_repaired"
+    "stand ─[/r/HasReaction]→ determined",
+    "stand ─[/r/HasProperty]→ promiscuous",
+    "stand ─[/r/HasReaction]→ guilty"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel angry.",
-    "Car often comes from a desire to to be repaired."
+    "Stand often makes people feel determined.",
+    "Stand shows you're promiscuous.",
+    "Stand often makes people feel guilty."
   ],
-  "response": "It's great to see your hard work pay off! So, any car trouble lately?"
+  "response": "Congratulations on your success—it's clear that you're putting in the hard work to make it in LA. Keep pushing forward!"
 }

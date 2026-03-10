@@ -7,14 +7,14 @@
     "follower"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ sad"
+    "story ─[/r/Desires]→ to_tell_the_story",
+    "story ─[/r/HasProperty]→ intelligent",
+    "story ─[/r/HasProperty]→ persistent"
   ],
   "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often makes people feel happy.",
-    "Pizza often makes people feel sad."
+    "Story often comes from a desire to to tell the story.",
+    "Story shows you're intelligent.",
+    "Story shows you're persistent."
   ],
-  "response": "Wow, that's fantastic! You must feel really proud to have such a positive response. Would it make your day even better if we went to grab a pizza together to celebrate?"
+  "response": "That's amazing! It's great to see your hard work pay off and for people to appreciate your intelligence and persistence. Keep writing and sharing your stories."
 }

@@ -6,14 +6,13 @@
     "care"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/HasReaction]→ angry"
+    "money ─[/r/LeadsTo]→ is_richer",
+    "money ─[/r/LeadsTo]→ has_more_money",
+    "sale ─[/r/HasPrerequisite]→ to_be_in_a_job"
   ],
   "hints": [
-    "Car often makes people feel happy.",
-    "Car often makes people feel sad.",
-    "Car often makes people feel angry."
+    "Money can lead to is richer.",
+    "Money can lead to has more money."
   ],
-  "response": "That's awesome! Selling cars can be quite a challenge. How does it feel to have made a good sale?"
+  "response": "That's impressive! With more money, you'll have more opportunities to explore new things. What are you planning to do with your new earnings?"
 }

@@ -8,8 +8,8 @@
     "night"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ anxious",
-    "car ─[/r/Desires]→ to_be_unstuck"
+    "snow ─[/r/HasReaction]→ happy",
+    "snow ─[/r/HasReaction]→ frustrated",
+    "snow ─[/r/HasReaction]→ afraid"
   ]
 }

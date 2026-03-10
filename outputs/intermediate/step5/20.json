@@ -7,8 +7,8 @@
     "player"
   ],
   "selected_inference_edges": [
-    "programming ─[/r/Desires]→ to_learn_programming",
-    "programming ─[/r/HasReaction]→ challenging",
-    "programming ─[/r/HasReaction]→ rewarding"
+    "ball ─[/r/HasReaction]→ amazed",
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/Desires]→ to_be_part_of_the_team"
   ]
 }

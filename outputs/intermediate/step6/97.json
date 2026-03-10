@@ -7,14 +7,14 @@
     "easy_fishing"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/HasReaction]→ fun",
-    "camping ─[/r/Desires]→ to_enjoy_camping",
-    "camping ─[/r/HasReaction]→ happy"
+    "fishing_hook ─[/r/Desires]→ to_remove_the_hooks",
+    "fishing ─[/r/HasProperty]→ wise",
+    "fishing ─[/r/Desires]→ to_rest"
   ],
   "hints": [
-    "Camping often makes people feel fun.",
-    "Camping often comes from a desire to to enjoy camping.",
-    "Camping often makes people feel happy."
+    "Fishing hook often comes from a desire to to remove the hooks.",
+    "Fishing shows you're wise.",
+    "Fishing often comes from a desire to to rest."
   ],
-  "response": "You're in for a great time, fishing is such a fun part of camping! Let me show you how to bait the hook properly so you can catch some fish and be happy during our camping trip."
+  "response": "That's great! I'll show you how to bait the hook, and then you can relax and enjoy fishing. Let's start with some worms or lures on the hook; I'll guide you through the steps."
 }

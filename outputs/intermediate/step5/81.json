@@ -5,8 +5,8 @@
     "garage"
   ],
   "selected_inference_edges": [
-    "drive ─[/r/HasReaction]→ excited",
-    "drive ─[/r/HasReaction]→ happy",
-    "drive ─[/r/HasReaction]→ pleased"
+    "dirty_garage ─[/r/HasReaction]→ excited",
+    "dirty_garage ─[/r/LeadsTo]→ has_more_space",
+    "dirty_garage ─[/r/HasPrerequisite]→ to_have_the_motivation_to_clean"
   ]
 }

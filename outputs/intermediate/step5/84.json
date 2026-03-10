@@ -12,8 +12,8 @@
     "interest"
   ],
   "selected_inference_edges": [
-    "computer ─[/r/HasReaction]→ frustrated",
-    "computer ─[/r/HasReaction]→ annoyed",
-    "computer ─[/r/Desires]→ to_be_fixed"
+    "presidency ─[/r/Desires]→ to_make_a_difference",
+    "presidency ─[/r/Desires]→ to_win",
+    "presidency ─[/r/HasReaction]→ motivated"
   ]
 }

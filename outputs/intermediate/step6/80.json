@@ -9,14 +9,14 @@
     "salary"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/Desires]→ to_drink_coffee"
+    "job ─[/r/HasReaction]→ anxious",
+    "job ─[/r/HasReaction]→ hopeful",
+    "dishwasher_position ─[/r/Desires]→ to_make_her_house_cleaner"
   ],
   "hints": [
-    "Coffee often makes people feel energized.",
-    "Coffee often makes people feel alert.",
-    "Coffee often comes from a desire to to drink coffee."
+    "Job often makes people feel anxious.",
+    "Job often makes people feel hopeful.",
+    "Dishwasher position often comes from a desire to to make her house cleaner."
   ],
-  "response": "Congratulations on getting the job! You'll be working as a dishwasher starting tomorrow, and I bet the caffeine from the coffee you'll get to drink will give you the energy you need to stay focused. Good luck with your first day!"
+  "response": "That's great news! Working as a dishwasher will help keep things clean and organized. The pay for the position is $12 an hour. You'll start tomorrow at noon, looking forward to having you join our team!"
 }

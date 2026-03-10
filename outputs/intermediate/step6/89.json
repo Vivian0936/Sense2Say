@@ -8,15 +8,7 @@
     "work",
     "ease"
   ],
-  "selected_inference_edges": [
-    "job ─[/r/Desires]→ to_find_a_job",
-    "job ─[/r/HasReaction]→ excited",
-    "job ─[/r/HasReaction]→ pleased"
-  ],
-  "hints": [
-    "Job often comes from a desire to to find a job.",
-    "Job often makes people feel excited.",
-    "Job often makes people feel pleased."
-  ],
-  "response": "I'm so happy for you! Finding a job can take time, but the feeling of accomplishment is incredible. Keep pushing forward and stay positive!"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "It's definitely challenging when you're job searching, but it's great that you finally found something. Keep an open mind about future opportunities, you'll be surprised what can come your way!"
 }

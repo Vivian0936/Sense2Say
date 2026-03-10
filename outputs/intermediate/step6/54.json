@@ -6,14 +6,14 @@
     "music"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/Desires]→ to_get_better",
-    "sick ─[/r/Desires]→ to_see_a_doctor",
-    "sick ─[/r/HasReaction]→ worried"
+    "music ─[/r/Desires]→ to_be_distracted",
+    "music ─[/r/Desires]→ to_hear_the_music",
+    "music ─[/r/Desires]→ to_dance"
   ],
   "hints": [
-    "Sick often comes from a desire to to get better.",
-    "Sick often comes from a desire to to see a doctor.",
-    "Sick often makes people feel worried."
+    "Music often comes from a desire to to be distracted.",
+    "Music often comes from a desire to to hear the music.",
+    "Music often comes from a desire to to dance."
   ],
-  "response": "I'm sorry you're feeling that way. If you need to see a doctor, maybe ask your brother if you could borrow his car or if he could give you a ride?"
+  "response": "I understand that loud music can be distracting—maybe finding a quieter spot or using noise-canceling headphones would help you focus better?"
 }

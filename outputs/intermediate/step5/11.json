@@ -3,9 +3,5 @@
   "central_words": [
     "hand"
   ],
-  "selected_inference_edges": [
-    "tired ─[/r/HasReaction]→ grumpy",
-    "tired ─[/r/HasReaction]→ irritable",
-    "tired ─[/r/HasReaction]→ sluggish"
-  ]
+  "selected_inference_edges": []
 }

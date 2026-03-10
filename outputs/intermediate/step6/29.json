@@ -7,14 +7,14 @@
     "weird_occurrence"
   ],
   "selected_inference_edges": [
-    "parking ─[/r/Desires]→ to_find_a_parking_spot",
-    "parking ─[/r/HasReaction]→ frustrated",
-    "parking_garage ─[/r/HasReaction]→ expensive"
+    "luck ─[/r/Desires]→ to_bring_bad_luck_to_others",
+    "luck ─[/r/HasProperty]→ lucky",
+    "luck ─[/r/Desires]→ to_be_successful"
   ],
   "hints": [
-    "Parking often comes from a desire to to find a parking spot.",
-    "Parking often makes people feel frustrated.",
-    "Parking garage often makes people feel expensive."
+    "Luck often comes from a desire to to bring bad luck to others.",
+    "Luck shows you're lucky.",
+    "Luck often comes from a desire to to be successful."
   ],
-  "response": "It's an odd gesture, but maybe he thinks it brings you good luck in finding a parking spot. Do you usually get frustrated with parking?"
+  "response": "That's interesting! Rubbing chins can sometimes be considered a good luck gesture, but it does feel a bit odd if it's not something you're used to. Is there anything you're working on right now that could benefit from a little luck boost?"
 }

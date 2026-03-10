@@ -7,14 +7,14 @@
     "room"
   ],
   "selected_inference_edges": [
-    "snowball ─[/r/Desires]→ to_make_a_snowball",
-    "snowball ─[/r/Desires]→ to_throw_a_snowball",
-    "snowball ─[/r/HasReaction]→ fun"
+    "door ─[/r/LeadsTo]→ enters_the_room",
+    "door ─[/r/Desires]→ to_get_in",
+    "door ─[/r/Desires]→ to_come_in"
   ],
   "hints": [
-    "Snowball often comes from a desire to to make a snowball.",
-    "Snowball often comes from a desire to to throw a snowball.",
-    "Snowball often makes people feel fun."
+    "Door can lead to enters the room.",
+    "Door often comes from a desire to to get in.",
+    "Door often comes from a desire to to come in."
   ],
-  "response": "Of course! I'd be happy to help you find your toys. Let's have some fun while we're at it and make a snowball or two before we go.\n\n(Hints used: \"Snowball often comes from a desire to make a snowball\", \"Snowball often comes from a desire to throw a snowball\", \"Snowball often makes people feel fun.\")"
+  "response": "Sure thing—I'll go grab your toys for you. Let me just step into the room and we'll head back out together; How about I bring the red ball as well?"
 }

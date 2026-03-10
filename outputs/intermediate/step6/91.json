@@ -9,14 +9,14 @@
     "open_eye"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ annoyed"
+    "bed ─[/r/HasProperty]→ tired",
+    "bed ─[/r/HasProperty]→ a_good_sleeper",
+    "bed ─[/r/HasProperty]→ tired"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often comes from a desire to to be fixed.",
-    "Car often makes people feel annoyed."
+    "Bed shows you're tired.",
+    "Bed shows you're a good sleeper.",
+    "Bed shows you're tired."
   ],
-  "response": "I'm sorry to hear that you had a rough night. Try to get some rest and avoid driving—you don't want to risk putting yourself or others in danger because of your exhaustion."
+  "response": "Sounds like you need a good night's rest. Make sure you get some sleep to feel better; how about setting a reminder to drink water before bed?"
 }

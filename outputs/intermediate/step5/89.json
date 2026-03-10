@@ -8,9 +8,5 @@
     "work",
     "ease"
   ],
-  "selected_inference_edges": [
-    "job ─[/r/Desires]→ to_find_a_job",
-    "job ─[/r/HasReaction]→ excited",
-    "job ─[/r/HasReaction]→ pleased"
-  ]
+  "selected_inference_edges": []
 }

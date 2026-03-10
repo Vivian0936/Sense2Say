@@ -14,8 +14,8 @@
     "frosting"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "cake ─[/r/HasProperty]→ a_good_cook",
+    "cake ─[/r/HasReaction]→ motivated",
+    "cake ─[/r/Desires]→ to_bake_cakes"
   ]
 }

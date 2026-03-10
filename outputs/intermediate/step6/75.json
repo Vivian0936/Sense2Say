@@ -10,14 +10,14 @@
     "emergency_number"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_a_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasReaction]→ worried"
+    "road ─[/r/Desires]→ to_be_with_PersonY",
+    "road ─[/r/Desires]→ to_rest",
+    "road ─[/r/HasReaction]→ worried"
   ],
   "hints": [
-    "Doctor often comes from a desire to to help a patient.",
-    "Doctor often makes people feel concerned.",
-    "Doctor often makes people feel worried."
+    "Road often comes from a desire to to be with PersonY.",
+    "Road often comes from a desire to to rest.",
+    "Road often makes people feel worried."
   ],
-  "response": "Wow, Aubrey was really there for you and helped you out of a tough spot. That's amazing—I'm glad she was able to help. It's wonderful when someone takes the time to care for others like that."
+  "response": "Wow, that must have been such a relief! It's great to have friends like Aubrey who go out of their way to help—maybe call her later and thank her for everything she did?"
 }

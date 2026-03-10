@@ -14,14 +14,14 @@
     "frosting"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "cake ─[/r/HasProperty]→ a_good_cook",
+    "cake ─[/r/HasReaction]→ motivated",
+    "cake ─[/r/Desires]→ to_bake_cakes"
   ],
   "hints": [
-    "Coffee often comes from a desire to to drink coffee.",
-    "Coffee often makes people feel alert.",
-    "Coffee often makes people feel focused."
+    "Cake shows you're a good cook.",
+    "Cake often makes people feel motivated.",
+    "Cake often comes from a desire to to bake cakes."
   ],
-  "response": "That sounds wonderful! Your mom will love the surprise. Let's get started on the cake. I bet the coffee flavor would go great in it, would you like to add a bit of coffee to the mix? It'll make a nice pick-me-up for everyone at the party."
+  "response": "That's a thoughtful and delicious plan. Let's get started on this cake! I'd love to help. Maybe we can add some extra sprinkles to make it even more special."
 }

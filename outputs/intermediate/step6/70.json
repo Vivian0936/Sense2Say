@@ -9,14 +9,14 @@
     "accounting_field"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ relieved",
-    "doctor ─[/r/Desires]→ to_get_better",
-    "doctor ─[/r/Desires]→ to_understand_the_symptoms"
+    "debt ─[/r/LeadsTo]→ has_more_money",
+    "debt ─[/r/Desires]→ to_do_good_things",
+    "debt ─[/r/HasReaction]→ safe"
   ],
   "hints": [
-    "Doctor often makes people feel relieved.",
-    "Doctor often comes from a desire to to get better.",
-    "Doctor often comes from a desire to to understand the symptoms."
+    "Debt can lead to has more money.",
+    "Debt often comes from a desire to to do good things.",
+    "Debt often makes people feel safe."
   ],
-  "response": "That's impressive! It's amazing how a unique approach can make a big difference. Have you considered sharing your accounting move with others so they can learn from it too?"
+  "response": "Wow, that's impressive! It's great to see you using your skills for the greater good. Now that you've saved the nation's debt, what's the next big challenge you'd like to take on?"
 }

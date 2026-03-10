@@ -5,14 +5,10 @@
     "residence"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ sad"
+    "telephone ─[/r/HasReaction]→ relieved"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel annoyed.",
-    "Car often makes people feel sad."
+    "Telephone often makes people feel relieved."
   ],
-  "response": "Oh no, that's frustrating! Is there somewhere you need to be or can you come back later and get it?"
+  "response": "I'm sorry to hear that, but luckily you found someone to help. Have a great day—don't forget your phone on your way back home!"
 }

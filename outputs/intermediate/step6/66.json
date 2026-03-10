@@ -6,14 +6,14 @@
     "stomach"
   ],
   "selected_inference_edges": [
-    "dinner ─[/r/LeadsTo]→ eats_dinner",
-    "dinner ─[/r/Desires]→ to_eat_something",
-    "dinner ─[/r/HasReaction]→ content"
+    "meal ─[/r/LeadsTo]→ eats_a_large_meal",
+    "hunger ─[/r/HasReaction]→ content",
+    "hunger ─[/r/HasProperty]→ kind"
   ],
   "hints": [
-    "Dinner can lead to eats dinner.",
-    "Dinner often comes from a desire to to eat something.",
-    "Dinner often makes people feel content."
+    "Meal can lead to eats a large meal.",
+    "Hunger often makes people feel content.",
+    "Hunger shows you're kind."
   ],
-  "response": "Let's grab something quick—I'm starving too. How about we find a place nearby to eat and get some delicious food?"
+  "response": "You sound like you're really hungry—let's grab a big meal together. Having a filling dinner will make us feel content and share the kindness of not eating alone. Shall we order some pizza?"
 }

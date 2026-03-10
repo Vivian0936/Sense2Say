@@ -1,0 +1,64 @@
+=== Example 1 ===
+Dialogue:
+S1: My car wash is only 500 meters away. Should I walk or drive there?
+
+Output:
+{
+  "explicit_queries": ["car wash", "walking", "driving"],
+  "implicit_queries": ["car wash requires vehicle", "transportation prerequisites"],
+  "maintain_topics": ["car wash", "transportation decision"],
+  "extend_topics": ["vehicle maintenance", "travel planning"],
+  "knowledge_gap_score": 0.85
+}
+
+---
+
+=== Example 2 ===
+Dialogue:
+S1: Hey, how are you doing today?
+S2: I'm doing great, thanks for asking! How about you?
+S1: Pretty good! Just enjoying the nice weather.
+
+Output:
+{
+  "explicit_queries": ["weather"],
+  "implicit_queries": [],
+  "maintain_topics": ["casual conversation", "well-being"],
+  "extend_topics": ["outdoor activities"],
+  "knowledge_gap_score": 0.1
+}
+
+---
+
+=== Example 3 ===
+Dialogue:
+S1: I just got elected to be the President of the club.
+S2: Wow, that's amazing. What is your role?
+S1: I provide financial support to the members.
+
+Output:
+{
+  "explicit_queries": ["club president", "financial support", "club member"],
+  "implicit_queries": ["leadership responsibilities", "organizational roles"],
+  "maintain_topics": ["club presidency", "financial management"],
+  "extend_topics": ["community leadership", "organizational structure"],
+  "knowledge_gap_score": 0.6
+}
+
+---
+
+=== Example 4 ===
+Dialogue:
+S1: I've been thinking about going skydiving next weekend for the first time.
+S2: Really? That sounds exciting but kind of scary!
+
+Output:
+{
+  "explicit_queries": ["skydiving", "first time", "extreme sports"],
+  "implicit_queries": ["skydiving safety requirements", "physical prerequisites", "equipment needed"],
+  "maintain_topics": ["skydiving plan", "adventure sports"],
+  "extend_topics": ["safety preparation", "fear management"],
+  "knowledge_gap_score": 0.75
+}
+
+---

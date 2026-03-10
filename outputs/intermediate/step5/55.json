@@ -6,8 +6,8 @@
     "company"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasProperty]→ broken",
-    "car ─[/r/HasProperty]→ old"
+    "investment ─[/r/HasProperty]→ reckless",
+    "investment ─[/r/HasReaction]→ excited",
+    "investment ─[/r/HasProperty]→ intelligent"
   ]
 }

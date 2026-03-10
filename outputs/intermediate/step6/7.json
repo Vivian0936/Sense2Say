@@ -7,14 +7,14 @@
     "movie"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/Desires]→ to_get_it_fixed"
+    "crush ─[/r/Desires]→ to_talk_to_her",
+    "crush ─[/r/Desires]→ to_meet_the_crush_again",
+    "crush ─[/r/Desires]→ to_tell_her"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel annoyed.",
-    "Car often comes from a desire to to get it fixed."
+    "Crush often comes from a desire to to talk to her.",
+    "Crush often comes from a desire to to meet the crush again.",
+    "Crush often comes from a desire to to tell her."
   ],
-  "response": "That's great! I hope everything goes well; have you decided on which movie you'll be watching?"
+  "response": "That's awesome! It takes a lot of courage to ask someone out. How did it go at the movies?"
 }

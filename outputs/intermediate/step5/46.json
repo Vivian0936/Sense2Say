@@ -8,8 +8,8 @@
     "vote"
   ],
   "selected_inference_edges": [
-    "election ─[/r/HasReaction]→ excited",
-    "election ─[/r/Desires]→ to_vote",
-    "election ─[/r/LeadsTo]→ elects_the_president"
+    "vote ─[/r/Desires]→ to_help_people",
+    "vote ─[/r/Desires]→ to_be_part_of_the_community",
+    "vote ─[/r/HasPrerequisite]→ to_be_eligible_to_vote"
   ]
 }

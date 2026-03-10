@@ -10,14 +10,14 @@
     "clothing"
   ],
   "selected_inference_edges": [
-    "medical_condition ─[/r/HasReaction]→ worried",
-    "medical_condition ─[/r/HasReaction]→ concerned",
-    "medical_condition ─[/r/HasReaction]→ scared"
+    "puppy ─[/r/LeadsTo]→ is_surprised_by_the_puppies",
+    "dog ─[/r/HasReaction]→ playful",
+    "puppy ─[/r/LeadsTo]→ is_happy"
   ],
   "hints": [
-    "Medical condition often makes people feel worried.",
-    "Medical condition often makes people feel concerned.",
-    "Medical condition often makes people feel scared."
+    "Puppy can lead to is surprised by the puppies.",
+    "Dog often makes people feel playful.",
+    "Puppy can lead to is happy."
   ],
-  "response": "Oh no, I'm sorry to hear that. Do you think there's a way to find a dog that doesn't trigger her allergies, or are there other pets you could consider?"
+  "response": "I'm sorry to hear that. You seemed so happy with the puppies; what's the plan now?"
 }

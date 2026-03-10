@@ -7,8 +7,8 @@
     "movie"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/Desires]→ to_get_it_fixed"
+    "crush ─[/r/Desires]→ to_talk_to_her",
+    "crush ─[/r/Desires]→ to_meet_the_crush_again",
+    "crush ─[/r/Desires]→ to_tell_her"
   ]
 }

@@ -11,14 +11,14 @@
     "representative_role"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasReaction]→ worried"
+    "meeting ─[/r/Desires]→ to_reschedule",
+    "meeting ─[/r/Desires]→ to_learn_from_the_meeting",
+    "meeting ─[/r/Desires]→ to_understand_the_organization"
   ],
   "hints": [
-    "Doctor often comes from a desire to to help the patient.",
-    "Doctor often makes people feel concerned.",
-    "Doctor often makes people feel worried."
+    "Meeting often comes from a desire to to reschedule.",
+    "Meeting often comes from a desire to to learn from the meeting.",
+    "Meeting often comes from a desire to to understand the organization."
   ],
-  "response": "I'm sorry to hear that your partner didn't show up. You did a great job taking the lead and helping the guests understand the situation. It's important to be flexible and step-up when needed. Is Casey okay? If you have any concerns, I'd be happy to talk it out with you."
+  "response": "That sounds really tough. Would it be okay to reschedule the meeting with Casey so you can both review and present the information together?"
 }

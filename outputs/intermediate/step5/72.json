@@ -8,8 +8,8 @@
     "height"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasPrerequisite]→ to_have_a_tent",
-    "camping ─[/r/HasPrerequisite]→ to_have_a_campfire"
+    "mountain ─[/r/Desires]→ to_feel_free",
+    "mountain ─[/r/HasPrerequisite]→ to_be_in_a_place_where_he_could_see_the_mountain",
+    "mountain ─[/r/HasReaction]→ happy"
   ]
 }

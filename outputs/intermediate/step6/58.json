@@ -9,14 +9,14 @@
     "coldness"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ jittery",
-    "coffee ─[/r/HasReaction]→ anxious",
-    "coffee ─[/r/HasReaction]→ alert"
+    "fire ─[/r/HasReaction]→ helpless",
+    "fire ─[/r/LeadsTo]→ is_punished",
+    "fire ─[/r/Desires]→ to_make_sure_the_house_is_warm"
   ],
   "hints": [
-    "Coffee often makes people feel jittery.",
-    "Coffee often makes people feel anxious.",
-    "Coffee often makes people feel alert."
+    "Fire often makes people feel helpless.",
+    "Fire can lead to is punished.",
+    "Fire often comes from a desire to to make sure the house is warm."
   ],
-  "response": "I can imagine how cozy it was to sit by the fire. Maybe you could try starting a fire again sometime to enjoy another calm night—how about roasting some marshmallows?"
+  "response": "I can see why you wanted to start a fire—it's comforting. I'm sorry it didn't go as planned. Maybe next time, we can try a different approach if you'd like some help."
 }

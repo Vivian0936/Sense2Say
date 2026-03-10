@@ -9,14 +9,14 @@
     "Valentine's_Day_card"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_see_a_doctor",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
+    "Valentine ─[/r/Desires]→ to_show_his_love",
+    "Valentine ─[/r/Desires]→ to_be_loved",
+    "Valentine's_Day_card ─[/r/Desires]→ to_show_PersonY_that_he_cares"
   ],
   "hints": [
-    "Doctor often comes from a desire to to see a doctor.",
-    "Doctor often makes people feel concerned.",
-    "Doctor shows you're knowledgeable."
+    "Valentine often comes from a desire to to show his love.",
+    "Valentine often comes from a desire to to be loved.",
+    "Valentine's day card often comes from a desire to to show PersonY that he cares."
   ],
-  "response": "Oh wow, that's so thoughtful of you. Your card is beautiful, and I appreciate the sentiment behind it. It just goes to show that you're always thinking about me. I love you too, Alex."
+  "response": "Aww, that's so sweet Alex. I really like it, and I feel loved knowing that you went out of your way to make this for me. How about we celebrate tonight with our favorite dinner and a movie?"
 }

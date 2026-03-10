@@ -7,14 +7,12 @@
     "dinner"
   ],
   "selected_inference_edges": [
-    "dinner ─[/r/Desires]→ to_go_to_a_restaurant",
-    "dinner ─[/r/Desires]→ to_cook",
-    "dinner ─[/r/HasReaction]→ satisfied"
+    "night ─[/r/HasReaction]→ content",
+    "peaceful_night ─[/r/HasPrerequisite]→ to_feel_relaxed",
+    "peaceful_night ─[/r/HasPrerequisite]→ to_feel_peaceful"
   ],
   "hints": [
-    "Dinner often comes from a desire to to go to a restaurant.",
-    "Dinner often comes from a desire to to cook.",
-    "Dinner often makes people feel satisfied."
+    "Night often makes people feel content."
   ],
-  "response": "You really went out of your way to make sure I had a good night's sleep. Dinner was delicious and I appreciate it—let's do that again soon!"
+  "response": "I'm glad you enjoyed the dinner and had a good rest. Sleep is important, so don't hesitate to ask for it again if you need it. How about we plan for dinner again soon?"
 }

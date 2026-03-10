@@ -4,8 +4,8 @@
     "knee"
   ],
   "selected_inference_edges": [
-    "broken_leg ─[/r/HasReaction]→ painful",
-    "broken_leg ─[/r/HasReaction]→ uncomfortable",
-    "broken_leg ─[/r/HasReaction]→ annoying"
+    "knee ─[/r/HasReaction]→ hurt",
+    "knee ─[/r/HasReaction]→ in_pain",
+    "knee ─[/r/HasReaction]→ relieved"
   ]
 }

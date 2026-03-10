@@ -6,9 +6,5 @@
     "change",
     "scenery"
   ],
-  "selected_inference_edges": [
-    "party ─[/r/Desires]→ to_throw_a_party",
-    "party ─[/r/HasReaction]→ excited",
-    "party ─[/r/HasReaction]→ happy"
-  ]
+  "selected_inference_edges": []
 }

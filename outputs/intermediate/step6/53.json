@@ -8,14 +8,14 @@
     "loyalty"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ knowledgeable",
-    "doctor ─[/r/HasReaction]→ helpful",
-    "doctor ─[/r/HasReaction]→ professional"
+    "horse ─[/r/HasProperty]→ courageous",
+    "horse ─[/r/HasReaction]→ pleased",
+    "horse ─[/r/LeadsTo]→ is_a_horse_owner"
   ],
   "hints": [
-    "Doctor often makes people feel knowledgeable.",
-    "Doctor often makes people feel helpful.",
-    "Doctor often makes people feel professional."
+    "Horse shows you're courageous.",
+    "Horse often makes people feel pleased.",
+    "Horse can lead to is a horse owner."
   ],
-  "response": "Your horse will be thrilled to see you again. And as a professional, I'm confident in your riding skills—why don't you schedule a ride for tomorrow morning to get back into the swing of things?"
+  "response": "You're going to have a great reunion with your horse! I'm sure she'll be happy to see you, too. I bet your riding skills will come back quickly; enjoy your time together!"
 }

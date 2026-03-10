@@ -1,0 +1,45 @@
+---
+[EXAMPLE]
+Dialogue:
+S1: I want to fry some eggs for breakfast but the pan is still cold. Should I just crack the eggs in now to save time?
+
+Facts:
+- frying egg ─[xNeed]→ pan is hot.
+- cold pan ─[xEffect]→ eggs stick and cook unevenly.
+
+Reasoning:
+Frying eggs requires the pan to be hot first. Cracking eggs into a cold pan causes them to stick and cook unevenly, ruining the result. The short time saved is not worth the bad outcome.
+
+Conclusion:
+Wait for the pan to heat up before adding the eggs.
+
+---
+[EXAMPLE]
+Dialogue:
+S1: I need to print an important document for a meeting in an hour, but my printer says it's out of ink. Should I just try printing anyway?
+
+Facts:
+- printer ─[xNeed]→ ink cartridge to print.
+- printing without ink ─[xEffect]→ blank or unreadable page.
+
+Reasoning:
+A printer cannot produce visible text without ink. Attempting to print will waste paper and produce a blank page. Since the meeting is in an hour, the only useful action is to find ink or an alternative printer.
+
+Conclusion:
+Do not try printing without ink — find an alternative printer or get a new cartridge immediately.
+
+---
+[EXAMPLE]
+Dialogue:
+S1: I want to surprise my friend at the airport but I have no idea which flight they're on or what terminal. Should I just head there now?
+
+Facts:
+- airport pickup ─[xNeed]→ know the flight number or arrival terminal.
+- arriving at wrong terminal ─[xEffect]→ miss the person entirely.
+
+Reasoning:
+Surprising someone at the airport requires being at the correct terminal at the correct time. Without knowing the flight or terminal, there is no way to locate the friend among hundreds of arriving passengers.
+
+Conclusion:
+Find out the flight details first — going without that information will almost certainly fail.
+

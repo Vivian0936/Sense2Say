@@ -8,8 +8,8 @@
     "upset_emotion"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ good",
-    "doctor ─[/r/Desires]→ to_help_people",
-    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+    "divorce ─[/r/Desires]→ to_end_the_marriage",
+    "parent ─[/r/Desires]→ to_know_why_her_parents_are_so_controlling",
+    "parent ─[/r/HasProperty]→ brave"
   ]
 }

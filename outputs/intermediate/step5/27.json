@@ -5,8 +5,8 @@
     "brother"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_play_fetch",
-    "dog ─[/r/Desires]→ to_play_tug-of-war",
-    "dog ─[/r/Desires]→ to_play_"
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/Desires]→ to_be_fair",
+    "ball ─[/r/HasReaction]→ good"
   ]
 }

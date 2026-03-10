@@ -13,5 +13,9 @@
     "boring_work",
     "mediocre_work"
   ],
-  "selected_inference_edges": []
+  "selected_inference_edges": [
+    "boring_work ─[/r/HasProperty]→ restless",
+    "boring_work ─[/r/HasReaction]→ annoyed",
+    "work ─[/r/HasProperty]→ independent"
+  ]
 }

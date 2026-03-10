@@ -140,6 +140,12 @@ def inference_selection(input_dir, output_dir, model_kwargs: dict | None = None)
         resp = pipe(prompt, truncation=True, return_full_text=False)[0]["generated_text"]
         selected_edges = parse_output_to_edges(resp)
 
+        # Hallucination guard: reject edges not in candidate list, fallback to top-3
+        valid_edges = [e for e in selected_edges if e in edge_list]
+        if not valid_edges:
+            valid_edges = edge_list[:3]
+        selected_edges = valid_edges
+
         out_obj = {
             "dialogue_context": dialogue,
             "central_words": central_words,

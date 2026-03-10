@@ -7,14 +7,14 @@
     "chocolate"
   ],
   "selected_inference_edges": [
-    "chocolate ─[/r/Desires]→ to_give_chocolate",
-    "chocolate ─[/r/LeadsTo]→ makes_happy",
-    "chocolate ─[/r/HasReaction]→ happy"
+    "date ─[/r/Desires]→ to_avoid_bad_dates",
+    "date ─[/r/Desires]→ to_be_with_someone",
+    "date ─[/r/Desires]→ to_be_in_a_relationship"
   ],
   "hints": [
-    "Chocolate often comes from a desire to to give chocolate.",
-    "Chocolate can lead to makes happy.",
-    "Chocolate often makes people feel happy."
+    "Date often comes from a desire to to avoid bad dates.",
+    "Date often comes from a desire to to be with someone.",
+    "Date often comes from a desire to to be in a relationship."
   ],
-  "response": "Wow, that sounds like such a romantic gesture! I bet she'll be thrilled—I hope everything goes well tonight and you both have a fantastic time together."
+  "response": "Wow, you really pulled out all the stops! It seems like you're trying to make this date special—that's really sweet. Enjoy the evening together!"
 }

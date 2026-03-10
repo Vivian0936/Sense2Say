@@ -9,14 +9,14 @@
     "confident_response"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ worried",
-    "car ─[/r/Desires]→ to_get_it_fixed",
-    "car ─[/r/HasReaction]→ frustrated"
+    "exam ─[/r/LeadsTo]→ is_proud_of_his_grade",
+    "exam ─[/r/HasReaction]→ proud",
+    "difficult_exam ─[/r/HasReaction]→ motivated"
   ],
   "hints": [
-    "Car often makes people feel worried.",
-    "Car often comes from a desire to to get it fixed.",
-    "Car often makes people feel frustrated."
+    "Exam can lead to is proud of his grade.",
+    "Exam often makes people feel proud.",
+    "Difficult exam often makes people feel motivated."
   ],
-  "response": "I completely get how you feel—exams can be stressful. Maybe try taking a short drive to clear your head and give yourself a break from studying; it might help you think more clearly when you get back to it."
+  "response": "I'm proud of you for putting in so much effort; I don't doubt that your hard work will pay off. Keep pushing forward and stay motivated!"
 }

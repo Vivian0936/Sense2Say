@@ -6,8 +6,8 @@
     "dog"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ sad"
+    "bone ─[/r/HasPrerequisite]→ to_have_a_fascination_with_old_bones",
+    "bone ─[/r/Desires]→ to_study_them",
+    "bone ─[/r/Desires]→ to_find_the_remains_of_his_ancestor"
   ]
 }

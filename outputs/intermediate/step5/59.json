@@ -10,8 +10,8 @@
     "home"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_go_for_a_walk",
-    "dog ─[/r/HasReaction]→ happy",
-    "dog ─[/r/HasReaction]→ excited"
+    "procedure ─[/r/HasReaction]→ confident",
+    "excitement ─[/r/Desires]→ to_go_to_the_party",
+    "excitement ─[/r/Desires]→ to_go_to_the_party"
   ]
 }

@@ -7,15 +7,7 @@
     "mile",
     "car_service"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ worried"
-  ],
-  "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often comes from a desire to to get fixed.",
-    "Car often makes people feel worried."
-  ],
-  "response": "I'm so sorry to hear that. Getting stranded like that must be nerve-racking. Is there anyone who can give you a ride home or help fix your car?"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry to hear that. That must have been really stressful and scary. Next time, consider keeping an emergency kit in your car for such situations; like a flashlight, water, and a portable charger. It would make things easier in case of an emergency."
 }

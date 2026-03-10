@@ -6,8 +6,8 @@
     "fortune"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_be_adopted",
-    "dog ─[/r/HasReaction]→ happy",
-    "dog ─[/r/HasReaction]→ excited"
+    "lunch ─[/r/HasReaction]→ generous",
+    "lunch ─[/r/HasProperty]→ trustworthy",
+    "lunch ─[/r/HasProperty]→ honest"
   ]
 }

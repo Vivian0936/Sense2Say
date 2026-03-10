@@ -8,14 +8,14 @@
     "pillow"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/HasReaction]→ worried",
-    "sick ─[/r/HasReaction]→ scared",
-    "sick ─[/r/Desires]→ to_get_better"
+    "tooth ─[/r/HasProperty]→ accident-prone",
+    "tooth ─[/r/HasReaction]→ nervous",
+    "tooth ─[/r/HasReaction]→ pain"
   ],
   "hints": [
-    "Sick often makes people feel worried.",
-    "Sick often makes people feel scared.",
-    "Sick often comes from a desire to to get better."
+    "Tooth shows you're accident-prone.",
+    "Tooth often makes people feel nervous.",
+    "Tooth often makes people feel pain."
   ],
-  "response": "I'm sorry to hear that your tooth fell out. It's definitely not funny to put money under your pillow, especially in situations like this. How are you feeling, and have you talked to your parents about it? It's important to take care of yourself and get the proper help."
+  "response": "I'm sorry about your tooth—that sounds uncomfortable and a little scary. Luckily it's just a tooth, but if you want to talk to someone about it, I'm here to listen. Have you considered getting it looked at by a dentist?"
 }

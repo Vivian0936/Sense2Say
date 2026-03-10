@@ -7,8 +7,8 @@
     "happiness"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/Desires]→ to_be_fixed"
+    "toy ─[/r/Desires]→ to_play_with_them",
+    "toy ─[/r/HasProperty]→ fun",
+    "toy ─[/r/HasReaction]→ happy"
   ]
 }

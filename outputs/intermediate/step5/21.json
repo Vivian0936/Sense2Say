@@ -10,8 +10,8 @@
     "Aubrey"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ professional",
-    "doctor ─[/r/HasReaction]→ compassionate",
-    "doctor ─[/r/Desires]→ to_help_the_patient"
+    "boat_trip ─[/r/Desires]→ to_go_on_a_trip",
+    "boat_trip ─[/r/LeadsTo]→ has_a_good_time",
+    "sea ─[/r/HasReaction]→ disappointed"
   ]
 }

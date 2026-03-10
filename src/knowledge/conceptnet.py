@@ -42,9 +42,16 @@ _INDEX_CACHE  = _PROJECT_ROOT / "outputs" / "cache" / "conceptnet_index.pkl"
 # Relations to keep (same as original API filter)
 # ---------------------------------------------------------------------------
 _ALLOWED_RELATIONS = {
-    "/r/RelatedTo", "/r/IsA", "/r/CapableOf",
-    "/r/UsedFor", "/r/HasProperty", "/r/PartOf",
-    "/r/AtLocation",
+    # physical
+    "/r/UsedFor", "/r/MadeOf", "/r/HasProperty",
+    # structural
+    "/r/IsA", "/r/PartOf", "/r/CapableOf",
+    # causal/temporal
+    "/r/HasPrerequisite", "/r/Causes",
+    # general
+    "/r/AtLocation", "/r/RelatedTo",
+    # NOTE: adding relations here requires deleting outputs/cache/conceptnet_index.pkl
+    # to trigger a one-time index rebuild from the CSV.
 }
 
 GENERIC_WORDS = {
@@ -62,7 +69,7 @@ GENERIC_WORDS = {
 MIN_LEN = 2
 MIN_VECTOR_NORM = 1.0
 
-__all__ = ["CentralGraphBuilder", "extract_central_graph"]
+__all__ = ["CentralGraphBuilder", "extract_central_graph", "retrieve_facts"]
 
 
 # ---------------------------------------------------------------------------
@@ -105,7 +112,7 @@ def _build_index(csv_path: Path, index_cache: Path, max_stored: int = 50) -> Dic
                 weight = float(json.loads(row[4]).get("weight", 0))
             except Exception:
                 weight = 0.0
-            if weight <= 1:
+            if weight < 1:
                 continue
 
             s = start.split("/c/en/")[-1]
@@ -234,9 +241,117 @@ class CentralGraphBuilder:
         return G, explicit
 
 
-# convenience wrapper
+# convenience wrapper (legacy)
 def extract_central_graph(dialogue_history: List[str], **kwargs) -> Tuple[nx.DiGraph, List[str]]:
     return CentralGraphBuilder(**kwargs).build_graph(dialogue_history)
+
+
+# ---------------------------------------------------------------------------
+# Demand-guided retrieval (Step 2 in the new pipeline)
+# ---------------------------------------------------------------------------
+def _normalize_concept(text: str) -> str:
+    return re.sub(r"\s+", "_", text.lower().strip())
+
+
+def _lookup(index: Dict, concept: str, max_neighbors: int) -> List[Tuple[str, str, str]]:
+    """Return (head, rel, tail) tuples for a concept string."""
+    key = _normalize_concept(concept)
+    hits = [(key, rel, nb) for rel, nb in index.get(key, [])[:max_neighbors]]
+
+    # Note: individual-word fallback for multi-word concepts (e.g. "car" from "car_wash")
+    # was removed because it produces noisy, off-topic edges. If the compound concept
+    # is missing from the index, return empty and let the refined_queries loop handle it.
+
+    return hits
+
+
+def retrieve_facts(concepts: List[str], max_neighbors: int = 3) -> Dict[str, List[str]]:
+    """
+    Step 2: Demand-guided ConceptNet retrieval.
+
+    Given concept strings from Demand Analysis (Step 1), returns:
+      - "foreseen"   (K^F): triples directly involving the given concepts
+      - "unforeseen" (K^UF): 1-hop expansion from K^F tail nodes
+
+    Triple format: "head ─[/r/Relation]→ tail"
+    """
+    index = _get_index(_DEFAULT_CSV)
+    seen: Set[str] = set()
+
+    # --- K^F ---
+    k_f: List[str] = []
+    k_f_tails: Set[str] = set()
+
+    for concept in concepts:
+        for head, rel, tail in _lookup(index, concept, max_neighbors):
+            triple = f"{head} ─[{rel}]→ {tail}"
+            if triple not in seen:
+                k_f.append(triple)
+                k_f_tails.add(tail)
+                seen.add(triple)
+
+    # --- K^UF: expand from K^F tail nodes ---
+    k_uf: List[str] = []
+    for tail_node in list(k_f_tails)[:20]:   # cap seed nodes to avoid explosion
+        for rel, nb in index.get(tail_node, [])[:max_neighbors]:
+            triple = f"{tail_node} ─[{rel}]→ {nb}"
+            if triple not in seen:
+                k_uf.append(triple)
+                seen.add(triple)
+
+    return {"foreseen": k_f[:30], "unforeseen": k_uf[:30]}
+
+
+# ---------------------------------------------------------------------------
+# Subtype-filtered retrieval (used by new multi-source pipeline)
+# ---------------------------------------------------------------------------
+
+# Relations relevant to each subtype
+_PHYSICAL_RELATIONS = {"/r/UsedFor", "/r/MadeOf", "/r/HasProperty"}
+_TEMPORAL_RELATIONS = {"/r/HasPrerequisite", "/r/Causes"}
+
+
+def retrieve_conceptnet(
+    concepts: List[str],
+    subtype: str = "physical",
+    max_neighbors: int = 3,
+) -> List[str]:
+    """
+    Subtype-filtered ConceptNet retrieval for the multi-source pipeline.
+
+    Wraps retrieve_facts() but filters the returned triples based on subtype:
+      - 'physical': keep only UsedFor, MadeOf, HasProperty edges
+      - 'temporal': keep only HasPrerequisite, Causes edges
+      - other subtypes: return all edges from retrieve_facts
+
+    Args:
+        concepts: list of concept strings to look up
+        subtype: knowledge subtype determining which relations to keep
+        max_neighbors: number of edges to fetch per concept
+
+    Returns:
+        Flat list of triple strings: "head ─[relation]→ tail"
+    """
+    knowledge = retrieve_facts(concepts, max_neighbors)
+    all_triples = knowledge["foreseen"] + knowledge["unforeseen"]
+
+    if subtype == "physical":
+        filter_set = _PHYSICAL_RELATIONS
+    elif subtype == "temporal":
+        filter_set = _TEMPORAL_RELATIONS
+    else:
+        # No filtering for other subtypes — return all edges
+        return all_triples
+
+    filtered = []
+    for triple in all_triples:
+        # Extract relation from "head ─[rel]→ tail"
+        import re as _re
+        m = _re.search(r"─\[(.+?)\]→", triple)
+        if m and m.group(1) in filter_set:
+            filtered.append(triple)
+
+    return filtered
 
 
 if __name__ == "__main__":

@@ -5,15 +5,7 @@
     "Parent",
     "Angry_State"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_get_it_fixed",
-    "car ─[/r/HasProperty]→ expensive"
-  ],
-  "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often comes from a desire to to get it fixed.",
-    "Car shows you're expensive."
-  ],
-  "response": "I can see why his parents are upset—car accidents can be tough to handle financially. Have you talked to the insurance company about what needs to be done?"
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I can see why they're upset. It's hard to see someone we care about make a mistake. Maybe it's a good time to have a conversation with Ash and help him understand the consequences of his actions."
 }

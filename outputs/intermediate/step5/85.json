@@ -5,9 +5,5 @@
     "friend",
     "agreement"
   ],
-  "selected_inference_edges": [
-    "movie ─[/r/Desires]→ to_watch_a_movie",
-    "movie ─[/r/HasReaction]→ enjoyed",
-    "movie ─[/r/HasReaction]→ liked"
-  ]
+  "selected_inference_edges": []
 }

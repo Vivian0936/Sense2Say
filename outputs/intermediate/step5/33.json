@@ -5,9 +5,5 @@
     "guy",
     "exclusivity"
   ],
-  "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ happy",
-    "pizza ─[/r/HasReaction]→ excited"
-  ]
+  "selected_inference_edges": []
 }

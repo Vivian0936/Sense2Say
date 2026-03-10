@@ -7,8 +7,8 @@
     "hand"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/Desires]→ to_start",
-    "car ─[/r/HasPrerequisite]→ to_have_gas"
+    "depressed_state ─[/r/Desires]→ to_feel_better",
+    "depressed_state ─[/r/LeadsTo]→ takes_antidepressants",
+    "depressed_state ─[/r/HasReaction]→ sad"
   ]
 }

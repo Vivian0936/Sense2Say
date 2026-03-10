@@ -10,14 +10,14 @@
     "shyness"
   ],
   "selected_inference_edges": [
-    "hunger ─[/r/Desires]→ to_eat",
-    "hunger ─[/r/LeadsTo]→ is_satisfied",
-    "pizza ─[/r/Desires]→ to_eat_pizza"
+    "club ─[/r/HasProperty]→ outgoing",
+    "club ─[/r/Desires]→ to_meet_new_people",
+    "club ─[/r/HasReaction]→ excited"
   ],
   "hints": [
-    "Hunger often comes from a desire to to eat.",
-    "Hunger can lead to is satisfied.",
-    "Pizza often comes from a desire to to eat pizza."
+    "Club shows you're outgoing.",
+    "Club often comes from a desire to to meet new people.",
+    "Club often makes people feel excited."
   ],
-  "response": "It's great that you've come out of your shell and made some friends, that's what clubs are for! How about we grab some pizza after this and catch up more?"
+  "response": "You're really outgoing now, and it's great to see you having fun! Maybe you can introduce me to your friends sometime; I'd love to meet them and see what clubs they're in."
 }

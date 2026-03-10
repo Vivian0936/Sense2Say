@@ -4,14 +4,14 @@
     "knee"
   ],
   "selected_inference_edges": [
-    "broken_leg ─[/r/HasReaction]→ painful",
-    "broken_leg ─[/r/HasReaction]→ uncomfortable",
-    "broken_leg ─[/r/HasReaction]→ annoying"
+    "knee ─[/r/HasReaction]→ hurt",
+    "knee ─[/r/HasReaction]→ in_pain",
+    "knee ─[/r/HasReaction]→ relieved"
   ],
   "hints": [
-    "Broken leg often makes people feel painful.",
-    "Broken leg often makes people feel uncomfortable.",
-    "Broken leg often makes people feel annoying."
+    "Knee often makes people feel hurt.",
+    "Knee often makes people feel in pain.",
+    "Knee often makes people feel relieved."
   ],
-  "response": "I'm really sorry to hear that. Take it easy and try not to put too much weight on it. Maybe see a doctor if the pain doesn't go away soon?"
+  "response": "I'm sorry to hear that. Take a moment to rest and see if it starts to feel better. If the pain continues, I would recommend icing it to help reduce inflammation and promote healing."
 }

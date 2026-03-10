@@ -7,13 +7,14 @@
     "staircase"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+    "glass ─[/r/LeadsTo]→ can_see_better",
+    "glass ─[/r/Desires]→ to_see_better",
+    "staircase ─[/r/Desires]→ to_go_to_bed"
   ],
   "hints": [
-    "Doctor often makes people feel concerned.",
-    "Doctor often comes from a desire to to help the patient."
+    "Glass can lead to can see better.",
+    "Glass often comes from a desire to to see better.",
+    "Staircase often comes from a desire to to go to bed."
   ],
-  "response": "Don't worry, I'll help you look for those glasses. Let's tackle that staircase together and find them so you don't have to worry about your appointment."
+  "response": "I'm sorry to hear that—but hopefully you find your glasses soon. If they are in the bathroom, it'll be worth it to find them and not have to climb the stairs again tonight."
 }

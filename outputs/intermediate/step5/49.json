@@ -3,9 +3,5 @@
   "central_words": [
     "Carson"
   ],
-  "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ worried"
-  ]
+  "selected_inference_edges": []
 }

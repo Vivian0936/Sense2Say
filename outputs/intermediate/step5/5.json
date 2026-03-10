@@ -6,8 +6,8 @@
     "blooming"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasPrerequisite]→ to_have_the_right_gear",
-    "camping ─[/r/HasPrerequisite]→ to_know_what_you_are_doing"
+    "plant ─[/r/Desires]→ to_have_a_new_pet",
+    "plant ─[/r/HasPrerequisite]→ to_learn_the_names_of_plants",
+    "plant ─[/r/HasPrerequisite]→ to_learn_the_names_of_plants"
   ]
 }

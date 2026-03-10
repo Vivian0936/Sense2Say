@@ -6,8 +6,8 @@
     "sound"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ excited",
-    "pizza ─[/r/HasReaction]→ happy"
+    "mouse ─[/r/Desires]→ to_throw_out_the_food",
+    "mouse ─[/r/LeadsTo]→ is_grossed_out",
+    "mouse ─[/r/HasReaction]→ delighted"
   ]
 }

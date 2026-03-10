@@ -5,8 +5,6 @@
     "residence"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ sad"
+    "telephone ─[/r/HasReaction]→ relieved"
   ]
 }

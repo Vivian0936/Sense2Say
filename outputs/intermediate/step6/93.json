@@ -9,14 +9,14 @@
     "seat"
   ],
   "selected_inference_edges": [
-    "caffeine ─[/r/HasReaction]→ alert",
-    "caffeine ─[/r/HasReaction]→ awake",
-    "caffeine ─[/r/HasReaction]→ jittery"
+    "ticket ─[/r/Desires]→ to_help_PersonY",
+    "ticket ─[/r/HasReaction]→ happy",
+    "ticket ─[/r/LeadsTo]→ is_happy"
   ],
   "hints": [
-    "Caffeine often makes people feel alert.",
-    "Caffeine often makes people feel awake.",
-    "Caffeine often makes people feel jittery."
+    "Ticket often comes from a desire to to help PersonY.",
+    "Ticket often makes people feel happy.",
+    "Ticket can lead to is happy."
   ],
-  "response": "You're so kind to get us tickets to the show! Let's grab some coffee before we head to the theater and get energized for the performance."
+  "response": "I'm glad I could help. I hope you and your family have a fantastic evening at the show—enjoy the great seats!"
 }

@@ -7,8 +7,8 @@
     "secret_information"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+    "secret_information ─[/r/HasProperty]→ sensitive",
+    "secret_information ─[/r/LeadsTo]→ is_shocked",
+    "secret_information ─[/r/LeadsTo]→ tells_PersonY_about_his_secret"
   ]
 }

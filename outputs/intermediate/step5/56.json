@@ -4,8 +4,8 @@
     "book"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "book ─[/r/HasReaction]→ overloaded",
+    "book ─[/r/HasProperty]→ a_bookworm",
+    "book ─[/r/Desires]→ to_be_a_better_person"
   ]
 }

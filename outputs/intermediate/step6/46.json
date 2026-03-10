@@ -8,14 +8,13 @@
     "vote"
   ],
   "selected_inference_edges": [
-    "election ─[/r/HasReaction]→ excited",
-    "election ─[/r/Desires]→ to_vote",
-    "election ─[/r/LeadsTo]→ elects_the_president"
+    "vote ─[/r/Desires]→ to_help_people",
+    "vote ─[/r/Desires]→ to_be_part_of_the_community",
+    "vote ─[/r/HasPrerequisite]→ to_be_eligible_to_vote"
   ],
   "hints": [
-    "Election often makes people feel excited.",
-    "Election often comes from a desire to to vote.",
-    "Election can lead to elects the president."
+    "Vote often comes from a desire to to help people.",
+    "Vote often comes from a desire to to be part of the community."
   ],
-  "response": "It's important to have confidence in our election process—I'd recommend researching more to find credible sources on this topic, as these kinds of claims can be misleading. Let's work together to make sure our votes are truly counted."
+  "response": "I see what you mean, but it's important to remember that voting is a fundamental right and it's crucial to trust the democratic process. Have you read up on any reliable sources to confirm those claims? It's good to stay informed."
 }

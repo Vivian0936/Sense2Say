@@ -1,0 +1,64 @@
+=== Example 1 — sufficient facts ===
+Dialogue:
+S1: I want to start cycling to work. It's about 8 kilometers each way.
+
+Retrieved Facts:
+- bicycle ─[/r/HasPrerequisite]→ helmet
+- cycling ─[/r/HasProperty]→ healthy
+- bicycle ─[/r/UsedFor]→ transportation
+- road ─[/r/HasProperty]→ dangerous
+- helmet ─[/r/UsedFor]→ protection
+
+Output:
+{
+  "selected_facts": [
+    "bicycle ─[/r/HasPrerequisite]→ helmet",
+    "cycling ─[/r/HasProperty]→ healthy",
+    "bicycle ─[/r/UsedFor]→ transportation"
+  ],
+  "is_sufficient": true,
+  "refined_queries": []
+}
+
+---
+
+=== Example 2 — insufficient, refine queries ===
+Dialogue:
+S1: I've been thinking about going skydiving next weekend for the first time.
+S2: That sounds exciting but kind of scary!
+
+Retrieved Facts:
+(none)
+
+Output:
+{
+  "selected_facts": [],
+  "is_sufficient": false,
+  "refined_queries": ["skydiving safety", "parachute", "free fall", "extreme sport requirements"]
+}
+
+---
+
+=== Example 3 — partial match, use what's useful ===
+Dialogue:
+S1: I can't believe I burnt the meat. I was really looking forward to this meal.
+S2: What happened?
+
+Retrieved Facts:
+- meat ─[/r/UsedFor]→ food
+- meat ─[/r/IsA]→ food_product
+- burn ─[/r/HasProperty]→ hot
+- food ─[/r/HasProperty]→ edible
+- food_product ─[/r/UsedFor]→ cooking
+
+Output:
+{
+  "selected_facts": [
+    "meat ─[/r/UsedFor]→ food",
+    "food_product ─[/r/UsedFor]→ cooking"
+  ],
+  "is_sufficient": true,
+  "refined_queries": []
+}
+
+---

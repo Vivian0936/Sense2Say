@@ -8,8 +8,8 @@
     "training"
   ],
   "selected_inference_edges": [
-    "computer ─[/r/HasReaction]→ frustrated",
-    "computer ─[/r/HasPrerequisite]→ to_have_a_virus_scan",
-    "computer ─[/r/Desires]→ to_be_fixed"
+    "bicycle ─[/r/HasProperty]→ energetic",
+    "bicycle ─[/r/HasReaction]→ pleased",
+    "bicycle ─[/r/Desires]→ to_ride_her_bike"
   ]
 }

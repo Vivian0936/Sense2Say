@@ -6,14 +6,14 @@
     "fortune"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_be_adopted",
-    "dog ─[/r/HasReaction]→ happy",
-    "dog ─[/r/HasReaction]→ excited"
+    "lunch ─[/r/HasReaction]→ generous",
+    "lunch ─[/r/HasProperty]→ trustworthy",
+    "lunch ─[/r/HasProperty]→ honest"
   ],
   "hints": [
-    "Dog often comes from a desire to to be adopted.",
-    "Dog often makes people feel happy.",
-    "Dog often makes people feel excited."
+    "Lunch often makes people feel generous.",
+    "Lunch shows you're trustworthy.",
+    "Lunch shows you're honest."
   ],
-  "response": "Wow, that sounds expensive. Hey, let's distract you for a bit—do you have any dog videos you can share? I love watching dogs play and it's a great way to cheer up."
+  "response": "You are generous for taking care of everyone's lunch. It shows you're trustworthy and honest. If you're feeling a bit short on cash now, let's brainstorm some ways to save up for next time."
 }

@@ -9,14 +9,14 @@
     "alarm_clock"
   ],
   "selected_inference_edges": [
-    "tired ─[/r/Desires]→ to_take_a_nap",
-    "tired ─[/r/Desires]→ to_go_to_bed",
-    "tired ─[/r/HasReaction]→ sleepy"
+    "late_time ─[/r/HasReaction]→ annoyed",
+    "late_time ─[/r/LeadsTo]→ is_reprimanded",
+    "office ─[/r/Desires]→ to_be_in_charge"
   ],
   "hints": [
-    "Tired often comes from a desire to to take a nap.",
-    "Tired often comes from a desire to to go to bed.",
-    "Tired often makes people feel sleepy."
+    "Late time often makes people feel annoyed.",
+    "Late time can lead to is reprimanded.",
+    "Office often comes from a desire to to be in charge."
   ],
-  "response": "I get it, that can be so frustrating. Why don't you take a quick power nap before dinner to help you feel more energized?"
+  "response": "I can see how that would be frustrating. Don't worry about it too much, we all have those days. Try to be more mindful of your alarm next time; maybe set multiple alarms in case one goes off accidentally?"
 }

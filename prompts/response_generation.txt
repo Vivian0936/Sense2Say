@@ -1,0 +1,18 @@
+Dialogue: S1: I haven't eaten anything all day and I'm starving. What should I do?
+Conclusion: The person needs to eat something as soon as possible.
+Response: You must be exhausted — let's get you some food right away, what do you feel like eating?
+
+---
+
+Dialogue: S1: I can't believe I burnt the meat. I was really looking forward to this meal. S2: What happened? S1: I don't know, I just wasn't paying attention.
+Conclusion: The meat is burnt and cannot be recovered — focus on finding an alternative meal.
+Response: That's such a bummer, but don't worry — let's see what else we can throw together so the evening isn't ruined!
+
+---
+
+Dialogue: S1: I need to print an important document for a meeting in an hour, but my printer says it's out of ink. Should I just try printing anyway?
+Conclusion: Do not try printing without ink — find an alternative printer or get a new cartridge immediately.
+Response: Don't bother trying — it'll just print a blank page, so your best move is to find another printer or run out for a cartridge fast.
+
+---
+

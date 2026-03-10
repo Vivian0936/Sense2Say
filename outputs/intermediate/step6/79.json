@@ -5,14 +5,14 @@
     "narrator"
   ],
   "selected_inference_edges": [
-    "pizza ─[/r/Desires]→ to_eat_pizza",
-    "pizza ─[/r/HasReaction]→ delicious",
-    "pizza ─[/r/Desires]→ to_eat_a_good_pizza"
+    "page ─[/r/Desires]→ to_keep_writing",
+    "page ─[/r/LeadsTo]→ reads_the_book",
+    "page ─[/r/LeadsTo]→ reads_the_last_page"
   ],
   "hints": [
-    "Pizza often comes from a desire to to eat pizza.",
-    "Pizza often makes people feel delicious.",
-    "Pizza often comes from a desire to to eat a good pizza."
+    "Page often comes from a desire to to keep writing.",
+    "Page can lead to reads the book.",
+    "Page can lead to reads the last page."
   ],
-  "response": "Let me know when you're ready, and we can take a break together. How about grabbing some pizza for dinner to celebrate finishing the chapter?"
+  "response": "I see, it must be an interesting book. Why don't you keep reading, and I'll catch up with you after a few minutes?"
 }

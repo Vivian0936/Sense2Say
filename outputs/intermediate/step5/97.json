@@ -7,8 +7,8 @@
     "easy_fishing"
   ],
   "selected_inference_edges": [
-    "camping ─[/r/HasReaction]→ fun",
-    "camping ─[/r/Desires]→ to_enjoy_camping",
-    "camping ─[/r/HasReaction]→ happy"
+    "fishing_hook ─[/r/Desires]→ to_remove_the_hooks",
+    "fishing ─[/r/HasProperty]→ wise",
+    "fishing ─[/r/Desires]→ to_rest"
   ]
 }

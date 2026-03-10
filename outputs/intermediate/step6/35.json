@@ -12,14 +12,13 @@
     "home"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/Desires]→ to_be_fixed",
-    "car ─[/r/HasReaction]→ angry"
+    "shelter ─[/r/LeadsTo]→ and_PersonY_are_successful",
+    "shelter ─[/r/HasReaction]→ motivated",
+    "shelter ─[/r/HasPrerequisite]→ to_have_a_plan"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often comes from a desire to to be fixed.",
-    "Car often makes people feel angry."
+    "Shelter can lead to and PersonY are successful.",
+    "Shelter often makes people feel motivated."
   ],
-  "response": "I'm so happy for your progress, but I understand your concern about the cats. How about reaching out to local businesses or hosting a fundraiser? A little extra effort will help make things better for those cats."
+  "response": "Congratulations on making a big difference—your hard work definitely paid off. Maybe reach out to some local pet stores or animal welfare organizations to collaborate and start a fundraiser for the new shelter?"
 }

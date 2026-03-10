@@ -7,15 +7,7 @@
     "work",
     "job"
   ],
-  "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ reassured",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
-  ],
-  "hints": [
-    "Doctor often makes people feel reassured.",
-    "Doctor often makes people feel concerned.",
-    "Doctor shows you're knowledgeable."
-  ],
-  "response": "I'm sorry to hear about your situation. It sounds really tough, but maybe talking to a financial advisor could help you both work through these financial struggles. It's important to make sure you have a solid plan for your future together."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry to hear that you're feeling this way. It's tough when financial stress takes a toll on a marriage. Have you considered talking to a financial advisor about managing your budget together, or perhaps seeking couples therapy to address these challenges head-on?"
 }

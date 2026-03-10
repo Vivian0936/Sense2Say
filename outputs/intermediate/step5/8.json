@@ -9,8 +9,8 @@
     "confident_response"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ worried",
-    "car ─[/r/Desires]→ to_get_it_fixed",
-    "car ─[/r/HasReaction]→ frustrated"
+    "exam ─[/r/LeadsTo]→ is_proud_of_his_grade",
+    "exam ─[/r/HasReaction]→ proud",
+    "difficult_exam ─[/r/HasReaction]→ motivated"
   ]
 }

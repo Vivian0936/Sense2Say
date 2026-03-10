@@ -6,14 +6,14 @@
     "angry_emotion"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_see_a_doctor",
-    "doctor ─[/r/HasReaction]→ reassured",
-    "doctor ─[/r/HasReaction]→ concerned"
+    "angry_emotion ─[/r/LeadsTo]→ is_upset",
+    "angry_emotion ─[/r/LeadsTo]→ is_reprimanded_by_PersonY",
+    "angry_emotion ─[/r/HasProperty]→ aggressive"
   ],
   "hints": [
-    "Doctor often comes from a desire to to see a doctor.",
-    "Doctor often makes people feel reassured.",
-    "Doctor often makes people feel concerned."
+    "Angry emotion can lead to is upset.",
+    "Angry emotion can lead to is reprimanded by PersonY.",
+    "Angry emotion shows you're aggressive."
   ],
-  "response": "I'm sorry to hear you're feeling bad about the way you acted at work. If you want to talk more about it or need advice, I'm here to listen. Want to schedule a meeting with a counselor to discuss it further?"
+  "response": "I'm sorry to hear that you're feeling upset. It's understandable to feel angry at times, but it's important to remember that actions have consequences. Can we talk about what might have triggered your anger and how you can manage it better in the future?"
 }

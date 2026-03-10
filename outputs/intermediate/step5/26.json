@@ -8,8 +8,8 @@
     "food"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ knowledgeable",
-    "doctor ─[/r/Desires]→ to_help_patients",
-    "doctor ─[/r/HasReaction]→ caring"
+    "paycheck ─[/r/HasProperty]→ hardworking",
+    "paycheck ─[/r/LeadsTo]→ is_happy",
+    "paycheck ─[/r/HasProperty]→ reliable"
   ]
 }

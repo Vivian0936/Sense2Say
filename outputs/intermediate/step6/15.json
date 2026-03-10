@@ -9,14 +9,14 @@
     "hangover"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "breakfast ─[/r/Desires]→ to_eat_a_lot_of_food",
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/HasReaction]→ interested"
   ],
   "hints": [
-    "Coffee often makes people feel energized.",
-    "Coffee often makes people feel alert.",
-    "Coffee often makes people feel focused."
+    "Breakfast often comes from a desire to to eat a lot of food.",
+    "Breakfast often makes people feel full.",
+    "Breakfast often makes people feel interested."
   ],
-  "response": "I totally get that—I'm usually the same way after a night of drinking. How about we switch out the Mimosa for a cup of coffee? It might help you feel more energized and focused."
+  "response": "I get that, but it's best to let your body rest and recover. Let's skip the Mimosa today and stick with water. In the meantime, I can help you find something light and easy on your stomach for breakfast."
 }

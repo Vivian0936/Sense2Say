@@ -6,14 +6,10 @@
     "physician"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "medication ─[/r/Desires]→ to_take_the_medication"
+    "medication ─[/r/Desires]→ to_stop_taking_the_medication"
   ],
   "hints": [
-    "Doctor often comes from a desire to to help patient.",
-    "Doctor often makes people feel concerned.",
-    "Medication often comes from a desire to to take the medication."
+    "Medication often comes from a desire to to stop taking the medication."
   ],
-  "response": "I can understand why you're worried. It's a big step to figure out what's going on with your health. You're doing the right thing by seeing the doctor."
+  "response": "I understand how overwhelming that must feel. Hopefully, your doctor will get to the bottom of it soon and find a solution to reduce the number of meds you need to take."
 }

@@ -10,14 +10,14 @@
     "home"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_go_for_a_walk",
-    "dog ─[/r/HasReaction]→ happy",
-    "dog ─[/r/HasReaction]→ excited"
+    "procedure ─[/r/HasReaction]→ confident",
+    "excitement ─[/r/Desires]→ to_go_to_the_party",
+    "excitement ─[/r/Desires]→ to_go_to_the_party"
   ],
   "hints": [
-    "Dog often comes from a desire to to go for a walk.",
-    "Dog often makes people feel happy.",
-    "Dog often makes people feel excited."
+    "Procedure often makes people feel confident.",
+    "Excitement often comes from a desire to to go to the party.",
+    "Excitement often comes from a desire to to go to the party."
   ],
-  "response": "Sounds like you're really passionate about this procedure! It's always exciting to find something that brings back memories from home. Maybe you could find a dog to take for a walk nearby and connect with your childhood memories more?"
+  "response": "That sounds like it will be a big hit! I can't wait to see the results. Are you planning to practice it a few times before showing it off at the party?"
 }

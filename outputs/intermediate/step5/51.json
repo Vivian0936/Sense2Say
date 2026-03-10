@@ -6,8 +6,8 @@
     "week"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ frustrated"
+    "exam ─[/r/Desires]→ to_be_better_than_his_classmates",
+    "exam ─[/r/HasPrerequisite]→ to_study",
+    "exam ─[/r/Desires]→ to_be_a_good_student"
   ]
 }

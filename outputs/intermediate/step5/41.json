@@ -12,8 +12,6 @@
     "play"
   ],
   "selected_inference_edges": [
-    "chess ─[/r/HasReaction]→ excited",
-    "chess ─[/r/HasProperty]→ strategic",
-    "chess ─[/r/Desires]→ to_win"
+    "break ─[/r/HasProperty]→ sympathetic"
   ]
 }

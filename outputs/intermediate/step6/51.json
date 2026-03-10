@@ -6,14 +6,13 @@
     "week"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ broken",
-    "car ─[/r/Desires]→ to_get_fixed",
-    "car ─[/r/HasReaction]→ frustrated"
+    "exam ─[/r/Desires]→ to_be_better_than_his_classmates",
+    "exam ─[/r/HasPrerequisite]→ to_study",
+    "exam ─[/r/Desires]→ to_be_a_good_student"
   ],
   "hints": [
-    "Car often makes people feel broken.",
-    "Car often comes from a desire to to get fixed.",
-    "Car often makes people feel frustrated."
+    "Exam often comes from a desire to to be better than his classmates.",
+    "Exam often comes from a desire to to be a good student."
   ],
-  "response": "I can imagine how tough that must've been for you to study so much. You should be proud of your hard work—maybe take a break and give yourself a pat on the back now that the exams are over."
+  "response": "Studying hard for an exam shows dedication—you must be proud of your efforts! How did you do on your exam?"
 }

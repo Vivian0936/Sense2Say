@@ -1,0 +1,53 @@
+=== Example 1 ===
+Dialogue:
+S1: Hey, how are you doing today?
+S2: I'm doing great, thanks for asking! How about you?
+S1: Pretty good! Just enjoying the nice weather.
+
+Output:
+{
+  "maintain_topics": ["casual conversation", "weather", "well-being"],
+  "extend_topics": ["outdoor activities", "weekend plans"]
+}
+
+---
+
+=== Example 2 ===
+Dialogue:
+S1: I want to start cycling to work. It's about 8 kilometers each way.
+
+Output:
+{
+  "maintain_topics": ["cycling commute", "distance and effort"],
+  "extend_topics": ["cycling safety and gear", "health benefits of cycling", "weather considerations", "bike maintenance"]
+}
+
+---
+
+=== Example 3 ===
+Dialogue:
+S1: My best friend got really upset after our argument last night and now she won't respond to my messages.
+S2: Oh no, that sounds really hard. What was the argument about?
+S1: I forgot her birthday and she found out I remembered everyone else's.
+
+Output:
+{
+  "maintain_topics": ["friendship conflict", "birthday oversight", "reconciliation"],
+  "extend_topics": ["apology methods", "rebuilding trust", "emotional support strategies", "communication in relationships"]
+}
+
+---
+
+=== Example 4 ===
+Dialogue:
+S1: I need to cook a three-course dinner for eight guests arriving at 7pm. It's currently 4pm and I haven't started shopping yet.
+S2: That's quite the challenge! Do you have a menu planned?
+S1: Not really. I was thinking soup, then maybe a roast, and something chocolate for dessert.
+
+Output:
+{
+  "maintain_topics": ["dinner preparation", "menu planning", "time management"],
+  "extend_topics": ["quick shopping strategies", "roast timing", "make-ahead dessert options", "hosting tips"]
+}
+
+---

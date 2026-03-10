@@ -7,14 +7,14 @@
     "happiness"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ happy",
-    "car ─[/r/HasReaction]→ sad",
-    "car ─[/r/Desires]→ to_be_fixed"
+    "toy ─[/r/Desires]→ to_play_with_them",
+    "toy ─[/r/HasProperty]→ fun",
+    "toy ─[/r/HasReaction]→ happy"
   ],
   "hints": [
-    "Car often makes people feel happy.",
-    "Car often makes people feel sad.",
-    "Car often comes from a desire to to be fixed."
+    "Toy often comes from a desire to to play with them.",
+    "Toy shows you're fun.",
+    "Toy often makes people feel happy."
   ],
-  "response": "That's really kind of you. Bailey's kids will probably love their new toy. Want to take a drive to a fun place with them next weekend?"
+  "response": "That's a great gesture! Toys can bring a lot of joy, and it's clear you're a fun and caring person; have you ever thought about playing with them when they receive their new toys?"
 }

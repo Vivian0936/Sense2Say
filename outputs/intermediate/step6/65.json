@@ -8,14 +8,14 @@
     "crispy_texture"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/Desires]→ to_drink_coffee",
-    "coffee ─[/r/HasReaction]→ alert"
+    "breakfast ─[/r/HasReaction]→ content",
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/Desires]→ to_eat_a_lot_of_food"
   ],
   "hints": [
-    "Coffee often makes people feel energized.",
-    "Coffee often comes from a desire to to drink coffee.",
-    "Coffee often makes people feel alert."
+    "Breakfast often makes people feel content.",
+    "Breakfast often makes people feel full.",
+    "Breakfast often comes from a desire to to eat a lot of food."
   ],
-  "response": "That sounds delicious! How about pairing your crispy toast with a nice cup of coffee to start your day off right? You'll feel energized and ready to tackle anything!"
+  "response": "Breakfast on toasted bread with eggs sounds delicious—enjoy that filling start to your day! Any favorite toppings to go with it?"
 }

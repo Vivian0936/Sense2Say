@@ -9,14 +9,14 @@
     "school"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasProperty]→ fast",
-    "car ─[/r/HasProperty]→ expensive",
-    "car ─[/r/Desires]→ to_drive_fast"
+    "study ─[/r/HasProperty]→ intelligent",
+    "tiring_study ─[/r/LeadsTo]→ gets_tired",
+    "grade ─[/r/HasProperty]→ a_poor_student"
   ],
   "hints": [
-    "Car shows you're fast.",
-    "Car shows you're expensive.",
-    "Car often comes from a desire to to drive fast."
+    "Study shows you're intelligent.",
+    "Tiring study can lead to gets tired.",
+    "Grade shows you're a poor student."
   ],
-  "response": "Great news about your improved grades! Maybe a little reward, like taking a fun drive in a car, would help you unwind from the hard work you've put in. How about that road trip we've been talking about?"
+  "response": "I'm glad to hear that your efficiency at school has improved, but I can see how the extra pressure can be exhausting. Why not take a short break and do something you enjoy before diving back into your studies?"
 }

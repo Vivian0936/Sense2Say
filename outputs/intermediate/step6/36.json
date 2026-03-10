@@ -7,13 +7,10 @@
     "corner"
   ],
   "selected_inference_edges": [
-    "basketball ─[/r/Requires]→ teamwork",
-    "basketball ─[/r/Desires]→ to_win_a_game",
-    "basketball ─[/r/HasReaction]→ excited"
+    "ball ─[/r/HasReaction]→ frustrated"
   ],
   "hints": [
-    "Basketball often comes from a desire to to win a game.",
-    "Basketball often makes people feel excited."
+    "Ball often makes people feel frustrated."
   ],
-  "response": "That sounds intense! Did you make the shot to win the game? If so, that must have been an amazing feeling!"
+  "response": "Sounds like a tense moment. Did the pass work out, or did something unexpected happen?"
 }

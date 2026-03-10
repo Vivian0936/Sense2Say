@@ -16,14 +16,14 @@
     "drinking_water"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ annoyed",
-    "car ─[/r/HasReaction]→ worried"
+    "draft ─[/r/HasReaction]→ upset",
+    "draft ─[/r/HasReaction]→ resentful",
+    "paper ─[/r/HasReaction]→ proud"
   ],
   "hints": [
-    "Car often makes people feel frustrated.",
-    "Car often makes people feel annoyed.",
-    "Car often makes people feel worried."
+    "Draft often makes people feel upset.",
+    "Draft often makes people feel resentful.",
+    "Paper often makes people feel proud."
   ],
-  "response": "I see. Car troubles can be frustrating. But remember, your story is important and it could make a difference in the community. Maybe you could focus on the impact of the lack of stop signs on safety or traffic accidents as well."
+  "response": "I'm sorry to hear that you're not happy with your story, but it's important to remember that sometimes our best work comes out of challenging ourselves. Your story has the potential to bring attention to an important issue in the community. Maybe discussing it with a few people could help you refine it. How about talking to some neighbors affected by the lack of stop signs to get more input? And when you're satisfied with your story, you'll feel proud for making a difference."
 }

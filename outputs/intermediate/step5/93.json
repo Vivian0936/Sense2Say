@@ -9,8 +9,8 @@
     "seat"
   ],
   "selected_inference_edges": [
-    "caffeine ─[/r/HasReaction]→ alert",
-    "caffeine ─[/r/HasReaction]→ awake",
-    "caffeine ─[/r/HasReaction]→ jittery"
+    "ticket ─[/r/Desires]→ to_help_PersonY",
+    "ticket ─[/r/HasReaction]→ happy",
+    "ticket ─[/r/LeadsTo]→ is_happy"
   ]
 }

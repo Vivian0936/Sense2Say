@@ -7,14 +7,14 @@
     "medication"
   ],
   "selected_inference_edges": [
-    "sick ─[/r/Desires]→ to_see_a_doctor",
-    "sick ─[/r/HasReaction]→ unhappy",
-    "sick ─[/r/HasReaction]→ sad"
+    "illness ─[/r/LeadsTo]→ is_sent_to_the_hospital",
+    "illness ─[/r/HasReaction]→ unhappy",
+    "illness ─[/r/Desires]→ to_stay_home_from_school"
   ],
   "hints": [
-    "Sick often comes from a desire to to see a doctor.",
-    "Sick often makes people feel unhappy.",
-    "Sick often makes people feel sad."
+    "Illness can lead to is sent to the hospital.",
+    "Illness often makes people feel unhappy.",
+    "Illness often comes from a desire to to stay home from school."
   ],
-  "response": "I hope Taylor feels better soon. Giving him your medicine was really kind—here's to hoping it helps him."
+  "response": "I hope Taylor gets better soon. It's nice that you were able to help out with your leftover medicine, but remember to check with a pharmacist to make sure it's safe for him to take."
 }

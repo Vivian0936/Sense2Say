@@ -7,9 +7,5 @@
     "work",
     "job"
   ],
-  "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ reassured",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
-  ]
+  "selected_inference_edges": []
 }

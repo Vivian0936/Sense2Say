@@ -6,14 +6,12 @@
     "oven"
   ],
   "selected_inference_edges": [
-    "oven ─[/r/Desires]→ to_cook_something",
-    "oven ─[/r/HasReaction]→ pleased",
-    "oven ─[/r/HasReaction]→ happy"
+    "oven ─[/r/Desires]→ to_make_dinner",
+    "oven ─[/r/HasReaction]→ pleased"
   ],
   "hints": [
-    "Oven often comes from a desire to to cook something.",
-    "Oven often makes people feel pleased.",
-    "Oven often makes people feel happy."
+    "Oven often comes from a desire to to make dinner.",
+    "Oven often makes people feel pleased."
   ],
-  "response": "No worries at all—better safe than sorry. I bet the meal would have been delicious if you didn't have to rush back home. What's your favorite dish to cook?"
+  "response": "No worries, accidents happen. Let's try to focus on dinner together now. How about we order something in and enjoy a cozy night in?"
 }

@@ -5,15 +5,7 @@
     "friend",
     "agreement"
   ],
-  "selected_inference_edges": [
-    "movie ─[/r/Desires]→ to_watch_a_movie",
-    "movie ─[/r/HasReaction]→ enjoyed",
-    "movie ─[/r/HasReaction]→ liked"
-  ],
-  "hints": [
-    "Movie often comes from a desire to to watch a movie.",
-    "Movie often makes people feel enjoyed.",
-    "Movie often makes people feel liked."
-  ],
-  "response": "I'm going to miss you too, Riley. Maybe one last movie night before I go? It'll help us cherish the memories."
+  "selected_inference_edges": [],
+  "hints": [],
+  "response": "I'm sorry to hear that, but I understand why you're moving. Let's plan a visit soon so we can catch up; How about a trip to that coffee shop we both like?"
 }

@@ -10,8 +10,8 @@
     "clothing"
   ],
   "selected_inference_edges": [
-    "medical_condition ─[/r/HasReaction]→ worried",
-    "medical_condition ─[/r/HasReaction]→ concerned",
-    "medical_condition ─[/r/HasReaction]→ scared"
+    "puppy ─[/r/LeadsTo]→ is_surprised_by_the_puppies",
+    "dog ─[/r/HasReaction]→ playful",
+    "puppy ─[/r/LeadsTo]→ is_happy"
   ]
 }

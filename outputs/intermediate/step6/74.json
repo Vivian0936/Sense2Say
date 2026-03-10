@@ -9,14 +9,14 @@
     "birthday_cake"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_go_for_a_walk",
-    "dog ─[/r/HasReaction]→ energetic",
-    "dog ─[/r/HasReaction]→ friendly"
+    "birthday_party ─[/r/Desires]→ to_make_a_party_for_her_friends",
+    "birthday_party ─[/r/HasReaction]→ happy",
+    "birthday_party ─[/r/Desires]→ to_make_everyone_happy"
   ],
   "hints": [
-    "Dog often comes from a desire to to go for a walk.",
-    "Dog often makes people feel energetic.",
-    "Dog often makes people feel friendly."
+    "Birthday party often comes from a desire to to make a party for her friends.",
+    "Birthday party often makes people feel happy.",
+    "Birthday party often comes from a desire to to make everyone happy."
   ],
-  "response": "It's great that you're wanting to show your friend a nice time without putting her in a difficult financial position. A good cake will definitely make the party feel special; maybe consider planning some fun games or activities for everyone to enjoy?"
+  "response": "That's really sweet of you to put in the effort. A good cake will definitely make everyone happy. Maybe ask her if there's something she'd really like at the party or a specific theme she'd like; that way, you can make it even more special for her."
 }

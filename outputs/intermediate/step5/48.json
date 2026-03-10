@@ -9,9 +9,5 @@
     "photo",
     "anger"
   ],
-  "selected_inference_edges": [
-    "camping ─[/r/Desires]→ to_go_camping",
-    "camping ─[/r/HasReaction]→ excited",
-    "camping ─[/r/HasReaction]→ happy"
-  ]
+  "selected_inference_edges": []
 }

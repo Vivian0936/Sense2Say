@@ -8,8 +8,8 @@
     "loyalty"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ knowledgeable",
-    "doctor ─[/r/HasReaction]→ helpful",
-    "doctor ─[/r/HasReaction]→ professional"
+    "horse ─[/r/HasProperty]→ courageous",
+    "horse ─[/r/HasReaction]→ pleased",
+    "horse ─[/r/LeadsTo]→ is_a_horse_owner"
   ]
 }

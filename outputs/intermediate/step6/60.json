@@ -12,14 +12,10 @@
     "taxi"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_make_an_appointment",
-    "doctor ─[/r/LeadsTo]→ gets_prescribed_medication",
-    "doctor ─[/r/LeadsTo]→ receives_a_diagnosis"
+    "party ─[/r/Desires]→ to_have_fun"
   ],
   "hints": [
-    "Doctor often comes from a desire to to make an appointment.",
-    "Doctor can lead to gets prescribed medication.",
-    "Doctor can lead to receives a diagnosis."
+    "Party often comes from a desire to to have fun."
   ],
-  "response": "That sounds like a fun way to ring in the new year! It's good that you decided not to drive. If you end up feeling unwell later, don't hesitate to make an appointment with your doctor."
+  "response": "That sounds like a fun New Year's—having fun at a party is awesome! Did you have a good time?"
 }

@@ -11,6 +11,6 @@
   "selected_inference_edges": [
     "sleep ─[/r/Desires]→ to_get_a_good_night's_sleep",
     "sleep ─[/r/HasReaction]→ rested",
-    "sleep ─[/r/HasReaction]→ peaceful"
+    "sleep ─[/r/Desires]→ to_get_enough_sleep"
   ]
 }

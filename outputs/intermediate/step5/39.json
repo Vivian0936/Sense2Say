@@ -9,8 +9,8 @@
     "Valentine's_Day_card"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_see_a_doctor",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasProperty]→ knowledgeable"
+    "Valentine ─[/r/Desires]→ to_show_his_love",
+    "Valentine ─[/r/Desires]→ to_be_loved",
+    "Valentine's_Day_card ─[/r/Desires]→ to_show_PersonY_that_he_cares"
   ]
 }

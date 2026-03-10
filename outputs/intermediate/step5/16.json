@@ -7,8 +7,8 @@
     "funny_quality"
   ],
   "selected_inference_edges": [
-    "car ─[/r/HasReaction]→ frustrated",
-    "car ─[/r/HasReaction]→ angry",
-    "car ─[/r/Desires]→ to_be_repaired"
+    "stand ─[/r/HasReaction]→ determined",
+    "stand ─[/r/HasProperty]→ promiscuous",
+    "stand ─[/r/HasReaction]→ guilty"
   ]
 }

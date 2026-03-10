@@ -1,18 +1,23 @@
+from __future__ import annotations
+
 import argparse
 import json
-import re
 from pathlib import Path
 
 import yaml
+from tqdm import tqdm
 
-from src.knowledge.conceptnet import extract_central_graph
-from src.knowledge.soda_retriever import SODARetriever
+from src.knowledge.atomic import retrieve_atomic
+from src.knowledge.conceptnet import retrieve_conceptnet
+from src.knowledge.visual_genome import retrieve_visual_genome
+from src.knowledge.wikidata import retrieve_wikidata
 from src.models.llm import load_mistral_model
-from src.reasoning.concept_refiner import refine_concepts_with_mistral, build_mapping, replace_graph_nodes
-from src.reasoning.graph_merger import merge_inference
-from src.reasoning.inference_selector import inference_selection
-from src.reasoning.response_generator import generate_response
-
+from src.reasoning.fact_evaluator import evaluate_facts
+from src.reasoning.knowledge_router import route_knowledge
+from src.reasoning.query_analyzer import analyze_queries
+from src.reasoning.reasoner import derive_conclusion
+from src.reasoning.response_generator import generate_response_single
+from src.reasoning.topic_planner import plan_topics
 
 ROOT_DIR = Path(__file__).resolve().parent
 
@@ -25,11 +30,6 @@ def load_config(path: str | Path = ROOT_DIR / "configs" / "pipeline_config.yaml"
         return yaml.safe_load(f)
 
 
-# ---------------------------------------------------------------------------
-# Shared helper: filter out dialogues with no turns upfront
-# This ensures step1/step3/step4 all operate on the *same* index sequence,
-# so file 17.json from step1 always corresponds to file 17.json from step3.
-# ---------------------------------------------------------------------------
 def load_valid_dialogues(input_file: str | Path) -> list:
     with open(input_file, "r", encoding="utf-8") as f:
         all_dialogues = json.load(f)
@@ -40,171 +40,199 @@ def load_valid_dialogues(input_file: str | Path) -> list:
     return valid
 
 
-# ---------------------------------------------------------------------------
-# Step 1 — ConceptNet graph construction
-# ---------------------------------------------------------------------------
-def step1(input_file: str | Path, output_dir: str | Path, cfg: dict):
-    dialogues = load_valid_dialogues(input_file)
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    max_neighbors = cfg["conceptnet"]["max_neighbors"]
-    limit_nodes   = cfg["conceptnet"]["limit_nodes"]
-
-    for idx, entry in enumerate(dialogues, start=1):
-        dialogue_id = entry["dialogue_id"]
-        utterances  = [t["utt"] for t in entry["turns"]]
-
-        G, zero_hop_nodes = extract_central_graph(
-            utterances, max_neighbors=max_neighbors, limit_nodes=limit_nodes
-        )
-
-        out = {
-            "dialogue_id":    dialogue_id,
-            "zero_hop_nodes": zero_hop_nodes,
-            "nodes":          list(G.nodes),
-            "edges": [
-                {"source": u, "target": v, "label": d["label"]}
-                for u, v, d in G.edges(data=True)
-            ],
-        }
-        out_path = output_dir / f"{idx}.json"
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(out, f, ensure_ascii=False, indent=2)
-        print(f"[Step1] Saved {out_path}")
-
-
-# ---------------------------------------------------------------------------
-# Step 2 — LLM concept refinement
-# ---------------------------------------------------------------------------
-def step2(input_dir: str | Path, output_dir: str | Path, cfg: dict):
-    input_dir = Path(input_dir)
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
-    pipe = load_mistral_model()
-    pipe_kwargs = dict(cfg["concept_refinement"])
-
-    input_files = sorted(
-        [f.name for f in input_dir.glob("*.json")],
-        key=lambda x: int(x.split(".")[0]),
+def _format_dialogue(entry: dict) -> str:
+    return "\n".join(
+        f"{turn.get('sid', 'S')}: {turn.get('utt', '')}"
+        for turn in entry["turns"]
     )
 
-    for fname in input_files:
-        in_path = input_dir / fname
-        with open(in_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
 
-        original_nodes   = data["zero_hop_nodes"]
-        edges            = data["edges"]
-        dialogue_context = " | ".join(original_nodes)
+# ---------------------------------------------------------------------------
+# Multi-source retrieval
+# ---------------------------------------------------------------------------
+def retrieve_multi_source(concepts: list, subtypes: list, cfg: dict) -> list:
+    """
+    Retrieve facts from multiple knowledge sources based on the selected subtypes.
 
-        refined_dict          = refine_concepts_with_mistral(pipe, original_nodes, dialogue_context, pipe_kwargs=pipe_kwargs)
-        mapping, refined_nodes = build_mapping(refined_dict)
+    Args:
+        concepts: list of concept/query strings to look up
+        subtypes: list of knowledge subtypes (physical, social, causal, temporal, spatial)
+        cfg: full pipeline config dict
 
-        original_triples = [f"{e['source']} ─[{e['label']}]→ {e['target']}" for e in edges]
-        replaced_triples = replace_graph_nodes(original_triples, mapping)
+    Returns:
+        Deduplicated list of fact strings from all relevant sources.
+    """
+    cn_cfg = cfg.get("conceptnet", {})
+    atomic_cfg = cfg.get("atomic", {})
+    wikidata_cfg = cfg.get("wikidata", {})
+    vg_cfg = cfg.get("visual_genome", {})
 
-        new_edges = []
-        for triple in replaced_triples:
-            m = re.match(r"(.+?) ─\[(.+?)\]→ (.+)", triple)
-            if m:
-                src, label, tgt = m.groups()
-                new_edges.append({"source": src, "target": tgt, "label": label})
+    all_facts = []
+    seen = set()
 
-        out_data = {
-            "dialogue_id":   data["dialogue_id"],
-            "original_nodes": original_nodes,
-            "refined_nodes":  refined_nodes,
-            "mapping":        mapping,
-            "edges":          new_edges,
-        }
-        out_path = output_dir / fname
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(out_data, f, ensure_ascii=False, indent=2)
-        print(f"[Step2] Refined & saved: {out_path}")
+    def _add(triples):
+        for t in triples:
+            if t not in seen:
+                all_facts.append(t)
+                seen.add(t)
+
+    for subtype in subtypes:
+        if subtype == "physical":
+            triples = retrieve_conceptnet(
+                concepts,
+                subtype="physical",
+                max_neighbors=cn_cfg.get("max_neighbors", 3),
+            )
+            _add(triples)
+
+        elif subtype == "social":
+            triples = retrieve_atomic(
+                concepts,
+                subtype="social",
+                top_k=atomic_cfg.get("top_k", 20),
+                threshold=atomic_cfg.get("threshold", 0.45),
+                split=atomic_cfg.get("split", "train[:100000]"),
+            )
+            _add(triples)
+
+        elif subtype == "causal":
+            # ATOMIC: event-level causal reasoning (xReason, xEffect, HinderedBy, ...)
+            triples = retrieve_atomic(
+                concepts,
+                subtype="causal",
+                top_k=atomic_cfg.get("top_k", 20),
+                threshold=atomic_cfg.get("threshold", 0.45),
+                split=atomic_cfg.get("split", "train[:100000]"),
+            )
+            _add(triples)
+            # ConceptNet: structural causal/prerequisite edges (HasPrerequisite, Causes)
+            # e.g. "car_wash → HasPrerequisite → car"
+            cn_triples = retrieve_conceptnet(
+                concepts,
+                subtype="temporal",
+                max_neighbors=cn_cfg.get("max_neighbors", 3),
+            )
+            _add(cn_triples)
+
+        elif subtype == "temporal":
+            # ConceptNet temporal edges
+            cn_triples = retrieve_conceptnet(
+                concepts,
+                subtype="temporal",
+                max_neighbors=cn_cfg.get("max_neighbors", 3),
+            )
+            _add(cn_triples)
+            # Wikidata factual/temporal properties
+            wd_triples = retrieve_wikidata(
+                concepts,
+                max_per_concept=wikidata_cfg.get("max_per_concept", 5),
+            )
+            _add(wd_triples)
+
+        elif subtype == "spatial":
+            triples = retrieve_visual_genome(
+                concepts,
+                max_hits=vg_cfg.get("max_hits", 10),
+            )
+            _add(triples)
+
+    return all_facts
 
 
 # ---------------------------------------------------------------------------
-# Step 3 — SODA retrieval
+# Single dialogue: full 6-LLM-call pipeline
 # ---------------------------------------------------------------------------
-def step3(input_file: str | Path, output_dir: str | Path, cfg: dict):
-    dialogues = load_valid_dialogues(input_file)
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
+def process_single(dialogue_str: str, cfg: dict, pipe) -> dict:
+    qa_cfg   = cfg["query_analysis"]
+    tp_cfg   = cfg["topic_planning"]
+    kr_cfg   = cfg["knowledge_routing"]
+    fe_cfg   = cfg["fact_evaluation"]
+    rs_cfg   = cfg["reasoning"]
+    rg_cfg   = cfg["response_generation"]
+    ret_cfg  = cfg["retrieval"]
 
-    soda_cfg  = cfg["soda"]
-    retriever = SODARetriever(
-        top_k=soda_cfg["top_k"],
-        threshold=soda_cfg["threshold"],
-        split=soda_cfg["split"],
+    # ── LLM Calls 1 & 2 — Query Analysis and Topic Planning ─────────────────
+    # Logically parallel; run sequentially on a single GPU
+    queries = analyze_queries(dialogue_str, pipe, qa_cfg)
+    topics  = plan_topics(dialogue_str, pipe, tp_cfg)
+
+    # ── LLM Call 3 — Knowledge Router ───────────────────────────────────────
+    subtypes = route_knowledge(
+        explicit_queries=queries["explicit_queries"],
+        implicit_queries=queries["implicit_queries"],
+        maintain_topics=topics["maintain_topics"],
+        extend_topics=topics["extend_topics"],
+        pipe=pipe,
+        model_kwargs=kr_cfg,
     )
 
-    for idx, entry in enumerate(dialogues, start=1):
-        queries  = [t["utt"] for t in entry["turns"]]
-        results  = retriever.batch_search(queries, k=soda_cfg["top_k"])
-        out_path = output_dir / f"soda_hits_{idx}.json"
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(results, f, ensure_ascii=False, indent=2)
-        print(f"[Step3] [{idx}/{len(dialogues)}] Saved {out_path}")
+    # ── Retrieval loop with iterative refinement ─────────────────────────────
+    all_concepts = list(dict.fromkeys(
+        queries["explicit_queries"] + queries["implicit_queries"]
+    ))
+    max_iterations = ret_cfg.get("max_iterations", 2)
+    selected_facts: list = []
+
+    for attempt in range(max_iterations + 1):
+        # Retrieve from all selected sources
+        facts = retrieve_multi_source(all_concepts, subtypes, cfg)
+
+        # ── LLM Call 4 — Fact Filtering ──────────────────────────────────────
+        eval_result = evaluate_facts(dialogue_str, facts, pipe, fe_cfg)
+
+        if eval_result["is_sufficient"] or attempt >= max_iterations:
+            selected_facts = eval_result["selected_facts"]
+            break
+
+        # Refine queries and retry
+        refined = eval_result.get("refined_queries", [])
+        if refined:
+            all_concepts = list(dict.fromkeys(refined + all_concepts))
+
+    # ── LLM Call 5 — Commonsense Reasoning ───────────────────────────────────
+    reasoning_result = derive_conclusion(dialogue_str, selected_facts, pipe, rs_cfg)
+
+    # ── LLM Call 6 — Response Generation ────────────────────────────────────
+    response = generate_response_single(
+        dialogue_str, selected_facts, pipe, rg_cfg,
+        conclusion=reasoning_result.get("conclusion"),
+        queries=queries, topics=topics,
+    )
+
+    return {
+        "dialogue_context": dialogue_str,
+        "queries":          queries,
+        "topics":           topics,
+        "subtypes":         subtypes,
+        "selected_facts":   selected_facts,
+        "reasoning":        reasoning_result,
+        "response":         response,
+    }
 
 
 # ---------------------------------------------------------------------------
-# Step 4 — Merge ConceptNet + SODA inferences
+# Batch runner
 # ---------------------------------------------------------------------------
-def step4(refined_dir: str | Path, soda_dir: str | Path, dialogue_file: str | Path, output_dir: str | Path, cfg: dict):
-    refined_dir = Path(refined_dir)
-    soda_dir = Path(soda_dir)
+def run_batch(input_file: str | Path, output_dir: str | Path, cfg: dict, pipe):
+    dialogues  = load_valid_dialogues(input_file)
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
-    pipe          = load_mistral_model()
-    dialogues     = load_valid_dialogues(dialogue_file)
-    sim_threshold = cfg["inference"]["sim_threshold"]
-    max_edges     = cfg["inference"]["max_edges"]
 
-    for idx, dialogue in enumerate(dialogues, start=1):
-        context = "\n".join([
-            f"{turn.get('sid', 'S')}: {turn.get('utt', '')}"
-            for turn in dialogue["turns"]
-        ])
+    print(f"Running pipeline on {len(dialogues)} dialogues → {output_dir}")
 
-        refined_path = refined_dir / f"{idx}.json"
-        soda_path = soda_dir / f"soda_hits_{idx}.json"
+    for idx, entry in enumerate(tqdm(dialogues, desc="Pipeline"), start=1):
         out_path = output_dir / f"{idx}.json"
+        if out_path.exists():
+            continue  # resume: skip completed
 
-        if not refined_path.exists():
-            print(f"[Step4] Missing {refined_path}, skipping.")
-            continue
-        if not soda_path.exists():
-            print(f"[Step4] Missing {soda_path}, skipping.")
-            continue
+        dialogue_str = _format_dialogue(entry)
+        result = process_single(dialogue_str, cfg, pipe)
+        result["dialogue_id"] = entry.get("dialogue_id", idx)
 
-        merge_inference(
-            mistral_pipe=pipe,
-            refined_path=refined_path,
-            soda_infer_path=soda_path,
-            dialogue_context=context,
-            out_path=out_path,
-            sim_threshold=sim_threshold,
-            max_edges=max_edges,
-        )
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(result, f, indent=2, ensure_ascii=False)
 
-
-# ---------------------------------------------------------------------------
-# Step 5 — Inference selection
-# ---------------------------------------------------------------------------
-def step5(step4_dir: str | Path, output_dir: str | Path, cfg: dict):
-    Path(output_dir).mkdir(parents=True, exist_ok=True)
-    model_kwargs = dict(cfg["inference_selection"])
-    inference_selection(input_dir=step4_dir, output_dir=output_dir, model_kwargs=model_kwargs)
-
-
-# ---------------------------------------------------------------------------
-# Step 6 — Response generation
-# ---------------------------------------------------------------------------
-def step6(step5_dir: str | Path, output_dir: str | Path, cfg: dict):
-    Path(output_dir).mkdir(parents=True, exist_ok=True)
-    model_kwargs = dict(cfg["response_generation"])
-    generate_response(input_dir=step5_dir, output_dir=output_dir, model_kwargs=model_kwargs)
+    print(f"Done. Outputs in {output_dir}")
 
 
 # ---------------------------------------------------------------------------
@@ -212,36 +240,21 @@ def step6(step5_dir: str | Path, output_dir: str | Path, cfg: dict):
 # ---------------------------------------------------------------------------
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Sense2Say pipeline")
+    parser.add_argument("--config", default=str(ROOT_DIR / "configs" / "pipeline_config.yaml"))
+    parser.add_argument("--input",  default=str(ROOT_DIR / "data" / "dialogues.json"))
+    parser.add_argument("--output", default=str(ROOT_DIR / "outputs" / "responses"))
     parser.add_argument(
-        "--steps", nargs="+", type=int, choices=[1, 2, 3, 4, 5, 6],
-        default=[1, 3, 2, 4, 5, 6],
-        help="Steps to run in order (default: all). Example: --steps 1 3",
-    )
-    parser.add_argument(
-        "--config", default=str(ROOT_DIR / "configs" / "pipeline_config.yaml"),
-        help="Path to config YAML",
+        "--single",
+        metavar="DIALOGUE",
+        help="Run on a single dialogue string instead of the full dataset (for debugging)",
     )
     args = parser.parse_args()
 
-    cfg = load_config(args.config)
+    cfg  = load_config(args.config)
+    pipe = load_mistral_model()
 
-    input_file = ROOT_DIR / "data" / "dialogues.json"
-    step1_out  = ROOT_DIR / "outputs" / "intermediate" / "step1"
-    step2_out  = ROOT_DIR / "outputs" / "intermediate" / "step2"
-    step3_out  = ROOT_DIR / "outputs" / "intermediate" / "step3"
-    step4_out  = ROOT_DIR / "outputs" / "intermediate" / "step4"
-    step5_out  = ROOT_DIR / "outputs" / "intermediate" / "step5"
-    step6_out  = ROOT_DIR / "outputs" / "intermediate" / "step6"
-
-    runners = {
-        1: lambda: step1(input_file, step1_out, cfg),
-        2: lambda: step2(step1_out,  step2_out, cfg),
-        3: lambda: step3(input_file, step3_out, cfg),
-        4: lambda: step4(step2_out, step3_out, input_file, step4_out, cfg),
-        5: lambda: step5(step4_out,  step5_out, cfg),
-        6: lambda: step6(step5_out,  step6_out, cfg),
-    }
-
-    for step_id in args.steps:
-        print(f"\n{'='*50}\nRunning Step {step_id}\n{'='*50}")
-        runners[step_id]()
+    if args.single:
+        result = process_single(args.single, cfg, pipe)
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+    else:
+        run_batch(args.input, args.output, cfg, pipe)

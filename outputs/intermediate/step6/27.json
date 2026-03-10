@@ -5,14 +5,14 @@
     "brother"
   ],
   "selected_inference_edges": [
-    "dog ─[/r/Desires]→ to_play_fetch",
-    "dog ─[/r/Desires]→ to_play_tug-of-war",
-    "dog ─[/r/Desires]→ to_play_"
+    "ball ─[/r/HasReaction]→ frustrated",
+    "ball ─[/r/Desires]→ to_be_fair",
+    "ball ─[/r/HasReaction]→ good"
   ],
   "hints": [
-    "Dog often comes from a desire to to play fetch.",
-    "Dog often comes from a desire to to play tug-of-war.",
-    "Dog often comes from a desire to to play ."
+    "Ball often makes people feel frustrated.",
+    "Ball often comes from a desire to to be fair.",
+    "Ball often makes people feel good."
   ],
-  "response": "Oh, I get it. Brothers can be rough sometimes. Hopefully, the ball holds up—maybe you could teach them a new game to keep it in good condition?"
+  "response": "I understand that you're worried about your ball. It's important to be fair, but also make sure your possessions are taken care of. Have you talked to your brothers about using it carefully?"
 }

@@ -8,13 +8,14 @@
     "upset_emotion"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ good",
-    "doctor ─[/r/Desires]→ to_help_people",
-    "doctor ─[/r/HasPrerequisite]→ to_have_a_medical_degree"
+    "divorce ─[/r/Desires]→ to_end_the_marriage",
+    "parent ─[/r/Desires]→ to_know_why_her_parents_are_so_controlling",
+    "parent ─[/r/HasProperty]→ brave"
   ],
   "hints": [
-    "Doctor often makes people feel good.",
-    "Doctor often comes from a desire to to help people."
+    "Divorce often comes from a desire to to end the marriage.",
+    "Parent often comes from a desire to to know why her parents are so controlling.",
+    "Parent shows you're brave."
   ],
-  "response": "I'm really sorry to hear that. If she does need someone to talk to, perhaps suggesting a visit to a doctor might help her cope better with her feelings."
+  "response": "It sounds like it's a tough situation for Sydney, but it's important to let her know that you're there for her. Maybe asking her if she wants to talk or just hang out can help her feel less alone."
 }

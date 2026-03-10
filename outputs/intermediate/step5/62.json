@@ -10,8 +10,8 @@
     "shyness"
   ],
   "selected_inference_edges": [
-    "hunger ─[/r/Desires]→ to_eat",
-    "hunger ─[/r/LeadsTo]→ is_satisfied",
-    "pizza ─[/r/Desires]→ to_eat_pizza"
+    "club ─[/r/HasProperty]→ outgoing",
+    "club ─[/r/Desires]→ to_meet_new_people",
+    "club ─[/r/HasReaction]→ excited"
   ]
 }

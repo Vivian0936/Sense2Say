@@ -9,8 +9,8 @@
     "hangover"
   ],
   "selected_inference_edges": [
-    "coffee ─[/r/HasReaction]→ energized",
-    "coffee ─[/r/HasReaction]→ alert",
-    "coffee ─[/r/HasReaction]→ focused"
+    "breakfast ─[/r/Desires]→ to_eat_a_lot_of_food",
+    "breakfast ─[/r/HasReaction]→ full",
+    "breakfast ─[/r/HasReaction]→ interested"
   ]
 }

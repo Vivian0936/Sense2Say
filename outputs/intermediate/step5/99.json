@@ -10,8 +10,8 @@
     "makeup"
   ],
   "selected_inference_edges": [
-    "concert ─[/r/Desires]→ to_go_to_a_concert",
-    "concert ─[/r/HasReaction]→ happy",
-    "concert ─[/r/HasReaction]→ excited"
+    "drug ─[/r/HasReaction]→ determined",
+    "drug ─[/r/HasReaction]→ scared",
+    "drug ─[/r/LeadsTo]→ is_arrested"
   ]
 }

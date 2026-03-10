@@ -8,14 +8,14 @@
     "food"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/HasReaction]→ knowledgeable",
-    "doctor ─[/r/Desires]→ to_help_patients",
-    "doctor ─[/r/HasReaction]→ caring"
+    "paycheck ─[/r/HasProperty]→ hardworking",
+    "paycheck ─[/r/LeadsTo]→ is_happy",
+    "paycheck ─[/r/HasProperty]→ reliable"
   ],
   "hints": [
-    "Doctor often makes people feel knowledgeable.",
-    "Doctor often comes from a desire to to help patients.",
-    "Doctor often makes people feel caring."
+    "Paycheck shows you're hardworking.",
+    "Paycheck can lead to is happy.",
+    "Paycheck shows you're reliable."
   ],
-  "response": "That's really kind of you! I appreciate the offer, and I'm sure your friend will be happy too. Let's celebrate with some good food. What restaurant are you thinking of?"
+  "response": "Great! You've been working hard, and it's nice to see you sharing the rewards. Let's grab a bite together—it'll be fun to catch up."
 }

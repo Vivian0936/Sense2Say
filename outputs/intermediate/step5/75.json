@@ -10,8 +10,8 @@
     "emergency_number"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_a_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasReaction]→ worried"
+    "road ─[/r/Desires]→ to_be_with_PersonY",
+    "road ─[/r/Desires]→ to_rest",
+    "road ─[/r/HasReaction]→ worried"
   ]
 }

@@ -11,8 +11,8 @@
     "representative_role"
   ],
   "selected_inference_edges": [
-    "doctor ─[/r/Desires]→ to_help_the_patient",
-    "doctor ─[/r/HasReaction]→ concerned",
-    "doctor ─[/r/HasReaction]→ worried"
+    "meeting ─[/r/Desires]→ to_reschedule",
+    "meeting ─[/r/Desires]→ to_learn_from_the_meeting",
+    "meeting ─[/r/Desires]→ to_understand_the_organization"
   ]
 }
